@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="format-detection" content="telephone=no" />
+<meta name="theme-color" content="#05070d" />
+<title>张伟哲 · 个人简历</title>
+<meta name="description" content="张伟哲个人简历：具备工程资料、技术文档与人力资源招聘的复合实习经历。" />
+<style>
+/* ================= TOKENS ================= */
+:root{
+  --base:#05070d;
+  --surface:rgba(255,255,255,.035);--surface2:rgba(255,255,255,.06);
+  --line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.16);
+  --txt:#eef2ff;--txt2:#a7b0c8;--txt3:#6b7590;
+  --cyan:#22d3ee;--indigo:#6366f1;--violet:#a855f7;--lime:#a3e635;
+  --grad:linear-gradient(100deg,var(--cyan),var(--indigo) 55%,var(--violet));
+  --rm:16px;--rl:24px;--rx:32px;
+  --ease:cubic-bezier(.22,1,.36,1);--maxw:1200px;
+  --nav-h:74px;
+  --sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);
+  --font:"Inter","HarmonyOS Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"JetBrains Mono","SFMono-Regular",Menlo,Consolas,"Courier New",monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;font-family:var(--font);color:var(--txt);background:var(--base);
+  line-height:1.75;letter-spacing:.01em;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;
+}
+body.lock{overflow:hidden}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+img,svg{max-width:100%}
+::selection{background:rgba(34,211,238,.28);color:#fff}
+::-webkit-scrollbar{width:9px}::-webkit-scrollbar-track{background:#05070d}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--indigo),var(--cyan));border-radius:9px}
+
+/* ================= 背景 ================= */
+.bg-stack{position:fixed;top:0;left:0;right:0;bottom:0;z-index:-1;overflow:hidden;pointer-events:none}
+.bg-base{position:absolute;top:0;left:0;right:0;bottom:0;background:
+  linear-gradient(0deg,var(--base) 77.665%,transparent 90.609%),
+  radial-gradient(120% 80% at 50% -10%,#101a3a 0%,#080d1c 45%,var(--base) 100%)}
+.aurora{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;mix-blend-mode:screen;will-change:transform}
+.a1{width:60vw;height:60vw;left:-14vw;top:-22vw;background:radial-gradient(circle,rgba(34,211,238,.55),transparent 66%);animation:f1 22s var(--ease) infinite alternate}
+.a2{width:52vw;height:52vw;right:-12vw;top:-8vw;background:radial-gradient(circle,rgba(99,102,241,.6),transparent 66%);animation:f2 26s var(--ease) infinite alternate}
+.a3{width:46vw;height:46vw;left:32vw;top:40vh;background:radial-gradient(circle,rgba(168,85,247,.34),transparent 68%);animation:f3 30s var(--ease) infinite alternate}
+@keyframes f1{to{transform:translate3d(8vw,6vh,0) scale(1.15)}}
+@keyframes f2{to{transform:translate3d(-7vw,9vh,0) scale(1.1)}}
+@keyframes f3{to{transform:translate3d(-10vw,-8vh,0) scale(1.2)}}
+.bg-dots{position:absolute;top:0;left:0;right:0;bottom:0;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);background-size:34px 34px;opacity:.5;
+  -webkit-mask-image:radial-gradient(115% 85% at 50% 0%,#000 10%,transparent 72%);
+  mask-image:radial-gradient(115% 85% at 50% 0%,#000 10%,transparent 72%)}
+.bg-grid{position:absolute;left:-25%;right:-25%;bottom:-6vh;height:60vh;
+  background-image:linear-gradient(rgba(34,211,238,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(99,102,241,.2) 1px,transparent 1px);
+  background-size:72px 72px;transform:perspective(560px) rotateX(70deg);transform-origin:bottom center;
+  -webkit-mask-image:linear-gradient(0deg,#000,transparent 82%);mask-image:linear-gradient(0deg,#000,transparent 82%);
+  animation:gridRun 9s linear infinite}
+@keyframes gridRun{to{background-position:0 72px,0 0}}
+.bg-horizon{position:absolute;left:0;right:0;bottom:33vh;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(34,211,238,.55),rgba(168,85,247,.45),transparent);
+  box-shadow:0 0 40px 6px rgba(34,211,238,.18)}
+#net{position:absolute;top:0;left:0;width:100%;height:100%;opacity:.75;display:block}
+.bg-scan{position:absolute;top:0;left:0;right:0;bottom:0;opacity:.35;
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.028) 0 1px,transparent 1px 4px)}
+.bg-noise{position:absolute;top:-200%;left:-200%;right:-200%;bottom:-200%;opacity:.045;animation:noise 1.1s steps(3) infinite;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+@keyframes noise{0%{transform:translate(0,0)}33%{transform:translate(-3%,2%)}66%{transform:translate(2%,-3%)}}
+.bg-vig{position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(120% 90% at 50% 40%,transparent 45%,rgba(0,0,0,.62) 100%)}
+
+/* ================= 通用 ================= */
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px}
+section{position:relative;padding:110px 0;scroll-margin-top:90px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font:600 11.5px/1 var(--mono);letter-spacing:.22em;
+  text-transform:uppercase;color:var(--cyan);padding:8px 14px;border:1px solid rgba(34,211,238,.28);
+  border-radius:999px;background:rgba(34,211,238,.07)}
+.eyebrow::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan);flex:none}
+h2.sec-title{font-size:clamp(26px,4vw,44px);line-height:1.2;margin:20px 0 12px;letter-spacing:-.02em;font-weight:800}
+.sec-sub{color:var(--txt2);max-width:64ch;margin:0;font-size:15.5px}
+.grad-txt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.sec-head{margin-bottom:48px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;
+  border-radius:999px;font-weight:650;font-size:14.5px;border:1px solid transparent;cursor:pointer;
+  transition:.35s var(--ease);text-align:center}
+.btn-primary{background:var(--grad);color:#04070f;box-shadow:0 10px 34px -10px rgba(34,211,238,.6)}
+.btn-ghost{background:var(--surface);border-color:var(--line2);color:var(--txt)}
+.card{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.055),rgba(255,255,255,.018));
+  border:1px solid var(--line);border-radius:var(--rl);transition:.45s var(--ease);overflow:hidden}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;bottom:0;opacity:0;transition:opacity .45s;pointer-events:none;
+  background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),rgba(34,211,238,.14),transparent 62%)}
+.card::after{content:"";position:absolute;top:0;left:12%;right:12%;height:1px;pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(34,211,238,.7),transparent);opacity:.5}
+@supports (backdrop-filter:blur(10px)) or (-webkit-backdrop-filter:blur(10px)){
+  .card{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+}
+/* 仅鼠标设备启用悬浮效果，触屏不粘滞 */
+@media (hover:hover) and (pointer:fine){
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 18px 46px -12px rgba(99,102,241,.75)}
+  .btn-ghost:hover{border-color:rgba(34,211,238,.6);background:rgba(34,211,238,.08);transform:translateY(-3px)}
+  .card:hover{border-color:rgba(34,211,238,.34);transform:translateY(-5px)}
+  .card:hover::before{opacity:1}
+  .nav-links a:hover{color:#fff;background:var(--surface2)}
+  .cc:hover{border-color:rgba(34,211,238,.45);transform:translateY(-4px)}
+  #top:hover{border-color:var(--cyan);transform:translateY(-4px)}
+}
+.btn:active{transform:scale(.97)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .85s var(--ease),transform .85s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.hl{color:var(--cyan);font-weight:700;font-family:var(--mono);font-size:13.5px}
+.tag{font:500 11.5px/1.4 var(--font);padding:8px 11px;border-radius:8px;background:rgba(255,255,255,.05);
+  border:1px solid var(--line);color:var(--txt2)}
+
+/* ================= 导航 ================= */
+#prog{position:fixed;top:0;left:0;height:2px;width:0;z-index:99;background:var(--grad);box-shadow:0 0 12px rgba(34,211,238,.8)}
+header{position:fixed;top:0;left:0;right:0;z-index:90;transition:.4s var(--ease);
+  border-bottom:1px solid transparent;padding-top:var(--sat)}
+header.stuck{background:rgba(6,9,18,.82);border-bottom-color:var(--line)}
+@supports (backdrop-filter:blur(10px)) or (-webkit-backdrop-filter:blur(10px)){
+  header.stuck{-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);background:rgba(6,9,18,.72)}
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:var(--nav-h)}
+.logo{display:flex;align-items:center;gap:11px;font-weight:800;min-width:0}
+.logo-mark{width:36px;height:36px;flex:none;border-radius:11px;display:flex;align-items:center;justify-content:center;
+  background:var(--grad);color:#04070f;font:800 13px/1 var(--mono);box-shadow:0 6px 22px -6px rgba(34,211,238,.7)}
+.logo small{display:block;font:500 10px/1.2 var(--mono);color:var(--txt3);letter-spacing:.16em}
+.nav-links{display:flex;gap:4px}
+.nav-links a{padding:9px 14px;border-radius:999px;font-size:14px;color:var(--txt2);transition:.3s var(--ease);position:relative;white-space:nowrap}
+.nav-links a.active{color:#fff;background:var(--surface2)}
+.nav-links a.active::after{content:"";position:absolute;left:50%;bottom:2px;margin-left:-7px;width:14px;height:2px;border-radius:2px;background:var(--cyan)}
+.nav-cta{display:flex;align-items:center;gap:12px}
+.nav-cta .btn{min-height:42px;padding:0 20px;font-size:13.5px}
+.burger{display:none;width:44px;height:44px;border-radius:12px;background:var(--surface);border:1px solid var(--line);cursor:pointer;padding:0}
+.burger span{display:block;width:18px;height:1.8px;background:#fff;margin:3.6px auto;transition:.3s var(--ease)}
+.burger.on span:nth-child(1){transform:translateY(5.4px) rotate(45deg)}
+.burger.on span:nth-child(2){opacity:0}
+.burger.on span:nth-child(3){transform:translateY(-5.4px) rotate(-45deg)}
+#mask{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(3,5,12,.6);z-index:85;opacity:0;pointer-events:none;transition:.3s}
+#mask.on{opacity:1;pointer-events:auto}
+
+/* ================= HERO ================= */
+.hero{padding:166px 0 90px;min-height:100vh;min-height:100svh;display:flex;align-items:center}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:58px;align-items:center;width:100%}
+.status{display:inline-flex;align-items:center;gap:9px;padding:7px 15px 7px 11px;border-radius:999px;
+  background:rgba(163,230,53,.08);border:1px solid rgba(163,230,53,.28);font:600 12px/1 var(--mono);color:#c9f56b;letter-spacing:.06em}
+.dot-live{width:7px;height:7px;flex:none;border-radius:50%;background:var(--lime);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(163,230,53,.6)}70%{box-shadow:0 0 0 9px rgba(163,230,53,0)}100%{box-shadow:0 0 0 0 rgba(163,230,53,0)}}
+.hero h1{font-size:clamp(42px,6.8vw,82px);line-height:1.05;letter-spacing:-.035em;margin:22px 0 10px;font-weight:850}
+.hero h1 .en{display:block;font:600 clamp(11px,1.3vw,15px)/1 var(--mono);letter-spacing:.4em;color:var(--txt3);margin-bottom:18px;text-transform:uppercase}
+.role{font-size:clamp(16px,2vw,22px);font-weight:650;min-height:1.6em}
+.role .cur{display:inline-block;width:9px;height:1.05em;background:var(--cyan);vertical-align:-3px;margin-left:3px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero p.lead{color:var(--txt2);font-size:15.5px;max-width:54ch;margin:18px 0 26px}
+.meta-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.meta{display:inline-flex;align-items:center;gap:8px;font:500 12.5px/1.4 var(--mono);color:var(--txt2);
+  padding:10px 13px;border-radius:10px;background:var(--surface);border:1px solid var(--line)}
+.meta b{color:var(--cyan);font-weight:600;font-family:var(--font)}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.stats{display:flex;gap:34px;margin-top:46px;flex-wrap:wrap}
+.stat b{display:block;font-size:clamp(26px,3vw,31px);font-weight:800;letter-spacing:-.02em;
+  background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.stat span{font:500 11.5px/1.4 var(--mono);color:var(--txt3);letter-spacing:.06em}
+
+/* 档案卡 */
+.terminal{border-radius:var(--rl);border:1px solid var(--line2);overflow:hidden;
+  background:linear-gradient(165deg,rgba(13,18,36,.94),rgba(6,9,18,.9));
+  box-shadow:0 40px 90px -40px rgba(0,0,0,.9),0 0 0 1px rgba(34,211,238,.08);
+  transform:perspective(1200px) rotateY(-7deg) rotateX(3deg);transition:.7s var(--ease)}
+@media (hover:hover) and (pointer:fine){.terminal:hover{transform:perspective(1200px) rotateY(0) rotateX(0) translateY(-6px)}}
+.t-bar{display:flex;align-items:center;gap:8px;padding:13px 16px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.03)}
+.t-bar i{width:10px;height:10px;flex:none;border-radius:50%;display:block}
+.t-bar .r{background:#ff5f57}.t-bar .y{background:#febc2e}.t-bar .g{background:#28c840}
+.t-bar span{margin-left:8px;font:500 11.5px/1 var(--mono);color:var(--txt3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.t-body{padding:22px;font:400 13px/2 var(--mono);color:#c8d3f5;overflow-x:auto}
+.t-body .k{color:var(--violet)}.t-body .s{color:var(--lime)}.t-body .p{color:var(--cyan)}.t-body .c{color:var(--txt3)}
+.t-body .ln{display:block;white-space:pre}
+.t-foot{display:flex;gap:8px;flex-wrap:wrap;padding:0 22px 22px}
+.chip{font:600 11px/1 var(--mono);padding:7px 11px;border-radius:8px;background:rgba(99,102,241,.12);border:1px solid rgba(99,102,241,.28);color:#b9c0ff}
+.hero-visual{position:relative}
+.float-badge{position:absolute;right:-14px;bottom:-22px;padding:14px 18px;border-radius:var(--rm);
+  background:rgba(8,12,24,.92);border:1px solid rgba(34,211,238,.3);
+  box-shadow:0 20px 50px -20px rgba(0,0,0,.9);animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-11px)}}
+.float-badge b{display:block;font-size:19px;color:var(--cyan);font-family:var(--mono)}
+.float-badge span{font:500 10.5px/1.4 var(--mono);color:var(--txt3);letter-spacing:.06em}
+
+/* ================= 跑马灯 ================= */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0;overflow:hidden;
+  background:linear-gradient(90deg,rgba(34,211,238,.05),rgba(168,85,247,.05));
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mq-track{display:flex;gap:52px;width:max-content;animation:mq 30s linear infinite}
+.mq-track span{font:700 14px/1 var(--font);color:var(--txt3);letter-spacing:.08em;display:flex;align-items:center;gap:52px;white-space:nowrap}
+.mq-track span::after{content:"◆";color:rgba(34,211,238,.5);font-size:9px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ================= 自我评价 ================= */
+.eval-grid{display:grid;grid-template-columns:.72fr 1.28fr;gap:52px;align-items:start}
+.id-card{padding:22px;border-radius:var(--rl);border:1px solid var(--line);background:var(--surface);display:grid;gap:12px}
+.avatar{aspect-ratio:1/1;border-radius:var(--rm);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;margin-bottom:6px;
+  background:radial-gradient(80% 60% at 30% 20%,rgba(34,211,238,.4),transparent 60%),
+             radial-gradient(70% 70% at 80% 80%,rgba(168,85,247,.42),transparent 60%),linear-gradient(160deg,#111a35,#070b16)}
+.avatar b{font:850 clamp(40px,6vw,54px)/1 var(--font);letter-spacing:-.04em;z-index:1;
+  background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.avatar::after{content:"";position:absolute;top:0;left:0;right:0;bottom:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:24px 24px}
+.id-row{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;align-items:baseline}
+.id-row span{color:var(--txt3);font:500 11px/1.6 var(--mono);letter-spacing:.1em;flex:none}
+.id-row b{font-weight:600;text-align:right;word-break:break-all}
+.eval-body{padding:32px 34px}
+.eval-body p{margin:0 0 16px;font-size:15px;color:var(--txt2)}
+.eval-body p:last-of-type{margin-bottom:0}
+.eval-body p b{color:var(--txt)}
+.eval-tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:24px;padding-top:22px;border-top:1px dashed var(--line)}
+
+/* ================= 时间轴 ================= */
+.tl{position:relative;padding-left:34px}
+.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:1px;background:linear-gradient(180deg,var(--cyan),var(--indigo),var(--violet),transparent)}
+.tl-item{position:relative;padding:0 0 28px}
+.tl-item::before{content:"";position:absolute;left:-30px;top:28px;width:11px;height:11px;border-radius:50%;background:#05070d;
+  border:2px solid var(--cyan);box-shadow:0 0 0 4px rgba(34,211,238,.12);z-index:2}
+.exp{padding:28px 30px}
+.exp-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.exp h3{margin:0;font-size:20px;letter-spacing:-.01em}
+.exp .co{font-size:14.5px;color:var(--cyan);font-weight:600;margin-top:5px}
+.exp time{font:600 11.5px/1 var(--mono);color:var(--txt2);letter-spacing:.06em;padding:9px 12px;border-radius:8px;
+  background:rgba(255,255,255,.05);border:1px solid var(--line);white-space:nowrap}
+.exp .brief{font-size:13.8px;color:var(--txt3);margin:14px 0 0;padding-left:13px;border-left:2px solid rgba(99,102,241,.4)}
+.exp ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:11px}
+.exp li{position:relative;padding-left:20px;font-size:14.2px;color:var(--txt2)}
+.exp li::before{content:"";position:absolute;left:2px;top:11px;width:6px;height:6px;border-radius:2px;background:var(--grad);transform:rotate(45deg)}
+.exp li b{color:var(--txt);font-weight:650}
+.kpis{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;padding-top:18px;border-top:1px dashed var(--line)}
+.kpi{padding:11px 15px;border-radius:12px;background:rgba(34,211,238,.06);border:1px solid rgba(34,211,238,.2);min-width:106px;flex:1 1 auto}
+.kpi b{display:block;font:800 17px/1.4 var(--mono);color:var(--cyan);word-break:break-word}
+.kpi span{font-size:11.5px;color:var(--txt3)}
+.kpi.v{background:rgba(168,85,247,.07);border-color:rgba(168,85,247,.24)}.kpi.v b{color:#c99bff}
+.kpi.l{background:rgba(163,230,53,.06);border-color:rgba(163,230,53,.22)}.kpi.l b{color:#c9f56b}
+
+/* ================= 技能 ================= */
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.skill{padding:28px}
+.skill .ico{width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:20px;
+  background:linear-gradient(140deg,rgba(34,211,238,.18),rgba(99,102,241,.18));border:1px solid var(--line2)}
+.skill-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0 8px;flex-wrap:wrap}
+.skill h3{margin:0;font-size:17.5px}
+.lvl{font:600 10.5px/1 var(--mono);letter-spacing:.1em;padding:6px 9px;border-radius:7px;
+  background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.28);color:var(--cyan);white-space:nowrap}
+.skill p{margin:0;font-size:13.8px;color:var(--txt2)}
+
+/* ================= 教育 ================= */
+.edu-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}
+.edu{padding:32px}
+.edu h3{margin:14px 0 6px;font-size:clamp(19px,2.4vw,22px)}
+.edu .major{color:var(--cyan);font-weight:650;font-size:15px}
+.edu time{font:600 11.5px/1 var(--mono);color:var(--txt3);letter-spacing:.1em}
+.course{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.club{padding:32px;display:flex;flex-direction:column;justify-content:center}
+.club .big{font:800 40px/1 var(--mono);background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.club h4{margin:14px 0 8px;font-size:17px}
+.club p{margin:0;font-size:13.8px;color:var(--txt2)}
+
+/* ================= 联系 ================= */
+.cta{position:relative;padding:60px 50px;border-radius:var(--rx);overflow:hidden;text-align:center;
+  border:1px solid rgba(34,211,238,.24);
+  background:radial-gradient(80% 130% at 50% 0%,rgba(99,102,241,.28),transparent 62%),
+             linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.015))}
+.cta::before{content:"";position:absolute;top:0;left:0;right:0;bottom:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1px);background-size:26px 26px;opacity:.5;
+  -webkit-mask-image:radial-gradient(70% 70% at 50% 50%,#000,transparent);mask-image:radial-gradient(70% 70% at 50% 50%,#000,transparent)}
+.cta h2{position:relative;font-size:clamp(25px,4.2vw,42px);margin:18px 0 14px;letter-spacing:-.025em}
+.cta p{position:relative;color:var(--txt2);max-width:56ch;margin:0 auto 28px}
+.contact-grid{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(212px,1fr));gap:14px}
+.cc{display:flex;align-items:center;gap:13px;padding:16px 18px;border-radius:var(--rm);
+  background:rgba(6,10,20,.6);border:1px solid var(--line);transition:.35s var(--ease);text-align:left;min-width:0}
+.cc i{flex:none;width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:15px;
+  background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.25)}
+.cc div{min-width:0}
+.cc span{display:block;font:500 10.5px/1.4 var(--mono);color:var(--txt3);letter-spacing:.14em}
+.cc b{font-size:14px;font-weight:650;word-break:break-all}
+footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--txt3)}
+.foot span{word-break:break-all}
+#top{position:fixed;right:22px;bottom:calc(22px + var(--sab));z-index:80;width:46px;height:46px;border-radius:14px;
+  display:flex;align-items:center;justify-content:center;background:rgba(8,12,24,.9);border:1px solid var(--line2);
+  cursor:pointer;opacity:0;pointer-events:none;transition:.35s var(--ease);color:#fff}
+#top.show{opacity:1;pointer-events:auto}
+
+/* ================= 移动端底部快捷条 ================= */
+.dock{display:none;position:fixed;left:0;right:0;bottom:0;z-index:88;
+  padding:10px 14px calc(10px + var(--sab));gap:9px;
+  background:rgba(6,9,18,.94);border-top:1px solid var(--line)}
+@supports (backdrop-filter:blur(10px)) or (-webkit-backdrop-filter:blur(10px)){
+  .dock{-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);background:rgba(6,9,18,.82)}
+}
+.dock a,.dock button{flex:1;min-height:46px;display:flex;align-items:center;justify-content:center;gap:7px;
+  border-radius:12px;font:650 13.5px/1 var(--font);border:1px solid var(--line);background:var(--surface);color:var(--txt);cursor:pointer}
+.dock .primary{background:var(--grad);color:#04070f;border-color:transparent}
+.dock a:active,.dock button:active{transform:scale(.97)}
+
+/* ================= 响应式 ================= */
+@media (max-width:1080px){
+  .hero-grid{gap:40px}
+  .eval-grid{grid-template-columns:.85fr 1.15fr;gap:36px}
+}
+@media (max-width:980px){
+  :root{--nav-h:66px}
+  .hero-grid,.eval-grid,.edu-grid{grid-template-columns:1fr;gap:40px}
+  .hero{padding:120px 0 76px;min-height:auto}
+  .terminal{transform:none}
+  .nav-links{position:fixed;left:14px;right:14px;top:calc(var(--nav-h) + var(--sat) + 8px);z-index:86;
+    flex-direction:column;gap:4px;padding:14px;display:none;max-height:70vh;overflow-y:auto;
+    background:rgba(8,12,24,.98);border:1px solid var(--line);border-radius:var(--rl);box-shadow:0 30px 70px -30px #000}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 16px;font-size:15px;border-radius:12px}
+  .nav-links a.active::after{display:none}
+  .burger{display:block}
+  .nav-cta .btn{display:none}
+  section{padding:76px 0}
+  .cta{padding:40px 22px}
+  .id-card{max-width:420px}
+}
+@media (max-width:760px){
+  .wrap{padding:0 16px}
+  .dock{display:flex}
+  body{padding-bottom:calc(72px + var(--sab))}
+  #top{bottom:calc(84px + var(--sab));right:14px;width:42px;height:42px}
+  /* 移动端性能降级：减少模糊与动画 */
+  .aurora{filter:blur(56px);opacity:.42}
+  .bg-noise{animation:none}
+  .bg-grid{height:40vh;background-size:56px 56px}
+  .card{-webkit-backdrop-filter:none;backdrop-filter:none;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.025))}
+  .exp,.eval-body,.edu,.club,.skill{padding:22px 18px}
+  .stats{gap:20px 26px;margin-top:36px}
+  .stat{flex:1 1 40%}
+  .float-badge{right:6px;bottom:-14px;padding:11px 14px}
+  .tl{padding-left:24px}
+  .tl-item::before{left:-20px;top:24px}
+  .exp-top{gap:10px}
+  .exp time{order:-1}
+  .kpi{min-width:calc(50% - 5px)}
+  .hero-actions .btn{flex:1 1 100%}
+  .t-body{font-size:12px;padding:18px}
+  .contact-grid{grid-template-columns:1fr}
+  .marquee{padding:16px 0}
+  .mq-track{gap:36px;animation-duration:24s}
+  .mq-track span{gap:36px;font-size:13px}
+}
+@media (max-width:380px){
+  .hero h1{font-size:38px}
+  .kpi{min-width:100%}
+  .meta{font-size:11.5px}
+}
+/* 横屏手机：避免满屏高度挤压 */
+@media (max-height:520px) and (orientation:landscape){
+  .hero{min-height:auto;padding:110px 0 60px}
+  .bg-grid{height:34vh}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition-duration:.01ms!important}
+  .rv{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+@media print{
+  .bg-stack,#prog,header,#top,.marquee,.hero-actions,.float-badge,.dock,#mask{display:none!important}
+  body{background:#fff;color:#111;padding-bottom:0}
+  .card,.exp,.cta,.meta,.kpi,.id-card,.cc,.tag,.chip{background:#fff!important;border-color:#ddd!important;color:#111!important;box-shadow:none!important}
+  .grad-txt,.stat b,.club .big,.avatar b{-webkit-text-fill-color:#111;color:#111}
+  .sec-sub,.exp li,.skill p,.eval-body p,.hl,.exp .co,.edu .major,.lvl{color:#333!important}
+  section{padding:14px 0;break-inside:avoid}
+  .rv{opacity:1!important;transform:none!important}
+  .hero{min-height:auto;padding:0 0 12px}
+  a[href^="tel"],a[href^="mailto"]{color:#111!important}
+}
+</style>
+</head>
+<body>
+
+<div class="bg-stack" aria-hidden="true">
+  <div class="bg-base"></div>
+  <div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div>
+  <div class="bg-dots"></div><canvas id="net"></canvas>
+  <div class="bg-horizon"></div><div class="bg-grid"></div>
+  <div class="bg-scan"></div><div class="bg-noise"></div><div class="bg-vig"></div>
+</div>
+<div id="prog"></div>
+<div id="mask"></div>
+
+<header id="hd">
+  <div class="wrap nav">
+    <a href="#home" class="logo"><span class="logo-mark">ZW</span><span>张伟哲<small>RESUME</small></span></a>
+    <nav class="nav-links" id="menu">
+      <a href="#home" class="active">首页</a>
+      <a href="#eval">自我评价</a>
+      <a href="#exp">工作经历</a>
+      <a href="#skills">专业技能</a>
+      <a href="#campus">项目 / 校园</a>
+      <a href="#edu">教育经历</a>
+      <a href="#contact">联系</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-primary">联系我</a>
+      <button class="burger" id="burger" aria-label="打开菜单" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="status rv"><i class="dot-live"></i>PERSONAL RESUME / 个人简历</span>
+      <h1 class="rv"><span class="en">Zhang Weizhe</span><span class="grad-txt">张伟哲</span></h1>
+      <div class="role rv"><span id="type"></span><span class="cur"></span></div>
+      <p class="lead rv">具备工程资料、技术文档与人力资源招聘的复合实习经历，工作细致、执行力强，注重流程规范与结果闭环。</p>
+      <div class="meta-row rv">
+        <span class="meta">性别 <b>男</b></span>
+        <span class="meta">院校 <b>泉州工程职业技术学院</b></span>
+        <span class="meta">专业 <b>市政工程技术</b></span>
+      </div>
+      <div class="hero-actions rv">
+        <a href="#exp" class="btn btn-primary">查看工作经历
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="btn btn-ghost" type="button" onclick="window.print()">打印 / 导出 PDF</button>
+      </div>
+      <div class="stats rv">
+        <div class="stat"><b data-num="320" data-suffix="+">0</b><span>技术文档归档（份）</span></div>
+        <div class="stat"><b data-num="500" data-suffix="+">0</b><span>候选人沟通（人次）</span></div>
+        <div class="stat"><b data-num="200" data-suffix="+">0</b><span>协调面试（场）</span></div>
+        <div class="stat"><b data-num="17">0</b><span>CAD 图纸（张）</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual rv">
+      <div class="terminal">
+        <div class="t-bar"><i class="r"></i><i class="y"></i><i class="g"></i><span>~/zhangweizhe/resume.json</span></div>
+        <div class="t-body">
+<span class="ln"><span class="c">// 工作细致 · 执行力强 · 结果闭环</span></span>
+<span class="ln"><span class="k">export const</span> <span class="p">resume</span> = {</span>
+<span class="ln">  name: <span class="s">'张伟哲'</span>, gender: <span class="s">'男'</span>,</span>
+<span class="ln">  major: <span class="s">'市政工程技术'</span>,</span>
+<span class="ln">  intern: [<span class="s">'资料员'</span>, <span class="s">'技术员实习生'</span>, <span class="s">'人力实习生'</span>],</span>
+<span class="ln">  tools: [<span class="s">'Excel'</span>, <span class="s">'CAD'</span>, <span class="s">'BOSS直聘'</span>, <span class="s">'Gemini/GPT'</span>],</span>
+<span class="ln">  doc_missing: <span class="s">'21.9% → 3.1%'</span>,</span>
+<span class="ln">  search_eff: <span class="s">'+45%'</span>, hire_eff: <span class="s">'+40%'</span></span>
+<span class="ln">};</span>
+        </div>
+        <div class="t-foot">
+          <span class="chip">台账管理</span><span class="chip">流程优化</span>
+          <span class="chip">CAD 绘图</span><span class="chip">提示词工程</span>
+        </div>
+      </div>
+      <div class="float-badge"><b>95%</b><span>图纸一次性通过率</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee">
+  <div class="mq-track">
+    <span>工程资料</span><span>工作票开具与归档</span><span>技术文档分类归档</span><span>完整性核查</span><span>CAD 绘图</span><span>Excel 数据透视表</span><span>函数公式</span><span>BOSS直聘</span><span>面试协调</span><span>分类人才库</span><span>提示词工程</span><span>思维导图</span>
+    <span>工程资料</span><span>工作票开具与归档</span><span>技术文档分类归档</span><span>完整性核查</span><span>CAD 绘图</span><span>Excel 数据透视表</span><span>函数公式</span><span>BOSS直聘</span><span>面试协调</span><span>分类人才库</span><span>提示词工程</span><span>思维导图</span>
+  </div>
+</div>
+
+<!-- 自我评价 -->
+<section id="eval">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Self Evaluation</span>
+      <h2 class="sec-title">自我<span class="grad-txt">评价</span></h2>
+    </div>
+    <div class="eval-grid">
+      <div class="id-card rv">
+        <div class="avatar"><b>ZWZ</b></div>
+        <div class="id-row"><span>NAME</span><b>张伟哲</b></div>
+        <div class="id-row"><span>GENDER</span><b>男</b></div>
+        <div class="id-row"><span>PHONE</span><b>13559978761</b></div>
+        <div class="id-row"><span>EMAIL</span><b style="font-size:12.5px">13559978761@163.com</b></div>
+        <div class="id-row"><span>WECHAT</span><b>wswj086607</b></div>
+      </div>
+      <div class="card eval-body rv">
+        <p>具备<b>工程资料、技术文档与人力资源招聘</b>的复合实习经历，工作细致、执行力强，注重流程规范与结果闭环。</p>
+        <p>在<b>资料员</b>岗位中，负责 <span class="hl">50 人</span>考勤与工资核算支持，按月均 <span class="hl">75 张以上</span>工作票完成开具、审批跟踪与归档，并优化工人工作天数及工资记录流程，减少遗漏返工。</p>
+        <p>在<b>技术员实习</b>中，独立完成技术文档分类归档 <span class="hl">320 余份</span>，建立完整性核查与缺失文件追溯补全台账，将文档缺失率从 <span class="hl">21.9%</span>降至 <span class="hl">3.1%</span>，检索效率提升 <span class="hl">45%</span>，并使用 CAD 完成及优化图纸 <span class="hl">17 张</span>，图纸一次性通过率达 <span class="hl">95%</span>。</p>
+        <p>在<b>人力实习</b>中，累计电话沟通候选人 <span class="hl">500 余人次</span>、协调面试 <span class="hl">200 余场</span>，通过流程优化将简历筛选效率从 <span class="hl">2 分钟/份</span>提升至 <span class="hl">1.2 分钟/份</span>，助力到岗效率提升 <span class="hl">40%</span>。</p>
+        <p>熟练使用 Excel 高级功能、CAD 及 BOSS直聘等工具，具备较强的学习适应能力、跨部门沟通协调能力和数据台账管理意识，能够快速融入新岗位并通过流程优化解决实际问题。</p>
+        <div class="eval-tags">
+          <span class="tag">工作细致</span><span class="tag">执行力强</span><span class="tag">流程规范</span>
+          <span class="tag">结果闭环</span><span class="tag">学习适应能力</span><span class="tag">跨部门沟通协调</span><span class="tag">数据台账管理意识</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 工作经历 -->
+<section id="exp">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Work Experience</span>
+      <h2 class="sec-title">工作<span class="grad-txt">经历</span></h2>
+    </div>
+    <div class="tl">
+
+      <div class="tl-item rv">
+        <div class="card exp">
+          <div class="exp-top">
+            <div><h3>资料员</h3><div class="co">湖南华邦建设有限公司</div></div>
+            <time>2026.07 — 2026.11</time>
+          </div>
+          <ul>
+            <li><b>数据整合：</b>负责 <span class="hl">50 人</span>考勤与工资核算支持，建立工人工作天数及工资记录文档台账。</li>
+            <li><b>工作票管理：</b>按电力工程基建规范开具工作票，月均 <span class="hl">75 张以上</span>、累计约 <span class="hl">300 余份</span>，跟踪审批与闭环归档。</li>
+            <li><b>文档对接：</b>负责对接公司文档编制、传递与归档 <span class="hl">20 余份</span>，统一命名和台账登记。</li>
+            <li><b>外业参与：</b>参与电塔分坑复测 <span class="hl">10 余基</span>，整理外业记录并归档。</li>
+            <li><b>流程优化：</b>优化工人工作天数与工资文档管理流程，提升核对查询效率，减少遗漏返工。</li>
+          </ul>
+          <div class="kpis">
+            <div class="kpi"><b>50 人</b><span>考勤与工资核算支持</span></div>
+            <div class="kpi"><b>75+ / 月</b><span>工作票开具</span></div>
+            <div class="kpi v"><b>300+</b><span>工作票累计（份）</span></div>
+            <div class="kpi l"><b>10 余基</b><span>电塔分坑复测</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item rv">
+        <div class="card exp">
+          <div class="exp-top">
+            <div><h3>技术员实习生</h3><div class="co">福建华能电气有限公司</div></div>
+            <time>2026.01 — 2026.06</time>
+          </div>
+          <p class="brief">规范公司技术文档管理、保障文档完整性，同时支撑技术交底需求，需系统性推进文档整理补全与标准化图纸绘制工作。核心任务包括：电气类技术文档（含说明书、参数表、审批文件等）的分类归档、缺失项排查与补全，绘制优化图纸，建立文档管理闭环机制。</p>
+          <ul>
+            <li><b>分类归档：</b>按项目维度与文档类型梳理归档各类技术文档 <span class="hl">320 余份</span>。</li>
+            <li><b>核查补全：</b>制定“文档完整性核查清单”，通过交叉核对台账、对接技术部门及历史项目负责人，排查并补全缺失文件 <span class="hl">70 份</span>（含历史项目缺失文件 <span class="hl">35 份</span>）。</li>
+            <li><b>图纸绘制：</b>使用 CAD 工具独立完成防爆盒图纸、零配件图纸 <span class="hl">15 张</span>，配合技术主管优化修改图纸 <span class="hl">2 张</span>。</li>
+            <li><b>闭环机制：</b>建立《缺失文件登记-追溯-补全》闭环台账，最终形成标准化文档管理目录。</li>
+            <li><b>最终成果：</b>文档检索效率提升 <span class="hl">45%</span>，文档缺失率从 <span class="hl">21.9%</span>降至 <span class="hl">3.1%</span>，历史项目文档完整率达 <span class="hl">93.8%</span>；图纸一次性通过率达 <span class="hl">95%</span>，有效减少因文档缺失或图纸误差导致的工作延误。</li>
+          </ul>
+          <div class="kpis">
+            <div class="kpi"><b>21.9% → 3.1%</b><span>文档缺失率</span></div>
+            <div class="kpi"><b>+45%</b><span>文档检索效率</span></div>
+            <div class="kpi v"><b>93.8%</b><span>历史项目文档完整率</span></div>
+            <div class="kpi l"><b>95%</b><span>图纸一次性通过率</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item rv">
+        <div class="card exp">
+          <div class="exp-top">
+            <div><h3>人力实习生</h3><div class="co">厦门朴朴电子商务有限公司</div></div>
+            <time>2025.08 — 2026.02</time>
+          </div>
+          <ul>
+            <li><b>一线岗位招聘执行：</b>聚焦门店分拣员、库控员、配送员等一线岗位招聘，通过 BOSS直聘、门店内推等渠道筛选简历，电话沟通候选人 <span class="hl">500 余人次</span>；清晰传达岗位薪资、排班制度等核心信息，解答任职疑问。</li>
+            <li><b>账号运营：</b>从 0 到 1 运营账号，累计发布 <span class="hl">30+ 篇</span>招聘帖子，累计获赞 <span class="hl">200+</span>，吸引并筛选出 <span class="hl">100+ 名</span>精准候选人；团队 30 人 <span class="hl">TOP 8</span>。</li>
+            <li><b>面试全流程协调：</b>统筹候选人与面试官时间，发送面试通知及注意事项，协调线下面试安排 <span class="hl">200 余场</span>，处理临时改期等突发情况，同步收集面试双向反馈，保障招聘流程顺畅。</li>
+            <li><b>招聘流程优化支持：</b>通过流程优化，将单简历筛选效率从 <span class="hl">2 分钟/份</span>提升至 <span class="hl">1.2 分钟/份</span>；整理候选人信息并建立分类人才库，定期更新招聘进度台账，协助输出岗位补编进度报告，为一线门店快速补员提供支持，到岗周期在三天内，助力招聘到岗效率提升 <span class="hl">40%</span>。</li>
+          </ul>
+          <div class="kpis">
+            <div class="kpi"><b>500+</b><span>候选人电话沟通</span></div>
+            <div class="kpi"><b>200+</b><span>线下面试协调</span></div>
+            <div class="kpi v"><b>2 → 1.2 min</b><span>单份简历筛选</span></div>
+            <div class="kpi l"><b>+40%</b><span>招聘到岗效率</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 专业技能 -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Professional Skills</span>
+      <h2 class="sec-title">专业<span class="grad-txt">技能</span></h2>
+    </div>
+    <div class="skill-grid">
+      <div class="card skill rv">
+        <div class="ico">✦</div>
+        <div class="skill-head"><h3>AI 工具 / 提示词工程</h3><span class="lvl">熟练 · 擅长</span></div>
+        <p>熟练运用主流大模型 Gemini、GPT 等 AI 工具，擅长提示词工程。</p>
+      </div>
+      <div class="card skill rv">
+        <div class="ico">☏</div>
+        <div class="skill-head"><h3>BOSS直聘等招聘软件</h3><span class="lvl">精通</span></div>
+        <p>精通 BOSS直聘等招聘软件的操作逻辑与功能模块，可借助平台工具快速定位目标候选人，显著提升招聘流程效率与人员适配率。</p>
+      </div>
+      <div class="card skill rv">
+        <div class="ico">✎</div>
+        <div class="skill-head"><h3>CAD 绘图</h3><span class="lvl">熟练 · 擅长</span></div>
+        <p>熟练使用 CAD 绘图，并擅长对图纸进行精细化优化与润色，可提升图纸的专业性与可读性。</p>
+      </div>
+      <div class="card skill rv">
+        <div class="ico">▦</div>
+        <div class="skill-head"><h3>Excel 高级功能</h3><span class="lvl">熟练</span></div>
+        <p>熟练使用 Excel 高级功能（数据透视表、函数公式），可优化数据流程、提升报表效率。</p>
+      </div>
+      <div class="card skill rv">
+        <div class="ico">⌘</div>
+        <div class="skill-head"><h3>思维导图 / 表格设计</h3><span class="lvl">掌握基础</span></div>
+        <p>掌握基础思维导图、表格设计工具。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 项目 / 校园 -->
+<section id="campus">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Projects &amp; Campus</span>
+      <h2 class="sec-title">项目经历 <span class="grad-txt">|</span> 校园经历</h2>
+    </div>
+    <div class="tl">
+
+      <div class="tl-item rv">
+        <div class="card exp">
+          <div class="exp-top">
+            <div><h3>施工组织设计实训</h3><div class="co">实训组长</div></div>
+            <time>2025.05 — 2025.06</time>
+          </div>
+          <ul>
+            <li><b>任务统筹与分工：</b>作为组长，负责统筹测量数据整理、施工进度计算及团队分工协调，指导组员掌握进度计算方法。</li>
+            <li><b>方法优化：</b>拆解任务为“测量数据核验 → 进度公式标准化 → 分工表制定”三步骤，用 Excel 建立进度计算模板（含自动求和、数据校验功能），简化组员操作；每日召开 10 分钟同步会，用思维导图梳理问题，针对性指导 3 名组员完成横道图绘制。</li>
+            <li><b>成果：</b>团队提前 <span class="hl">1 天</span>完成实训报告，数据准确率达 <span class="hl">100%</span>，获评“优秀实训小组”，个人总结被选为班级案例。</li>
+          </ul>
+          <div class="kpis">
+            <div class="kpi"><b>100%</b><span>数据准确率</span></div>
+            <div class="kpi v"><b>提前 1 天</b><span>完成实训报告</span></div>
+            <div class="kpi l"><b>优秀实训小组</b><span>个人总结入选班级案例</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item rv">
+        <div class="card exp">
+          <div class="exp-top">
+            <div><h3>市政工程测量实训</h3><div class="co">实训成员</div></div>
+            <time>2024.12 — 2025.01</time>
+          </div>
+          <ul>
+            <li><b>仪器操作与数据记录：</b>负责全站仪操作、数据记录及误差校准，配合团队完成水准测量与成果汇总。</li>
+            <li><b>教程制作与效率提升：</b>提前研究全站仪说明书，录制 <span class="hl">3 分钟</span>操作教程视频发至小组群，帮助组员快速掌握按键功能；用 Excel 设计数据记录表，自动计算误差值并标红异常数据，减少人工核对时间。</li>
+            <li><b>成果：</b>团队测量误差控制在 <span class="hl">±3cm</span>内，较实训标准提升 <span class="hl">40%</span>，数据汇总效率提升 <span class="hl">50%</span>。</li>
+          </ul>
+          <div class="kpis">
+            <div class="kpi"><b>±3cm</b><span>团队测量误差</span></div>
+            <div class="kpi v"><b>+40%</b><span>优于实训标准</span></div>
+            <div class="kpi l"><b>+50%</b><span>数据汇总效率</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 教育 -->
+<section id="edu">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Education</span>
+      <h2 class="sec-title">教育<span class="grad-txt">经历</span></h2>
+    </div>
+    <div class="edu-grid">
+      <div class="card edu rv">
+        <time>2023.09 — 2026.06</time>
+        <h3>泉州工程职业技术学院</h3>
+        <div class="major">市政工程技术</div>
+        <p class="sec-sub" style="margin-top:16px;font-size:14px">主修课程</p>
+        <div class="course">
+          <span class="tag">市政工程招投标与合同管理</span>
+          <span class="tag">市政工程施工组织设计</span>
+          <span class="tag">市政道路设计</span>
+          <span class="tag">市政道路施工技术</span>
+        </div>
+      </div>
+      <div class="card club rv">
+        <div class="big">+30%</div>
+        <h4>在校职务：乒乓球社副社长</h4>
+        <p>期间负责活动执行、部门协作辅助及活动效果优化相关工作，提升活动参与率 30%，增强社团成员凝聚力。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 联系 -->
+<section id="contact">
+  <div class="wrap">
+    <div class="cta rv">
+      <span class="eyebrow">Contact</span>
+      <h2>联系<span class="grad-txt">方式</span></h2>
+      <p>工作细致、执行力强，注重流程规范与结果闭环；能够快速融入新岗位并通过流程优化解决实际问题。</p>
+      <div class="contact-grid">
+        <a class="cc" href="tel:13559978761"><i>☏</i><div><span>PHONE</span><b>13559978761</b></div></a>
+        <a class="cc" href="mailto:13559978761@163.com"><i>✉</i><div><span>EMAIL</span><b>13559978761@163.com</b></div></a>
+        <div class="cc"><i>◉</i><div><span>WECHAT</span><b>wswj086607</b></div></div>
+      </div>
+      <div class="hero-actions" style="justify-content:center;margin-top:26px">
+        <a href="tel:13559978761" class="btn btn-primary">电话联系</a>
+        <button class="btn btn-ghost" type="button" onclick="window.print()">打印 / 导出 PDF</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 张伟哲 · 个人简历</span>
+    <span style="font-family:var(--mono);font-size:12px">13559978761 · 13559978761@163.com</span>
+  </div>
+</footer>
+
+<button id="top" type="button" aria-label="回到顶部">
+  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<!-- 移动端底部快捷条（仅真实联系方式） -->
+<div class="dock">
+  <a class="primary" href="tel:13559978761">☏ 电话</a>
+  <a href="mailto:13559978761@163.com">✉ 邮箱</a>
+  <button type="button" onclick="window.print()">⎙ PDF</button>
+</div>
+
+<script>
+(function(){
+'use strict';
+var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
+var isTouch = window.matchMedia && matchMedia('(hover:none)').matches;
+
+/* ---------- 背景节点网络（移动端自动降级） ---------- */
+(function(){
+  var c=document.getElementById('net'); if(!c||!c.getContext) return;
+  var x=c.getContext('2d'), w=0,h=0,pts=[],mouse={x:-999,y:-999},raf=null,running=false;
+  function dpr(){var d=window.devicePixelRatio||1;return Math.min(d, isTouch?1.5:2);}
+  function size(){
+    w=c.clientWidth||window.innerWidth; h=c.clientHeight||window.innerHeight;
+    var r=dpr(); c.width=Math.round(w*r); c.height=Math.round(h*r);
+    x.setTransform(r,0,0,r,0,0);
+    var density = isTouch?26000:17000, cap = isTouch?38:78;
+    var n=Math.max(14,Math.min(cap,Math.round(w*h/density)));
+    pts=[]; for(var i=0;i<n;i++){pts.push({x:Math.random()*w,y:Math.random()*h,
+      vx:(Math.random()-.5)*.22,vy:(Math.random()-.5)*.22,r:Math.random()*1.5+.6});}
+  }
+  function frame(){
+    x.clearRect(0,0,w,h);
+    var i,j,p,a,b,d;
+    for(i=0;i<pts.length;i++){
+      p=pts[i]; p.x+=p.vx; p.y+=p.vy;
+      if(p.x<0||p.x>w)p.vx*=-1; if(p.y<0||p.y>h)p.vy*=-1;
+      if(!isTouch){ d=Math.hypot(p.x-mouse.x,p.y-mouse.y);
+        if(d<150&&d>0){p.x+=(p.x-mouse.x)/d*.5;p.y+=(p.y-mouse.y)/d*.5;} }
+      x.beginPath(); x.arc(p.x,p.y,p.r,0,6.283); x.fillStyle='rgba(140,200,255,.55)'; x.fill();
+    }
+    var lim = isTouch?110:128;
+    for(i=0;i<pts.length;i++)for(j=i+1;j<pts.length;j++){
+      a=pts[i];b=pts[j];d=Math.hypot(a.x-b.x,a.y-b.y);
+      if(d<lim){x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);
+        x.strokeStyle='rgba(34,211,238,'+(1-d/lim)*.2+')';x.lineWidth=.7;x.stroke();}
+    }
+    raf=requestAnimationFrame(frame);
+  }
+  function start(){ if(running||reduce)return; running=true; frame(); }
+  function stop(){ running=false; if(raf)cancelAnimationFrame(raf); raf=null; }
+  var t=null;
+  function onResize(){ clearTimeout(t); t=setTimeout(function(){size();},180); }
+  size();
+  window.addEventListener('resize',onResize);
+  window.addEventListener('orientationchange',onResize);
+  if(!isTouch){
+    window.addEventListener('mousemove',function(e){mouse.x=e.clientX;mouse.y=e.clientY;});
+    window.addEventListener('mouseout',function(){mouse.x=mouse.y=-999;});
+  }
+  document.addEventListener('visibilitychange',function(){ document.hidden?stop():start(); });
+  start();
+})();
+
+/* ---------- 滚动进度 / 导航高亮 ---------- */
+var hd=document.getElementById('hd'),prog=document.getElementById('prog'),topBtn=document.getElementById('top');
+var links=[].slice.call(document.querySelectorAll('.nav-links a'));
+var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+var ticking=false;
+function update(){
+  var s=window.pageYOffset||document.documentElement.scrollTop;
+  var max=document.body.scrollHeight-window.innerHeight;
+  prog.style.width=(max>0?(s/max*100):0)+'%';
+  if(s>30)hd.classList.add('stuck');else hd.classList.remove('stuck');
+  if(s>600)topBtn.classList.add('show');else topBtn.classList.remove('show');
+  var idx=0;
+  for(var i=0;i<secs.length;i++){ if(secs[i]&&secs[i].offsetTop-140<=s) idx=i; }
+  for(var k=0;k<links.length;k++){ links[k].classList.toggle('active',k===idx); }
+  ticking=false;
+}
+window.addEventListener('scroll',function(){ if(!ticking){ticking=true;requestAnimationFrame(update);} },{passive:true});
+window.addEventListener('resize',update);
+update();
+topBtn.onclick=function(){ window.scrollTo({top:0,behavior:reduce?'auto':'smooth'}); };
+
+/* ---------- 移动端抽屉菜单 ---------- */
+var menu=document.getElementById('menu'),burger=document.getElementById('burger'),mask=document.getElementById('mask');
+function setMenu(open){
+  menu.classList.toggle('open',open);
+  burger.classList.toggle('on',open);
+  mask.classList.toggle('on',open);
+  burger.setAttribute('aria-expanded',open?'true':'false');
+  document.body.classList.toggle('lock',open);
+}
+burger.onclick=function(){ setMenu(!menu.classList.contains('open')); };
+mask.onclick=function(){ setMenu(false); };
+menu.addEventListener('click',function(e){ if(e.target.tagName==='A') setMenu(false); });
+document.addEventListener('keydown',function(e){ if(e.key==='Escape') setMenu(false); });
+window.addEventListener('resize',function(){ if(window.innerWidth>980) setMenu(false); });
+
+/* ---------- 入场动画（含无 IO 兜底） ---------- */
+var rvs=[].slice.call(document.querySelectorAll('.rv'));
+if('IntersectionObserver' in window && !reduce){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  rvs.forEach(function(el,i){ el.style.transitionDelay=(i%4*70)+'ms'; io.observe(el); });
+}else{ rvs.forEach(function(el){el.classList.add('in');}); }
+
+/* ---------- 数字滚动 ---------- */
+var nums=[].slice.call(document.querySelectorAll('[data-num]'));
+function runNum(el){
+  var end=+el.getAttribute('data-num'), suf=el.getAttribute('data-suffix')||'', t0=null;
+  if(reduce){ el.textContent=end+suf; return; }
+  function step(t){ t0=t0||t; var p=Math.min((t-t0)/1300,1);
+    el.textContent=Math.round(end*(1-Math.pow(1-p,3)))+suf;
+    if(p<1)requestAnimationFrame(step); }
+  requestAnimationFrame(step);
+}
+if('IntersectionObserver' in window){
+  var io2=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ runNum(e.target); io2.unobserve(e.target); } });
+  },{threshold:.5});
+  nums.forEach(function(n){io2.observe(n);});
+}else{ nums.forEach(runNum); }
+
+/* ---------- 卡片聚光：仅鼠标设备 ---------- */
+if(!isTouch){
+  [].slice.call(document.querySelectorAll('.card')).forEach(function(el){
+    el.addEventListener('mousemove',function(e){
+      var r=el.getBoundingClientRect();
+      el.style.setProperty('--mx',(e.clientX-r.left)+'px');
+      el.style.setProperty('--my',(e.clientY-r.top)+'px');
+    });
+  });
+}
+
+/* ---------- 打字机：仅简历真实岗位 ---------- */
+(function(){
+  var el=document.getElementById('type'); if(!el)return;
+  var arr=['资料员','技术员实习生','人力实习生','市政工程技术'];
+  if(reduce){ el.textContent=arr[0]; return; }
+  var i=0,j=0,del=false;
+  (function tick(){
+    var s=arr[i]; j+=del?-1:1; el.textContent=s.slice(0,j);
+    var d=del?45:110;
+    if(!del&&j===s.length){d=1600;del=true;}
+    else if(del&&j===0){del=false;i=(i+1)%arr.length;d=320;}
+    setTimeout(tick,d);
+  })();
+})();
+
+/* ---------- 锚点平滑（兼容旧 Safari） ---------- */
+document.addEventListener('click',function(e){
+  var a=e.target.closest?e.target.closest('a[href^="#"]'):null;
+  if(!a)return;
+  var id=a.getAttribute('href'); if(id==='#'||id.length<2)return;
+  var t=document.querySelector(id); if(!t)return;
+  e.preventDefault(); setMenu(false);
+  var y=t.getBoundingClientRect().top+(window.pageYOffset||0)-(window.innerWidth>980?86:76);
+  try{ window.scrollTo({top:y,behavior:reduce?'auto':'smooth'}); }catch(err){ window.scrollTo(0,y); }
+  if(history.replaceState) history.replaceState(null,'',id);
+});
+})();
+</script>
+</body>
+</html>
