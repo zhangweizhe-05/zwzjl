@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <meta name="format-detection" content="telephone=no" />
 <meta name="theme-color" content="#05070d" />
-<title>张伟哲 · 个人简历</title>
-<meta name="description" content="张伟哲个人简历：具备工程资料、技术文档与人力资源招聘的复合实习经历。" />
+<title>张伟哲 · 项目助理 / AI 应用方向</title>
+<meta name="description" content="张伟哲个人作品集：项目协调、流程优化与 AI 提效方向。200+ 场面试统筹、320+ 份文档标准化归档、招聘账号 0→1 运营。" />
 <style>
-/* ================= TOKENS ================= */
+/* ================= SECTION: tokens ================= */
 :root{
   --base:#05070d;
   --surface:rgba(255,255,255,.035);--surface2:rgba(255,255,255,.06);
@@ -38,7 +38,7 @@ img,svg{max-width:100%}
 ::-webkit-scrollbar{width:9px}::-webkit-scrollbar-track{background:#05070d}
 ::-webkit-scrollbar-thumb{background:linear-gradient(var(--indigo),var(--cyan));border-radius:9px}
 
-/* ================= 背景 ================= */
+/* ================= SECTION: background ================= */
 .bg-stack{position:fixed;top:0;left:0;right:0;bottom:0;z-index:-1;overflow:hidden;pointer-events:none}
 .bg-base{position:absolute;top:0;left:0;right:0;bottom:0;background:
   linear-gradient(0deg,var(--base) 77.665%,transparent 90.609%),
@@ -71,7 +71,7 @@ img,svg{max-width:100%}
 @keyframes noise{0%{transform:translate(0,0)}33%{transform:translate(-3%,2%)}66%{transform:translate(2%,-3%)}}
 .bg-vig{position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(120% 90% at 50% 40%,transparent 45%,rgba(0,0,0,.62) 100%)}
 
-/* ================= 通用 ================= */
+/* ================= SECTION: common ================= */
 .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px}
 section{position:relative;padding:110px 0;scroll-margin-top:90px}
 .eyebrow{display:inline-flex;align-items:center;gap:9px;font:600 11.5px/1 var(--mono);letter-spacing:.22em;
@@ -96,7 +96,6 @@ h2.sec-title{font-size:clamp(26px,4vw,44px);line-height:1.2;margin:20px 0 12px;l
 @supports (backdrop-filter:blur(10px)) or (-webkit-backdrop-filter:blur(10px)){
   .card{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 }
-/* 仅鼠标设备启用悬浮效果，触屏不粘滞 */
 @media (hover:hover) and (pointer:fine){
   .btn-primary:hover{transform:translateY(-3px);box-shadow:0 18px 46px -12px rgba(99,102,241,.75)}
   .btn-ghost:hover{border-color:rgba(34,211,238,.6);background:rgba(34,211,238,.08);transform:translateY(-3px)}
@@ -113,7 +112,7 @@ h2.sec-title{font-size:clamp(26px,4vw,44px);line-height:1.2;margin:20px 0 12px;l
 .tag{font:500 11.5px/1.4 var(--font);padding:8px 11px;border-radius:8px;background:rgba(255,255,255,.05);
   border:1px solid var(--line);color:var(--txt2)}
 
-/* ================= 导航 ================= */
+/* ================= SECTION: nav ================= */
 #prog{position:fixed;top:0;left:0;height:2px;width:0;z-index:99;background:var(--grad);box-shadow:0 0 12px rgba(34,211,238,.8)}
 header{position:fixed;top:0;left:0;right:0;z-index:90;transition:.4s var(--ease);
   border-bottom:1px solid transparent;padding-top:var(--sat)}
@@ -140,7 +139,7 @@ header.stuck{background:rgba(6,9,18,.82);border-bottom-color:var(--line)}
 #mask{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(3,5,12,.6);z-index:85;opacity:0;pointer-events:none;transition:.3s}
 #mask.on{opacity:1;pointer-events:auto}
 
-/* ================= HERO ================= */
+/* ================= SECTION: hero ================= */
 .hero{padding:166px 0 90px;min-height:100vh;min-height:100svh;display:flex;align-items:center}
 .hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:58px;align-items:center;width:100%}
 .status{display:inline-flex;align-items:center;gap:9px;padding:7px 15px 7px 11px;border-radius:999px;
@@ -186,7 +185,7 @@ header.stuck{background:rgba(6,9,18,.82);border-bottom-color:var(--line)}
 .float-badge b{display:block;font-size:19px;color:var(--cyan);font-family:var(--mono)}
 .float-badge span{font:500 10.5px/1.4 var(--mono);color:var(--txt3);letter-spacing:.06em}
 
-/* ================= 跑马灯 ================= */
+/* ================= SECTION: marquee ================= */
 .marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0;overflow:hidden;
   background:linear-gradient(90deg,rgba(34,211,238,.05),rgba(168,85,247,.05));
   -webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);
@@ -196,7 +195,26 @@ header.stuck{background:rgba(6,9,18,.82);border-bottom-color:var(--line)}
 .mq-track span::after{content:"◆";color:rgba(34,211,238,.5);font-size:9px}
 @keyframes mq{to{transform:translateX(-50%)}}
 
-/* ================= 自我评价 ================= */
+/* ================= SECTION: works ================= */
+.work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.work{padding:28px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.work-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.w-status{font:600 10.5px/1 var(--mono);letter-spacing:.1em;padding:6px 10px;border-radius:7px;white-space:nowrap;
+  background:rgba(163,230,53,.09);border:1px solid rgba(163,230,53,.3);color:#c9f56b}
+.w-status.wip{background:rgba(255,255,255,.05);border-color:var(--line2);color:var(--txt2)}
+.work .ico{width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:20px;
+  background:linear-gradient(140deg,rgba(34,211,238,.18),rgba(99,102,241,.18));border:1px solid var(--line2)}
+.work h3{margin:0;font-size:17.5px;letter-spacing:-.01em}
+.work p{margin:0;font-size:13.8px;color:var(--txt2)}
+.work p b{color:var(--txt)}
+.w-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.w-note{font:500 11.5px/1.6 var(--mono);color:var(--txt3);border-top:1px dashed var(--line);padding-top:12px}
+.w-link{display:inline-flex;align-items:center;gap:8px;font:650 13px/1 var(--font);color:var(--cyan);padding:10px 0 2px}
+.w-link svg{flex:none}
+.work.placeholder{border-style:dashed;background:rgba(255,255,255,.02)}
+.work.placeholder::after{opacity:.2}
+
+/* ================= SECTION: eval ================= */
 .eval-grid{display:grid;grid-template-columns:.72fr 1.28fr;gap:52px;align-items:start}
 .id-card{padding:22px;border-radius:var(--rl);border:1px solid var(--line);background:var(--surface);display:grid;gap:12px}
 .avatar{aspect-ratio:1/1;border-radius:var(--rm);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;margin-bottom:6px;
@@ -215,7 +233,7 @@ header.stuck{background:rgba(6,9,18,.82);border-bottom-color:var(--line)}
 .eval-body p b{color:var(--txt)}
 .eval-tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:24px;padding-top:22px;border-top:1px dashed var(--line)}
 
-/* ================= 时间轴 ================= */
+/* ================= SECTION: timeline ================= */
 .tl{position:relative;padding-left:34px}
 .tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:1px;background:linear-gradient(180deg,var(--cyan),var(--indigo),var(--violet),transparent)}
 .tl-item{position:relative;padding:0 0 28px}
@@ -239,7 +257,7 @@ header.stuck{background:rgba(6,9,18,.82);border-bottom-color:var(--line)}
 .kpi.v{background:rgba(168,85,247,.07);border-color:rgba(168,85,247,.24)}.kpi.v b{color:#c99bff}
 .kpi.l{background:rgba(163,230,53,.06);border-color:rgba(163,230,53,.22)}.kpi.l b{color:#c9f56b}
 
-/* ================= 技能 ================= */
+/* ================= SECTION: skills ================= */
 .skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
 .skill{padding:28px}
 .skill .ico{width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:20px;
@@ -250,7 +268,7 @@ header.stuck{background:rgba(6,9,18,.82);border-bottom-color:var(--line)}
   background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.28);color:var(--cyan);white-space:nowrap}
 .skill p{margin:0;font-size:13.8px;color:var(--txt2)}
 
-/* ================= 教育 ================= */
+/* ================= SECTION: edu ================= */
 .edu-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}
 .edu{padding:32px}
 .edu h3{margin:14px 0 6px;font-size:clamp(19px,2.4vw,22px)}
@@ -262,7 +280,7 @@ header.stuck{background:rgba(6,9,18,.82);border-bottom-color:var(--line)}
 .club h4{margin:14px 0 8px;font-size:17px}
 .club p{margin:0;font-size:13.8px;color:var(--txt2)}
 
-/* ================= 联系 ================= */
+/* ================= SECTION: contact ================= */
 .cta{position:relative;padding:60px 50px;border-radius:var(--rx);overflow:hidden;text-align:center;
   border:1px solid rgba(34,211,238,.24);
   background:radial-gradient(80% 130% at 50% 0%,rgba(99,102,241,.28),transparent 62%),
@@ -288,7 +306,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
   cursor:pointer;opacity:0;pointer-events:none;transition:.35s var(--ease);color:#fff}
 #top.show{opacity:1;pointer-events:auto}
 
-/* ================= 移动端底部快捷条 ================= */
+/* ================= SECTION: dock ================= */
 .dock{display:none;position:fixed;left:0;right:0;bottom:0;z-index:88;
   padding:10px 14px calc(10px + var(--sab));gap:9px;
   background:rgba(6,9,18,.94);border-top:1px solid var(--line)}
@@ -300,7 +318,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
 .dock .primary{background:var(--grad);color:#04070f;border-color:transparent}
 .dock a:active,.dock button:active{transform:scale(.97)}
 
-/* ================= 响应式 ================= */
+/* ================= SECTION: responsive ================= */
 @media (max-width:1080px){
   .hero-grid{gap:40px}
   .eval-grid{grid-template-columns:.85fr 1.15fr;gap:36px}
@@ -327,12 +345,11 @@ footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
   .dock{display:flex}
   body{padding-bottom:calc(72px + var(--sab))}
   #top{bottom:calc(84px + var(--sab));right:14px;width:42px;height:42px}
-  /* 移动端性能降级：减少模糊与动画 */
   .aurora{filter:blur(56px);opacity:.42}
   .bg-noise{animation:none}
   .bg-grid{height:40vh;background-size:56px 56px}
   .card{-webkit-backdrop-filter:none;backdrop-filter:none;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.025))}
-  .exp,.eval-body,.edu,.club,.skill{padding:22px 18px}
+  .exp,.eval-body,.edu,.club,.skill,.work{padding:22px 18px}
   .stats{gap:20px 26px;margin-top:36px}
   .stat{flex:1 1 40%}
   .float-badge{right:6px;bottom:-14px;padding:11px 14px}
@@ -353,7 +370,6 @@ footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
   .kpi{min-width:100%}
   .meta{font-size:11.5px}
 }
-/* 横屏手机：避免满屏高度挤压 */
 @media (max-height:520px) and (orientation:landscape){
   .hero{min-height:auto;padding:110px 0 60px}
   .bg-grid{height:34vh}
@@ -366,9 +382,9 @@ footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
 @media print{
   .bg-stack,#prog,header,#top,.marquee,.hero-actions,.float-badge,.dock,#mask{display:none!important}
   body{background:#fff;color:#111;padding-bottom:0}
-  .card,.exp,.cta,.meta,.kpi,.id-card,.cc,.tag,.chip{background:#fff!important;border-color:#ddd!important;color:#111!important;box-shadow:none!important}
+  .card,.exp,.cta,.meta,.kpi,.id-card,.cc,.tag,.chip,.work{background:#fff!important;border-color:#ddd!important;color:#111!important;box-shadow:none!important}
   .grad-txt,.stat b,.club .big,.avatar b{-webkit-text-fill-color:#111;color:#111}
-  .sec-sub,.exp li,.skill p,.eval-body p,.hl,.exp .co,.edu .major,.lvl{color:#333!important}
+  .sec-sub,.exp li,.skill p,.eval-body p,.hl,.exp .co,.edu .major,.lvl,.work p,.w-note{color:#333!important}
   section{padding:14px 0;break-inside:avoid}
   .rv{opacity:1!important;transform:none!important}
   .hero{min-height:auto;padding:0 0 12px}
@@ -378,6 +394,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
 </head>
 <body>
 
+<!-- SECTION: background -->
 <div class="bg-stack" aria-hidden="true">
   <div class="bg-base"></div>
   <div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div>
@@ -388,15 +405,17 @@ footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
 <div id="prog"></div>
 <div id="mask"></div>
 
+<!-- SECTION: nav -->
 <header id="hd">
   <div class="wrap nav">
-    <a href="#home" class="logo"><span class="logo-mark">ZW</span><span>张伟哲<small>RESUME</small></span></a>
+    <a href="#home" class="logo"><span class="logo-mark">ZW</span><span>张伟哲<small>PORTFOLIO</small></span></a>
     <nav class="nav-links" id="menu">
       <a href="#home" class="active">首页</a>
-      <a href="#eval">自我评价</a>
+      <a href="#works">作品案例</a>
       <a href="#exp">工作经历</a>
       <a href="#skills">专业技能</a>
-      <a href="#campus">项目 / 校园</a>
+      <a href="#eval">关于我</a>
+      <a href="#campus">校园经历</a>
       <a href="#edu">教育经历</a>
       <a href="#contact">联系</a>
     </nav>
@@ -407,166 +426,182 @@ footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
   </div>
 </header>
 
-<!-- HERO -->
+<!-- SECTION: hero -->
 <section class="hero" id="home">
   <div class="wrap hero-grid">
     <div>
-      <span class="status rv"><i class="dot-live"></i>PERSONAL RESUME / 个人简历</span>
-      <h1 class="rv"><span class="en">Zhang Weizhe</span><span class="grad-txt">张伟哲</span></h1>
+      <span class="status rv"><i class="dot-live"></i>OPEN TO WORK / 求职中</span>
+      <h1 class="rv"><span class="en">Zhang Weizhe · Portfolio</span><span class="grad-txt">张伟哲</span></h1>
       <div class="role rv"><span id="type"></span><span class="cur"></span></div>
-      <p class="lead rv">具备工程资料、技术文档与人力资源招聘的复合实习经历，工作细致、执行力强，注重流程规范与结果闭环。</p>
+      <p class="lead rv">求职方向：<b>项目助理 / AI 应用相关岗位</b>。擅长把多方参与的事情推进到闭环——200+ 场面试统筹、320+ 份文档标准化管理、招聘流程提效 40%，并熟练用 AI 工具为日常工作提效。</p>
       <div class="meta-row rv">
-        <span class="meta">性别 <b>男</b></span>
+        <span class="meta">方向 <b>项目助理 · AI 应用</b></span>
         <span class="meta">院校 <b>泉州工程职业技术学院</b></span>
-        <span class="meta">专业 <b>市政工程技术</b></span>
+        <span class="meta">特点 <b>流程优化 · 结果闭环</b></span>
       </div>
       <div class="hero-actions rv">
-        <a href="#exp" class="btn btn-primary">查看工作经历
+        <a href="#works" class="btn btn-primary">查看作品案例
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
         <button class="btn btn-ghost" type="button" onclick="window.print()">打印 / 导出 PDF</button>
       </div>
       <div class="stats rv">
-        <div class="stat"><b data-num="320" data-suffix="+">0</b><span>技术文档归档（份）</span></div>
+        <div class="stat"><b data-num="200" data-suffix="+">0</b><span>面试 / 活动统筹（场）</span></div>
         <div class="stat"><b data-num="500" data-suffix="+">0</b><span>候选人沟通（人次）</span></div>
-        <div class="stat"><b data-num="200" data-suffix="+">0</b><span>协调面试（场）</span></div>
-        <div class="stat"><b data-num="17">0</b><span>CAD 图纸（张）</span></div>
+        <div class="stat"><b data-num="320" data-suffix="+">0</b><span>文档标准化归档（份）</span></div>
+        <div class="stat"><b data-num="30" data-suffix="+">0</b><span>运营内容发布（篇）</span></div>
       </div>
     </div>
 
     <div class="hero-visual rv">
       <div class="terminal">
-        <div class="t-bar"><i class="r"></i><i class="y"></i><i class="g"></i><span>~/zhangweizhe/resume.json</span></div>
+        <div class="t-bar"><i class="r"></i><i class="y"></i><i class="g"></i><span>~/zhangweizhe/profile.json</span></div>
         <div class="t-body">
-<span class="ln"><span class="c">// 工作细致 · 执行力强 · 结果闭环</span></span>
-<span class="ln"><span class="k">export const</span> <span class="p">resume</span> = {</span>
-<span class="ln">  name: <span class="s">'张伟哲'</span>, gender: <span class="s">'男'</span>,</span>
-<span class="ln">  major: <span class="s">'市政工程技术'</span>,</span>
-<span class="ln">  intern: [<span class="s">'资料员'</span>, <span class="s">'技术员实习生'</span>, <span class="s">'人力实习生'</span>],</span>
-<span class="ln">  tools: [<span class="s">'Excel'</span>, <span class="s">'CAD'</span>, <span class="s">'BOSS直聘'</span>, <span class="s">'Gemini/GPT'</span>],</span>
-<span class="ln">  doc_missing: <span class="s">'21.9% → 3.1%'</span>,</span>
-<span class="ln">  search_eff: <span class="s">'+45%'</span>, hire_eff: <span class="s">'+40%'</span></span>
+<span class="ln"><span class="c">// 把多方参与的事，推进到闭环</span></span>
+<span class="ln"><span class="k">export const</span> <span class="p">profile</span> = {</span>
+<span class="ln">  name: <span class="s">'张伟哲'</span>,</span>
+<span class="ln">  target: [<span class="s">'项目助理'</span>, <span class="s">'AI 应用方向'</span>],</span>
+<span class="ln">  strengths: [<span class="s">'跨部门协调'</span>, <span class="s">'流程优化'</span>, <span class="s">'台账管理'</span>],</span>
+<span class="ln">  proof: {</span>
+<span class="ln">    coordination: <span class="s">'200+ 场面试统筹'</span>,</span>
+<span class="ln">    docs: <span class="s">'320+ 份标准化归档'</span>,</span>
+<span class="ln">    rank: <span class="s">'30 人团队 TOP 8'</span></span>
+<span class="ln">  },</span>
+<span class="ln">  ai: [<span class="s">'Gemini'</span>, <span class="s">'GPT'</span>, <span class="s">'提示词工程'</span>]</span>
 <span class="ln">};</span>
         </div>
         <div class="t-foot">
-          <span class="chip">台账管理</span><span class="chip">流程优化</span>
-          <span class="chip">CAD 绘图</span><span class="chip">提示词工程</span>
+          <span class="chip">项目统筹</span><span class="chip">流程优化</span>
+          <span class="chip">AI 提效</span><span class="chip">数据台账</span>
         </div>
       </div>
-      <div class="float-badge"><b>95%</b><span>图纸一次性通过率</span></div>
+      <div class="float-badge"><b>TOP 8</b><span>30 人招聘团队排名</span></div>
     </div>
   </div>
 </section>
 
+<!-- SECTION: marquee -->
 <div class="marquee">
   <div class="mq-track">
-    <span>工程资料</span><span>工作票开具与归档</span><span>技术文档分类归档</span><span>完整性核查</span><span>CAD 绘图</span><span>Excel 数据透视表</span><span>函数公式</span><span>BOSS直聘</span><span>面试协调</span><span>分类人才库</span><span>提示词工程</span><span>思维导图</span>
-    <span>工程资料</span><span>工作票开具与归档</span><span>技术文档分类归档</span><span>完整性核查</span><span>CAD 绘图</span><span>Excel 数据透视表</span><span>函数公式</span><span>BOSS直聘</span><span>面试协调</span><span>分类人才库</span><span>提示词工程</span><span>思维导图</span>
+    <span>项目统筹</span><span>跨部门协调</span><span>进度台账</span><span>流程优化</span><span>AI 提效</span><span>提示词工程</span><span>Excel 数据透视</span><span>内容运营 0→1</span><span>招聘执行</span><span>文档标准化</span>
+    <span>项目统筹</span><span>跨部门协调</span><span>进度台账</span><span>流程优化</span><span>AI 提效</span><span>提示词工程</span><span>Excel 数据透视</span><span>内容运营 0→1</span><span>招聘执行</span><span>文档标准化</span>
   </div>
 </div>
 
-<!-- 自我评价 -->
-<section id="eval">
+<!-- SECTION: works -->
+<section id="works">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="eyebrow">Self Evaluation</span>
-      <h2 class="sec-title">自我<span class="grad-txt">评价</span></h2>
+      <span class="eyebrow">Works &amp; Cases</span>
+      <h2 class="sec-title">作品<span class="grad-txt">与案例</span></h2>
+      <p class="sec-sub">不只说做过什么，直接看做出来的东西。标注「整理中」的案例正在补充截图与脱敏模板，可在面试中先行展示原始数据。</p>
     </div>
-    <div class="eval-grid">
-      <div class="id-card rv">
-        <div class="avatar"><b>ZWZ</b></div>
-        <div class="id-row"><span>NAME</span><b>张伟哲</b></div>
-        <div class="id-row"><span>GENDER</span><b>男</b></div>
-        <div class="id-row"><span>PHONE</span><b>13559978761</b></div>
-        <div class="id-row"><span>EMAIL</span><b style="font-size:12.5px">13559978761@163.com</b></div>
-        <div class="id-row"><span>WECHAT</span><b>wswj086607</b></div>
+    <div class="work-grid">
+
+      <div class="card work rv">
+        <div class="work-top"><div class="ico">◈</div><span class="w-status">已上线</span></div>
+        <h3>个人简历网站（本页面）</h3>
+        <p>独立设计并搭建的<b>单文件 HTML 简历站</b>：手机与桌面响应式适配、粒子背景与滚动交互动效、打印导出 PDF 样式，零外部依赖，部署于 GitHub Pages。你正在浏览的页面本身就是作品。</p>
+        <div class="w-tags"><span class="tag">HTML / CSS / JS</span><span class="tag">响应式</span><span class="tag">GitHub Pages</span></div>
+        <a class="w-link" href="https://zhangweizhe-05.github.io/zwzjl/zwz.html" target="_blank" rel="noopener">查看线上地址
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
       </div>
-      <div class="card eval-body rv">
-        <p>具备<b>工程资料、技术文档与人力资源招聘</b>的复合实习经历，工作细致、执行力强，注重流程规范与结果闭环。</p>
-        <p>在<b>资料员</b>岗位中，负责 <span class="hl">50 人</span>考勤与工资核算支持，按月均 <span class="hl">75 张以上</span>工作票完成开具、审批跟踪与归档，并优化工人工作天数及工资记录流程，减少遗漏返工。</p>
-        <p>在<b>技术员实习</b>中，独立完成技术文档分类归档 <span class="hl">320 余份</span>，建立完整性核查与缺失文件追溯补全台账，将文档缺失率从 <span class="hl">21.9%</span>降至 <span class="hl">3.1%</span>，检索效率提升 <span class="hl">45%</span>，并使用 CAD 完成及优化图纸 <span class="hl">17 张</span>，图纸一次性通过率达 <span class="hl">95%</span>。</p>
-        <p>在<b>人力实习</b>中，累计电话沟通候选人 <span class="hl">500 余人次</span>、协调面试 <span class="hl">200 余场</span>，通过流程优化将简历筛选效率从 <span class="hl">2 分钟/份</span>提升至 <span class="hl">1.2 分钟/份</span>，助力到岗效率提升 <span class="hl">40%</span>。</p>
-        <p>熟练使用 Excel 高级功能、CAD 及 BOSS直聘等工具，具备较强的学习适应能力、跨部门沟通协调能力和数据台账管理意识，能够快速融入新岗位并通过流程优化解决实际问题。</p>
-        <div class="eval-tags">
-          <span class="tag">工作细致</span><span class="tag">执行力强</span><span class="tag">流程规范</span>
-          <span class="tag">结果闭环</span><span class="tag">学习适应能力</span><span class="tag">跨部门沟通协调</span><span class="tag">数据台账管理意识</span>
-        </div>
+
+      <div class="card work rv">
+        <div class="work-top"><div class="ico">✦</div><span class="w-status wip">复盘整理中</span></div>
+        <h3>招聘账号 0→1 运营</h3>
+        <p>从 0 到 1 运营招聘内容账号：<b>30+ 篇帖子、200+ 获赞、转化 100+ 精准候选人</b>，个人业绩位列 30 人团队 TOP 8。复盘方向：岗位卖点提炼、发帖节奏与评论区转化路径。</p>
+        <div class="w-tags"><span class="tag">内容运营</span><span class="tag">BOSS直聘</span><span class="tag">转化漏斗</span></div>
+        <div class="w-note">// 数据截图与发帖清单整理中，面试可展示原始后台数据</div>
       </div>
+
+      <div class="card work rv">
+        <div class="work-top"><div class="ico">▦</div><span class="w-status wip">模板整理中</span></div>
+        <h3>招聘流程优化 SOP</h3>
+        <p>把单份简历筛选从 <b>2 分钟压缩到 1.2 分钟</b>：建立分类人才库与招聘进度台账，输出岗位补编进度报告，支撑一线门店<b>3 天内到岗</b>。正在整理为可复用的脱敏 SOP 与 Excel 模板。</p>
+        <div class="w-tags"><span class="tag">流程优化</span><span class="tag">Excel 模板</span><span class="tag">进度台账</span></div>
+        <div class="w-note">// 脱敏模板与流程图整理中</div>
+      </div>
+
+      <div class="card work placeholder rv">
+        <div class="work-top"><div class="ico">⌘</div><span class="w-status wip">整理中</span></div>
+        <h3>AI 提效工作流</h3>
+        <p>正在整理的 AI 应用案例：用大模型辅助<b>信息整理、内容初稿与数据核对</b>的工作流记录与提示词模板，沉淀为可复用的提效方法。</p>
+        <div class="w-tags"><span class="tag">提示词工程</span><span class="tag">Gemini / GPT</span><span class="tag">工作流</span></div>
+        <div class="w-note">// 案例与提示词模板补充中，持续更新</div>
+      </div>
+
     </div>
   </div>
 </section>
 
-<!-- 工作经历 -->
+<!-- SECTION: experience -->
 <section id="exp">
   <div class="wrap">
     <div class="sec-head rv">
       <span class="eyebrow">Work Experience</span>
       <h2 class="sec-title">工作<span class="grad-txt">经历</span></h2>
+      <p class="sec-sub">三段经历，一条主线：多方协调、进度跟踪、把流程沉淀成可复用的台账与模板。</p>
     </div>
     <div class="tl">
 
       <div class="tl-item rv">
         <div class="card exp">
           <div class="exp-top">
-            <div><h3>资料员</h3><div class="co">湖南华邦建设有限公司</div></div>
+            <div><h3>人力实习生 · 招聘项目执行</h3><div class="co">厦门朴朴电子商务有限公司</div></div>
+            <time>2025.08 — 2026.01</time>
+          </div>
+          <p class="brief">核心角色：招聘项目的一线执行与协调者——统筹候选人、面试官与门店三方，保障补员项目按进度交付。</p>
+          <ul>
+            <li><b>多方统筹协调：</b>统筹候选人与面试官时间，协调线下面试 <span class="hl">200 余场</span>，处理临时改期等突发情况，同步收集双向反馈，保障流程顺畅。</li>
+            <li><b>进度与台账管理：</b>建立分类人才库，定期更新招聘进度台账，协助输出岗位补编进度报告，支撑一线门店 <span class="hl">3 天内</span>快速补员。</li>
+            <li><b>流程优化：</b>将单份简历筛选效率从 <span class="hl">2 分钟</span>提升至 <span class="hl">1.2 分钟</span>，助力招聘到岗效率提升 <span class="hl">40%</span>。</li>
+            <li><b>内容运营 0→1：</b>独立运营招聘账号，发布 <span class="hl">30+ 篇</span>帖子、获赞 <span class="hl">200+</span>，转化 <span class="hl">100+ 名</span>精准候选人；电话沟通候选人 <span class="hl">500 余人次</span>，业绩位列团队 30 人 <span class="hl">TOP 8</span>。</li>
+          </ul>
+          <div class="kpis">
+            <div class="kpi"><b>200+ 场</b><span>线下面试统筹</span></div>
+            <div class="kpi"><b>500+</b><span>候选人沟通（人次）</span></div>
+            <div class="kpi v"><b>TOP 8</b><span>30 人团队排名</span></div>
+            <div class="kpi l"><b>3 天内</b><span>一线门店到岗周期</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item rv">
+        <div class="card exp">
+          <div class="exp-top">
+            <div><h3>技术员实习生 · 技术文档管理</h3><div class="co">福建华能电气有限公司</div></div>
+            <time>2026.01 — 2026.06</time>
+          </div>
+          <ul>
+            <li><b>文档标准化：</b>按项目维度与文档类型梳理归档技术文档 <span class="hl">320 余份</span>，形成标准化文档管理目录，检索效率提升 <span class="hl">45%</span>。</li>
+            <li><b>跨部门推进：</b>制定完整性核查清单，对接技术部门与历史项目负责人，排查补全缺失文件 <span class="hl">70 份</span>，建立「登记-追溯-补全」闭环台账。</li>
+            <li><b>交付质量：</b>文档缺失率从 <span class="hl">21.9%</span> 降至 <span class="hl">3.1%</span>；另用 CAD 独立完成工程图纸 <span class="hl">15 张</span>、优化 <span class="hl">2 张</span>。</li>
+          </ul>
+          <div class="kpis">
+            <div class="kpi"><b>320+</b><span>文档标准化归档（份）</span></div>
+            <div class="kpi"><b>70 份</b><span>缺失文件跨部门补全</span></div>
+            <div class="kpi v"><b>+45%</b><span>文档检索效率</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item rv">
+        <div class="card exp">
+          <div class="exp-top">
+            <div><h3>资料员 · 项目资料与台账</h3><div class="co">湖南华邦建设有限公司</div></div>
             <time>2026.07 — 2026.11</time>
           </div>
           <ul>
-            <li><b>数据整合：</b>负责 <span class="hl">50 人</span>考勤与工资核算支持，建立工人工作天数及工资记录文档台账。</li>
-            <li><b>工作票管理：</b>按电力工程基建规范开具工作票，月均 <span class="hl">75 张以上</span>、累计约 <span class="hl">300 余份</span>，跟踪审批与闭环归档。</li>
-            <li><b>文档对接：</b>负责对接公司文档编制、传递与归档 <span class="hl">20 余份</span>，统一命名和台账登记。</li>
-            <li><b>外业参与：</b>参与电塔分坑复测 <span class="hl">10 余基</span>，整理外业记录并归档。</li>
-            <li><b>流程优化：</b>优化工人工作天数与工资文档管理流程，提升核对查询效率，减少遗漏返工。</li>
+            <li><b>台账管理：</b>负责 <span class="hl">50 人</span>考勤与工资核算支持，建立工作天数与工资记录台账，优化核对查询流程，减少遗漏返工。</li>
+            <li><b>流程闭环：</b>按行业规范开具作业审批票据，月均 <span class="hl">75 张以上</span>、累计 <span class="hl">300 余份</span>，全程跟踪审批与闭环归档。</li>
+            <li><b>文档对接：</b>对接公司文档编制、传递与归档 <span class="hl">20 余份</span>，统一命名与台账登记。</li>
           </ul>
           <div class="kpis">
-            <div class="kpi"><b>50 人</b><span>考勤与工资核算支持</span></div>
-            <div class="kpi"><b>75+ / 月</b><span>工作票开具</span></div>
-            <div class="kpi v"><b>300+</b><span>工作票累计（份）</span></div>
-            <div class="kpi l"><b>10 余基</b><span>电塔分坑复测</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="tl-item rv">
-        <div class="card exp">
-          <div class="exp-top">
-            <div><h3>技术员实习生</h3><div class="co">福建华能电气有限公司</div></div>
-            <time>2026.01 — 2026.06</time>
-          </div>
-          <p class="brief">规范公司技术文档管理、保障文档完整性，同时支撑技术交底需求，需系统性推进文档整理补全与标准化图纸绘制工作。核心任务包括：电气类技术文档（含说明书、参数表、审批文件等）的分类归档、缺失项排查与补全，绘制优化图纸，建立文档管理闭环机制。</p>
-          <ul>
-            <li><b>分类归档：</b>按项目维度与文档类型梳理归档各类技术文档 <span class="hl">320 余份</span>。</li>
-            <li><b>核查补全：</b>制定“文档完整性核查清单”，通过交叉核对台账、对接技术部门及历史项目负责人，排查并补全缺失文件 <span class="hl">70 份</span>（含历史项目缺失文件 <span class="hl">35 份</span>）。</li>
-            <li><b>图纸绘制：</b>使用 CAD 工具独立完成防爆盒图纸、零配件图纸 <span class="hl">15 张</span>，配合技术主管优化修改图纸 <span class="hl">2 张</span>。</li>
-            <li><b>闭环机制：</b>建立《缺失文件登记-追溯-补全》闭环台账，最终形成标准化文档管理目录。</li>
-            <li><b>最终成果：</b>文档检索效率提升 <span class="hl">45%</span>，文档缺失率从 <span class="hl">21.9%</span>降至 <span class="hl">3.1%</span>，历史项目文档完整率达 <span class="hl">93.8%</span>；图纸一次性通过率达 <span class="hl">95%</span>，有效减少因文档缺失或图纸误差导致的工作延误。</li>
-          </ul>
-          <div class="kpis">
-            <div class="kpi"><b>21.9% → 3.1%</b><span>文档缺失率</span></div>
-            <div class="kpi"><b>+45%</b><span>文档检索效率</span></div>
-            <div class="kpi v"><b>93.8%</b><span>历史项目文档完整率</span></div>
-            <div class="kpi l"><b>95%</b><span>图纸一次性通过率</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="tl-item rv">
-        <div class="card exp">
-          <div class="exp-top">
-            <div><h3>人力实习生</h3><div class="co">厦门朴朴电子商务有限公司</div></div>
-            <time>2025.08 — 2026.02</time>
-          </div>
-          <ul>
-            <li><b>一线岗位招聘执行：</b>聚焦门店分拣员、库控员、配送员等一线岗位招聘，通过 BOSS直聘、门店内推等渠道筛选简历，电话沟通候选人 <span class="hl">500 余人次</span>；清晰传达岗位薪资、排班制度等核心信息，解答任职疑问。</li>
-            <li><b>账号运营：</b>从 0 到 1 运营账号，累计发布 <span class="hl">30+ 篇</span>招聘帖子，累计获赞 <span class="hl">200+</span>，吸引并筛选出 <span class="hl">100+ 名</span>精准候选人；团队 30 人 <span class="hl">TOP 8</span>。</li>
-            <li><b>面试全流程协调：</b>统筹候选人与面试官时间，发送面试通知及注意事项，协调线下面试安排 <span class="hl">200 余场</span>，处理临时改期等突发情况，同步收集面试双向反馈，保障招聘流程顺畅。</li>
-            <li><b>招聘流程优化支持：</b>通过流程优化，将单简历筛选效率从 <span class="hl">2 分钟/份</span>提升至 <span class="hl">1.2 分钟/份</span>；整理候选人信息并建立分类人才库，定期更新招聘进度台账，协助输出岗位补编进度报告，为一线门店快速补员提供支持，到岗周期在三天内，助力招聘到岗效率提升 <span class="hl">40%</span>。</li>
-          </ul>
-          <div class="kpis">
-            <div class="kpi"><b>500+</b><span>候选人电话沟通</span></div>
-            <div class="kpi"><b>200+</b><span>线下面试协调</span></div>
-            <div class="kpi v"><b>2 → 1.2 min</b><span>单份简历筛选</span></div>
-            <div class="kpi l"><b>+40%</b><span>招聘到岗效率</span></div>
+            <div class="kpi"><b>50 人</b><span>考勤与工资台账</span></div>
+            <div class="kpi"><b>75+ / 月</b><span>审批票据开具与跟踪</span></div>
+            <div class="kpi v"><b>300+</b><span>票据闭环归档（份）</span></div>
           </div>
         </div>
       </div>
@@ -575,7 +610,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
   </div>
 </section>
 
-<!-- 专业技能 -->
+<!-- SECTION: skills -->
 <section id="skills">
   <div class="wrap">
     <div class="sec-head rv">
@@ -586,56 +621,85 @@ footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
       <div class="card skill rv">
         <div class="ico">✦</div>
         <div class="skill-head"><h3>AI 工具 / 提示词工程</h3><span class="lvl">熟练 · 擅长</span></div>
-        <p>熟练运用主流大模型 Gemini、GPT 等 AI 工具，擅长提示词工程。</p>
+        <p>熟练运用 Gemini、GPT 等主流大模型，擅长提示词工程，应用于内容写作、信息整理与数据核对等日常提效场景。</p>
       </div>
       <div class="card skill rv">
-        <div class="ico">☏</div>
-        <div class="skill-head"><h3>BOSS直聘等招聘软件</h3><span class="lvl">精通</span></div>
-        <p>精通 BOSS直聘等招聘软件的操作逻辑与功能模块，可借助平台工具快速定位目标候选人，显著提升招聘流程效率与人员适配率。</p>
-      </div>
-      <div class="card skill rv">
-        <div class="ico">✎</div>
-        <div class="skill-head"><h3>CAD 绘图</h3><span class="lvl">熟练 · 擅长</span></div>
-        <p>熟练使用 CAD 绘图，并擅长对图纸进行精细化优化与润色，可提升图纸的专业性与可读性。</p>
+        <div class="ico">◈</div>
+        <div class="skill-head"><h3>项目协调 / 流程管理</h3><span class="lvl">实战验证</span></div>
+        <p>200+ 场线下面试统筹与突发处理；实训中任组长，用分工表 + 每日同步会推进团队提前交付；习惯以台账、清单和模板沉淀流程。</p>
       </div>
       <div class="card skill rv">
         <div class="ico">▦</div>
-        <div class="skill-head"><h3>Excel 高级功能</h3><span class="lvl">熟练</span></div>
-        <p>熟练使用 Excel 高级功能（数据透视表、函数公式），可优化数据流程、提升报表效率。</p>
+        <div class="skill-head"><h3>Excel 数据处理</h3><span class="lvl">熟练</span></div>
+        <p>数据透视表、函数公式、自动校验模板，支撑考勤台账、招聘进度与报表输出，减少人工核对与返工。</p>
       </div>
       <div class="card skill rv">
-        <div class="ico">⌘</div>
-        <div class="skill-head"><h3>思维导图 / 表格设计</h3><span class="lvl">掌握基础</span></div>
-        <p>掌握基础思维导图、表格设计工具。</p>
+        <div class="ico">☏</div>
+        <div class="skill-head"><h3>招聘平台 / 内容运营</h3><span class="lvl">精通</span></div>
+        <p>深度使用 BOSS直聘等招聘平台，独立完成账号内容运营 0→1，具备候选人沟通与转化实战经验。</p>
+      </div>
+      <div class="card skill rv">
+        <div class="ico">✎</div>
+        <div class="skill-head"><h3>CAD 绘图</h3><span class="lvl">熟练</span></div>
+        <p>工程背景技能：独立完成 15 张工程图纸并配合优化 2 张，具备图纸规范与细节把控能力。</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 项目 / 校园 -->
+<!-- SECTION: eval -->
+<section id="eval">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">About Me</span>
+      <h2 class="sec-title">关于<span class="grad-txt">我</span></h2>
+    </div>
+    <div class="eval-grid">
+      <div class="id-card rv">
+        <div class="avatar"><b>ZWZ</b></div>
+        <div class="id-row"><span>NAME</span><b>张伟哲</b></div>
+        <div class="id-row"><span>TARGET</span><b>项目助理 / AI 应用</b></div>
+        <div class="id-row"><span>PHONE</span><b class="ct" data-ct="phone"></b></div>
+        <div class="id-row"><span>EMAIL</span><b class="ct" data-ct="email" style="font-size:12.5px"></b></div>
+        <div class="id-row"><span>WECHAT</span><b class="ct" data-ct="wechat"></b></div>
+      </div>
+      <div class="card eval-body rv">
+        <p><b>一条主线：把多方参与的事情推进到闭环。</b>招聘项目里统筹候选人、面试官与门店三方；文档管理里对接技术部门与历史项目负责人；团队实训里任组长拆解任务、盯进度交付。</p>
+        <p><b>用数据说话：</b>200+ 场面试统筹、320+ 份文档标准化归档、简历筛选提效 40%、30 人团队 TOP 8。习惯把做过的事沉淀成台账、清单和模板，让流程可复用、结果可追溯。</p>
+        <p><b>AI 是我的提效杠杆：</b>熟练运用大模型与提示词工程辅助内容产出和信息整理，并独立搭建了本简历网站。学习适应快，能快速融入新团队并用流程优化解决实际问题。</p>
+        <div class="eval-tags">
+          <span class="tag">项目统筹</span><span class="tag">流程优化</span><span class="tag">结果闭环</span>
+          <span class="tag">AI 提效</span><span class="tag">跨部门沟通</span><span class="tag">数据台账</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: campus -->
 <section id="campus">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="eyebrow">Projects &amp; Campus</span>
-      <h2 class="sec-title">项目经历 <span class="grad-txt">|</span> 校园经历</h2>
+      <span class="eyebrow">Campus Projects</span>
+      <h2 class="sec-title">校园<span class="grad-txt">项目</span></h2>
     </div>
     <div class="tl">
 
       <div class="tl-item rv">
         <div class="card exp">
           <div class="exp-top">
-            <div><h3>施工组织设计实训</h3><div class="co">实训组长</div></div>
+            <div><h3>施工组织设计实训 · 团队项目管理</h3><div class="co">实训组长</div></div>
             <time>2025.05 — 2025.06</time>
           </div>
           <ul>
-            <li><b>任务统筹与分工：</b>作为组长，负责统筹测量数据整理、施工进度计算及团队分工协调，指导组员掌握进度计算方法。</li>
-            <li><b>方法优化：</b>拆解任务为“测量数据核验 → 进度公式标准化 → 分工表制定”三步骤，用 Excel 建立进度计算模板（含自动求和、数据校验功能），简化组员操作；每日召开 10 分钟同步会，用思维导图梳理问题，针对性指导 3 名组员完成横道图绘制。</li>
-            <li><b>成果：</b>团队提前 <span class="hl">1 天</span>完成实训报告，数据准确率达 <span class="hl">100%</span>，获评“优秀实训小组”，个人总结被选为班级案例。</li>
+            <li><b>任务统筹：</b>拆解任务为「数据核验 → 公式标准化 → 分工表制定」三步骤，用 Excel 建立进度计算模板（自动求和 + 数据校验），简化组员操作。</li>
+            <li><b>节奏管理：</b>每日召开 <span class="hl">10 分钟</span>同步会，用思维导图梳理问题，针对性指导 <span class="hl">3 名</span>组员完成横道图绘制。</li>
+            <li><b>成果：</b>团队提前 <span class="hl">1 天</span>交付实训报告，数据准确率 <span class="hl">100%</span>，获评「优秀实训小组」，个人总结入选班级案例。</li>
           </ul>
           <div class="kpis">
-            <div class="kpi"><b>100%</b><span>数据准确率</span></div>
-            <div class="kpi v"><b>提前 1 天</b><span>完成实训报告</span></div>
-            <div class="kpi l"><b>优秀实训小组</b><span>个人总结入选班级案例</span></div>
+            <div class="kpi"><b>提前 1 天</b><span>团队交付</span></div>
+            <div class="kpi v"><b>100%</b><span>数据准确率</span></div>
+            <div class="kpi l"><b>优秀小组</b><span>个人总结入选班级案例</span></div>
           </div>
         </div>
       </div>
@@ -647,15 +711,9 @@ footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
             <time>2024.12 — 2025.01</time>
           </div>
           <ul>
-            <li><b>仪器操作与数据记录：</b>负责全站仪操作、数据记录及误差校准，配合团队完成水准测量与成果汇总。</li>
-            <li><b>教程制作与效率提升：</b>提前研究全站仪说明书，录制 <span class="hl">3 分钟</span>操作教程视频发至小组群，帮助组员快速掌握按键功能；用 Excel 设计数据记录表，自动计算误差值并标红异常数据，减少人工核对时间。</li>
-            <li><b>成果：</b>团队测量误差控制在 <span class="hl">±3cm</span>内，较实训标准提升 <span class="hl">40%</span>，数据汇总效率提升 <span class="hl">50%</span>。</li>
+            <li><b>数据与工具：</b>负责全站仪操作与数据记录，用 Excel 设计自动计算误差、标红异常的记录表；录制 3 分钟操作教程帮助组员快速上手。</li>
+            <li><b>成果：</b>团队测量误差控制在 <span class="hl">±3cm</span> 内，数据汇总效率提升 <span class="hl">50%</span>。</li>
           </ul>
-          <div class="kpis">
-            <div class="kpi"><b>±3cm</b><span>团队测量误差</span></div>
-            <div class="kpi v"><b>+40%</b><span>优于实训标准</span></div>
-            <div class="kpi l"><b>+50%</b><span>数据汇总效率</span></div>
-          </div>
         </div>
       </div>
 
@@ -663,7 +721,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
   </div>
 </section>
 
-<!-- 教育 -->
+<!-- SECTION: education -->
 <section id="edu">
   <div class="wrap">
     <div class="sec-head rv">
@@ -686,26 +744,27 @@ footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
       <div class="card club rv">
         <div class="big">+30%</div>
         <h4>在校职务：乒乓球社副社长</h4>
-        <p>期间负责活动执行、部门协作辅助及活动效果优化相关工作，提升活动参与率 30%，增强社团成员凝聚力。</p>
+        <p>负责活动执行、部门协作与活动效果优化，提升活动参与率 30%，增强社团成员凝聚力。</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 联系 -->
+<!-- SECTION: contact -->
 <section id="contact">
   <div class="wrap">
     <div class="cta rv">
       <span class="eyebrow">Contact</span>
-      <h2>联系<span class="grad-txt">方式</span></h2>
-      <p>工作细致、执行力强，注重流程规范与结果闭环；能够快速融入新岗位并通过流程优化解决实际问题。</p>
+      <h2>期待与你<span class="grad-txt">共事</span></h2>
+      <p>正在寻找项目助理 / AI 应用方向的机会。如果你的团队需要一个能把多方协调、进度台账和流程提效落到实处的执行者，欢迎联系。</p>
       <div class="contact-grid">
-        <a class="cc" href="tel:13559978761"><i>☏</i><div><span>PHONE</span><b>13559978761</b></div></a>
-        <a class="cc" href="mailto:13559978761@163.com"><i>✉</i><div><span>EMAIL</span><b>13559978761@163.com</b></div></a>
-        <div class="cc"><i>◉</i><div><span>WECHAT</span><b>wswj086607</b></div></div>
+        <a class="cc js-tel" href="#"><i>☏</i><div><span>PHONE</span><b class="ct" data-ct="phone"></b></div></a>
+        <a class="cc js-mail" href="#"><i>✉</i><div><span>EMAIL</span><b class="ct" data-ct="email"></b></div></a>
+        <div class="cc"><i>◉</i><div><span>WECHAT</span><b class="ct" data-ct="wechat"></b></div></div>
       </div>
+      <noscript><p style="position:relative;color:#a7b0c8;font-size:13px;margin:0 0 18px">联系方式需启用 JavaScript 后显示。</p></noscript>
       <div class="hero-actions" style="justify-content:center;margin-top:26px">
-        <a href="tel:13559978761" class="btn btn-primary">电话联系</a>
+        <a href="#" class="btn btn-primary js-tel">电话联系</a>
         <button class="btn btn-ghost" type="button" onclick="window.print()">打印 / 导出 PDF</button>
       </div>
     </div>
@@ -714,8 +773,8 @@ footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
 
 <footer>
   <div class="wrap foot">
-    <span>© 张伟哲 · 个人简历</span>
-    <span style="font-family:var(--mono);font-size:12px">13559978761 · 13559978761@163.com</span>
+    <span>© 张伟哲 · 个人作品集</span>
+    <span style="font-family:var(--mono);font-size:12px"><span class="ct" data-ct="phone"></span> · <span class="ct" data-ct="email"></span></span>
   </div>
 </footer>
 
@@ -723,10 +782,10 @@ footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
   <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
 </button>
 
-<!-- 移动端底部快捷条（仅真实联系方式） -->
+<!-- SECTION: dock -->
 <div class="dock">
-  <a class="primary" href="tel:13559978761">☏ 电话</a>
-  <a href="mailto:13559978761@163.com">✉ 邮箱</a>
+  <a class="primary js-tel" href="#">☏ 电话</a>
+  <a class="js-mail" href="#">✉ 邮箱</a>
   <button type="button" onclick="window.print()">⎙ PDF</button>
 </div>
 
@@ -736,7 +795,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;margin-top:92px}
 var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
 var isTouch = window.matchMedia && matchMedia('(hover:none)').matches;
 
-/* ---------- 背景节点网络（移动端自动降级） ---------- */
+/* ---------- SECTION: bg-network 背景节点网络（移动端自动降级） ---------- */
 (function(){
   var c=document.getElementById('net'); if(!c||!c.getContext) return;
   var x=c.getContext('2d'), w=0,h=0,pts=[],mouse={x:-999,y:-999},raf=null,running=false;
@@ -783,7 +842,7 @@ var isTouch = window.matchMedia && matchMedia('(hover:none)').matches;
   start();
 })();
 
-/* ---------- 滚动进度 / 导航高亮 ---------- */
+/* ---------- SECTION: scroll-nav 滚动进度 / 导航高亮 ---------- */
 var hd=document.getElementById('hd'),prog=document.getElementById('prog'),topBtn=document.getElementById('top');
 var links=[].slice.call(document.querySelectorAll('.nav-links a'));
 var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
@@ -804,7 +863,7 @@ window.addEventListener('resize',update);
 update();
 topBtn.onclick=function(){ window.scrollTo({top:0,behavior:reduce?'auto':'smooth'}); };
 
-/* ---------- 移动端抽屉菜单 ---------- */
+/* ---------- SECTION: drawer 移动端抽屉菜单 ---------- */
 var menu=document.getElementById('menu'),burger=document.getElementById('burger'),mask=document.getElementById('mask');
 function setMenu(open){
   menu.classList.toggle('open',open);
@@ -819,7 +878,7 @@ menu.addEventListener('click',function(e){ if(e.target.tagName==='A') setMenu(fa
 document.addEventListener('keydown',function(e){ if(e.key==='Escape') setMenu(false); });
 window.addEventListener('resize',function(){ if(window.innerWidth>980) setMenu(false); });
 
-/* ---------- 入场动画（含无 IO 兜底） ---------- */
+/* ---------- SECTION: reveal 入场动画（含无 IO 兜底） ---------- */
 var rvs=[].slice.call(document.querySelectorAll('.rv'));
 if('IntersectionObserver' in window && !reduce){
   var io=new IntersectionObserver(function(es){
@@ -828,7 +887,7 @@ if('IntersectionObserver' in window && !reduce){
   rvs.forEach(function(el,i){ el.style.transitionDelay=(i%4*70)+'ms'; io.observe(el); });
 }else{ rvs.forEach(function(el){el.classList.add('in');}); }
 
-/* ---------- 数字滚动 ---------- */
+/* ---------- SECTION: counters 数字滚动 ---------- */
 var nums=[].slice.call(document.querySelectorAll('[data-num]'));
 function runNum(el){
   var end=+el.getAttribute('data-num'), suf=el.getAttribute('data-suffix')||'', t0=null;
@@ -845,7 +904,7 @@ if('IntersectionObserver' in window){
   nums.forEach(function(n){io2.observe(n);});
 }else{ nums.forEach(runNum); }
 
-/* ---------- 卡片聚光：仅鼠标设备 ---------- */
+/* ---------- SECTION: spotlight 卡片聚光：仅鼠标设备 ---------- */
 if(!isTouch){
   [].slice.call(document.querySelectorAll('.card')).forEach(function(el){
     el.addEventListener('mousemove',function(e){
@@ -856,10 +915,25 @@ if(!isTouch){
   });
 }
 
-/* ---------- 打字机：仅简历真实岗位 ---------- */
+/* ---------- SECTION: contact-guard 联系方式运行时组装（源码无明文，防爬虫抓取） ---------- */
+(function(){
+  var K={
+    phone:[56,58,60,60,64,64,62,63,62,61,56],
+    wechat:[126,122,126,113,55,63,61,61,55,62],
+    email:[56,58,60,60,64,64,62,63,62,61,56,71,56,61,58,53,106,118,116]
+  };
+  function dec(k){var s='';for(var i=0;i<K[k].length;i++){s+=String.fromCharCode(K[k][i]-7);}return s;}
+  [].slice.call(document.querySelectorAll('.ct')).forEach(function(el){
+    var k=el.getAttribute('data-ct'); if(K[k]) el.textContent=dec(k);
+  });
+  [].slice.call(document.querySelectorAll('.js-tel')).forEach(function(a){ a.href='tel:'+dec('phone'); });
+  [].slice.call(document.querySelectorAll('.js-mail')).forEach(function(a){ a.href='mailto:'+dec('email'); });
+})();
+
+/* ---------- SECTION: typewriter 打字机：求职方向 ---------- */
 (function(){
   var el=document.getElementById('type'); if(!el)return;
-  var arr=['资料员','技术员实习生','人力实习生','市政工程技术'];
+  var arr=['项目助理','AI 应用方向','流程优化执行者','跨部门协调'];
   if(reduce){ el.textContent=arr[0]; return; }
   var i=0,j=0,del=false;
   (function tick(){
@@ -871,7 +945,7 @@ if(!isTouch){
   })();
 })();
 
-/* ---------- 锚点平滑（兼容旧 Safari） ---------- */
+/* ---------- SECTION: anchor 锚点平滑（兼容旧 Safari） ---------- */
 document.addEventListener('click',function(e){
   var a=e.target.closest?e.target.closest('a[href^="#"]'):null;
   if(!a)return;
