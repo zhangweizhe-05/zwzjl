@@ -5,6 +5,997 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <meta name="format-detection" content="telephone=no" />
+<meta name="theme-color" content="#ffffff" />
+<title>张伟哲 · 个人作品集</title>
+<meta name="description" content="张伟哲个人作品集：项目协调、流程优化、AI 提效与智能体评测证据。200+ 场面试统筹、320+ 份文档标准化归档、Coze 智能体评测 V2 回归 40/40。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.1.0/lib/Normal/MiSans-Regular.min.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.1.0/lib/Normal/MiSans-Semibold.min.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.1.0/lib/Normal/MiSans-Bold.min.css" />
+<style>
+/* ============ tokens：Loop Line 线路图世界 ============ */
+:root{
+  --paper:#ffffff;
+  --ground:#f7f8fa;
+  --ink:#101418;
+  --ink2:#4a5568;
+  --ink3:#5b6472;
+  --line:#e6e9ef;
+  --l1:#1f6bff;   /* 协调线（图形） */
+  --l1-deep:#1554d1;
+  --l2:#00a870;   /* 台账线（图形） */
+  --l2-deep:#00795a;
+  --l3:#ff7a1a;   /* 验证线（图形） */
+  --l3-deep:#b34a05;
+  --l1-t:#e8f0ff;
+  --l2-t:#e2f7ef;
+  --l3-t:#fff0e4;
+  --font:"MiSans","Archivo","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --disp:"Archivo","MiSans",system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --maxw:1160px;
+  --nav-h:64px;
+  --sat:env(safe-area-inset-top,0px);
+  --sab:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--paper);line-height:1.75;letter-spacing:.01em;overflow-x:hidden;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+body.lock{overflow:hidden}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+img,svg{max-width:100%}
+::selection{background:var(--l1);color:#fff}
+:focus-visible{outline:2.5px solid var(--l1);outline-offset:3px;border-radius:4px}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:var(--ground)}
+::-webkit-scrollbar-thumb{background:#c6cdd8;border-radius:8px;border:2px solid var(--ground)}
+::-webkit-scrollbar-thumb:hover{background:var(--l1)}
+.ic{width:1em;height:1em;display:inline-block;vertical-align:-.14em;flex:none}
+.ic svg{width:100%;height:100%;display:block}
+.skip{position:fixed;top:-60px;left:16px;z-index:200;background:var(--ink);color:#fff;padding:10px 18px;border-radius:0 0 10px 10px;font-size:14px;transition:top .2s}
+.skip:focus{top:0}
+
+/* ============ common ============ */
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+section{position:relative;padding:92px 0;scroll-margin-top:84px}
+h2{margin:0 0 12px;font-size:clamp(26px,3.6vw,40px);font-weight:700;letter-spacing:-.02em;line-height:1.25}
+.sec-sub{color:var(--ink2);max-width:62ch;margin:0 0 42px;font-size:15.5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 24px;border-radius:10px;
+  font-weight:600;font-size:14.5px;border:1.5px solid transparent;cursor:pointer;
+  transition:transform .2s var(--ease),box-shadow .25s var(--ease),background .2s,border-color .2s}
+.btn-primary{background:var(--l1-deep);color:#fff;box-shadow:0 10px 22px -10px rgba(16,20,24,.45)}
+.btn-ghost{background:var(--paper);color:var(--ink);border-color:var(--ink)}
+.btn:active{transform:scale(.96)}
+.tag{font-size:12.5px;line-height:1.4;padding:5px 10px;border-radius:6px;background:var(--ground);border:1px solid var(--line);color:var(--ink2)}
+.hl{color:var(--l1-deep);font-weight:600}
+.plate{background:var(--paper);border:1.5px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .25s}
+.rv.in{animation:rise .5s var(--ease) backwards}
+@keyframes rise{from{opacity:0}to{opacity:1}}
+.roundel{width:34px;height:34px;flex:none;border-radius:50%;border:5px solid currentColor;background:var(--paper);position:relative}
+.roundel::after{content:"";position:absolute;left:-9px;right:-9px;top:50%;height:5px;margin-top:-2.5px;background:currentColor;border-radius:3px}
+
+/* ============ nav：线路条 ============ */
+#prog{position:fixed;top:0;left:0;height:4px;width:0;z-index:99;background:linear-gradient(90deg,var(--l1),var(--l2),var(--l3));border-radius:0 4px 4px 0}
+header{position:fixed;top:0;left:0;right:0;z-index:90;background:var(--paper);border-bottom:1.5px solid transparent;transition:.3s;padding-top:var(--sat)}
+header.stuck{border-bottom-color:var(--line);box-shadow:0 6px 20px -14px rgba(16,20,24,.3)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:var(--nav-h);gap:14px;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.logo{display:flex;align-items:center;gap:11px;font-weight:700;font-size:16px;min-width:0}
+.logo .roundel{width:26px;height:26px;border-width:4px;color:var(--l1)}
+.logo .roundel::after{left:-7px;right:-7px;height:4px;margin-top:-2px}
+.logo small{display:block;font:600 11px/1.2 var(--disp);color:var(--ink3);letter-spacing:.18em}
+.nav-links{display:flex;gap:2px;align-items:center}
+.nav-links a{padding:8px 13px;font-size:14px;color:var(--ink2);border-radius:8px;transition:.2s var(--ease);white-space:nowrap;display:flex;align-items:center;gap:7px}
+.nav-links a::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--line);transition:.2s}
+.nav-links a.active{color:var(--ink);font-weight:600;background:var(--ground)}
+.nav-links a.active::before{background:var(--l1)}
+.nav-cta{display:flex;align-items:center;gap:10px}
+.nav-cta .btn{min-height:40px;padding:0 18px;font-size:13.5px}
+.burger{display:none;width:44px;height:44px;border-radius:10px;background:var(--paper);border:1.5px solid var(--line);cursor:pointer;padding:0}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px;transition:.3s var(--ease)}
+.burger.on span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.on span:nth-child(2){opacity:0}
+.burger.on span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+#mask{position:fixed;inset:0;background:rgba(16,20,24,.4);z-index:85;opacity:0;pointer-events:none;transition:.3s}
+#mask.on{opacity:1;pointer-events:auto}
+
+/* ============ hero：线路图首屏 ============ */
+.hero{padding:126px 0 64px;min-height:100svh;display:flex;align-items:center;background:
+  linear-gradient(var(--ground) 1px,transparent 1px) 0 0/100% 56px,
+  linear-gradient(90deg,var(--ground) 1px,transparent 1px) 0 0/56px 100%,var(--paper)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;width:100%}
+.line-badge{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:8px;background:var(--paper);
+  border:1.5px solid var(--ink);font-size:12.5px;font-weight:600;letter-spacing:.03em}
+.line-badge i{width:9px;height:9px;border-radius:50%;background:var(--l2);flex:none}
+.hero h1{margin:22px 0 0;font-size:clamp(34px,4.8vw,56px);line-height:1.22;font-weight:700;letter-spacing:-.02em}
+.hero h1 .who{display:block;font:600 clamp(12px,1.3vw,15px)/1 var(--disp);letter-spacing:.3em;color:var(--ink3);margin-bottom:16px;text-transform:uppercase}
+.hero h1 .term{position:relative;white-space:nowrap;color:var(--l1-deep)}
+.hero h1 .term::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:7px;background:var(--l1);border-radius:4px;opacity:.28}
+.hero p.lead{color:var(--ink2);font-size:16px;max-width:46ch;margin:20px 0 26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.board{display:flex;gap:0;margin-top:34px;border:1.5px solid var(--ink);border-radius:12px;overflow:hidden;background:var(--paper)}
+.board .cell{flex:1;padding:14px 16px;border-right:1.5px solid var(--line);position:relative}
+.board .cell:last-child{border-right:0}
+.board .cell::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px}
+.board .cell:nth-child(1)::before{background:var(--l1)}
+.board .cell:nth-child(2)::before{background:var(--l2)}
+.board .cell:nth-child(3)::before{background:var(--l3)}
+.board b{display:block;font:800 24px/1.2 var(--disp);font-variant-numeric:tabular-nums;letter-spacing:-.02em;padding-left:8px}
+.board span{font-size:12px;color:var(--ink3);padding-left:8px;display:block}
+
+/* 线路图面板 */
+.map{padding:20px 20px 16px;border-color:var(--ink)}
+.map-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:4px}
+.map-head b{font-size:15px;font-weight:700}
+.map-pause{width:36px;height:36px;border-radius:9px;border:1.5px solid var(--line);background:var(--ground);color:var(--ink2);display:flex;align-items:center;justify-content:center;font-size:14px;cursor:pointer;transition:.2s}
+.map-pause:hover{border-color:var(--l1);color:var(--l1-deep)}
+.map-stage{position:relative;width:100%;aspect-ratio:420/340}
+.map-stage svg{position:absolute;inset:0;width:100%;height:100%}
+.map-legend{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;border-top:1.5px dashed var(--line);padding-top:12px}
+.lg{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;color:var(--ink2);padding:5px 10px;border-radius:6px;background:var(--ground)}
+.lg i{width:14px;height:5px;border-radius:3px;flex:none}
+.map-log{margin-top:10px;font-size:12.5px;color:var(--ink2);min-height:2.4em}
+.map-log b{color:var(--ink)}
+
+/* ============ 能力条 ============ */
+.strip{border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);padding:14px 24px;background:var(--paper)}
+.strip-in{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;max-width:var(--maxw);margin:0 auto}
+.strip-in span{font-size:13px;font-weight:600;color:var(--ink2);letter-spacing:.05em;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.strip-in span::before{content:"";width:12px;height:5px;border-radius:3px;background:var(--l1);flex:none}
+.strip-in span:nth-child(3n+2)::before{background:var(--l2)}
+.strip-in span:nth-child(3n)::before{background:var(--l3)}
+
+/* ============ works：色带票牌 ============ */
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.work{display:flex;flex-direction:column;min-width:0;padding:8px}
+.work.feat{grid-column:span 2}
+.work-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;color:#fff;border-radius:9px}
+.work:nth-child(1) .work-head{background:var(--l1-deep)}
+.work:nth-child(2) .work-head{background:var(--l2-deep)}
+.work:nth-child(3) .work-head{background:var(--l3-deep)}
+.work:nth-child(4) .work-head{background:var(--ink)}
+.work-head .w-ico{width:34px;height:34px;display:flex;align-items:center;justify-content:center;font-size:18px;border-radius:9px;background:transparent;border:1.5px solid rgba(255,255,255,.55)}
+.w-status{font-size:11.5px;font-weight:600;letter-spacing:.03em;padding:5px 10px;border-radius:6px;white-space:nowrap;border:1.5px solid rgba(255,255,255,.65)}
+.w-status.wip{border-style:dashed}
+.work-body{padding:18px 14px 16px;display:flex;flex-direction:column;gap:12px;flex:1}
+.work h3{margin:0;font-size:17px;font-weight:700;line-height:1.45}
+.work p{margin:0;font-size:13.8px;color:var(--ink2)}
+.work p b{color:var(--ink)}
+.w-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+.w-note{font-size:12px;color:var(--ink3);border-top:1.5px dashed var(--line);padding-top:10px}
+.w-link{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:var(--l1-deep);padding:8px 0 2px}
+.w-links{display:flex;gap:20px;flex-wrap:wrap}
+
+/* ============ experience：地铁站时间线 ============ */
+.metro{position:relative;padding-left:64px}
+.metro::before{content:"";position:absolute;left:22px;top:12px;bottom:12px;width:6px;border-radius:3px;background:var(--line)}
+.metro-fill{position:absolute;left:22px;top:12px;width:6px;border-radius:3px;background:linear-gradient(180deg,var(--l1),var(--l2),var(--l3));height:0;transition:height .25s linear}
+.stop{position:relative;padding:0 0 26px}
+.stop::before{content:"";position:absolute;left:-49px;top:30px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:5px solid var(--line);z-index:2;transition:.4s var(--ease)}
+.stop.lit::before{border-color:var(--sc,var(--l1));box-shadow:0 0 0 5px var(--sct,var(--l1-t))}
+.stop .code{position:absolute;left:-64px;top:60px;width:44px;text-align:center;font:800 12px/1 var(--disp);color:var(--ink3);letter-spacing:.06em}
+.stop.s1{--sc:var(--l1-deep);--sct:var(--l1-t)}
+.stop.s2{--sc:var(--l2-deep);--sct:var(--l2-t)}
+.stop.s3{--sc:var(--l3-deep);--sct:var(--l3-t)}
+.exp{padding:24px 26px}
+.exp-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.exp h3{margin:0;font-size:19px;font-weight:700}
+.exp .co{font-size:14px;font-weight:600;margin-top:4px;color:var(--sc,var(--l1-deep))}
+.exp time{font:600 12px/1 var(--disp);color:var(--ink2);letter-spacing:.04em;padding:8px 12px;border-radius:8px;background:var(--ground);border:1.5px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
+.exp .brief{font-size:13.5px;color:var(--ink3);margin:12px 0 0}
+.exp ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.exp li{position:relative;padding-left:18px;font-size:14px;color:var(--ink2)}
+.exp li::before{content:"";position:absolute;left:2px;top:11px;width:7px;height:7px;border-radius:50%;background:var(--sc,var(--l1))}
+.exp li b{color:var(--ink)}
+.kpis{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.kpi{padding:9px 14px;border-radius:9px;background:var(--ground);border:1.5px solid var(--line)}
+.kpi b{display:block;font:800 18px/1.25 var(--disp);font-variant-numeric:tabular-nums}
+.kpi span{font-size:11.5px;color:var(--ink3)}
+.kpi.v{background:var(--sct,var(--l1-t));border-color:transparent}
+.kpi.v b{color:var(--sc,var(--l1-deep))}
+
+/* ============ proof：蓝底信号带 ============ */
+.proof-band{background:var(--l1-deep);color:#fff;border-radius:16px;padding:38px;display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center;position:relative;overflow:hidden}
+.proof-band::after{content:"";position:absolute;right:-60px;bottom:-90px;width:260px;height:260px;border-radius:50%;border:26px solid rgba(255,255,255,.12);pointer-events:none}
+.proof-band h2{color:#fff}
+.proof-band .sec-sub{color:#f2f6ff;margin-bottom:18px}
+.proof-band p{margin:0 0 14px;font-size:14.5px;color:#f2f6ff}
+.proof-band p b{color:#fff}
+.proof-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:4px}
+.proof-links .w-link{color:#fff}
+.proof-note{font-size:12px;color:#f2f6ff;margin-top:14px}
+.score{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative;z-index:1}
+.sc{background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.4);border-radius:12px;padding:14px 16px}
+.sc b{display:block;font:800 26px/1.2 var(--disp);font-variant-numeric:tabular-nums}
+.sc span{font-size:11.5px;color:#f2f6ff}
+.sc.hot{background:var(--l3-deep);border-color:var(--l3-deep)}
+.sc.hot span{color:#fff}
+
+/* ============ skills：换乘牌 ============ */
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.skill{padding:22px;display:flex;flex-direction:column;gap:12px}
+.skill .w-ico{width:42px;height:42px;display:flex;align-items:center;justify-content:center;font-size:20px;border-radius:50%;border:4px solid currentColor;background:var(--paper)}
+.skill:nth-child(1) .w-ico{color:var(--l1-deep)}
+.skill:nth-child(2) .w-ico{color:var(--l2-deep)}
+.skill:nth-child(3) .w-ico{color:var(--l3-deep)}
+.skill:nth-child(4) .w-ico{color:var(--l1-deep)}
+.skill:nth-child(5) .w-ico{color:var(--l2-deep)}
+.skill-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.skill h3{margin:0;font-size:16px;font-weight:700}
+.lvl{font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:6px;white-space:nowrap;background:var(--ground);border:1.5px solid var(--line);color:var(--ink2)}
+.skill p{margin:0;font-size:13.5px;color:var(--ink2)}
+
+/* ============ about：工作证 ============ */
+.eval-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:20px;align-items:start}
+.id-card{padding:8px;display:flex;flex-direction:column}
+.id-top{background:var(--ink);color:#fff;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px;border-radius:9px}
+.id-top b{font-size:13px;font-weight:700;letter-spacing:.06em}
+.id-top span{font:600 11px/1 var(--disp);letter-spacing:.16em;color:#c6cdd8}
+.id-in{padding:20px;display:grid;gap:11px}
+.avatar{aspect-ratio:1/1;border-radius:12px;overflow:hidden;margin-bottom:4px;background:var(--l1-t);border:1.5px solid var(--line)}
+.avatar svg{width:100%;height:100%;display:block}
+.id-row{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;align-items:baseline}
+.id-row span{color:var(--ink3);font:600 11px/1.6 var(--disp);letter-spacing:.12em;flex:none}
+.id-row b{font-weight:600;text-align:right;word-break:break-all}
+.eval-body{padding:28px 30px}
+.eval-body p{margin:0 0 15px;font-size:15px;color:var(--ink2)}
+.eval-body p:last-of-type{margin-bottom:0}
+.eval-body p b{color:var(--ink)}
+.eval-tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px;padding-top:18px;border-top:1.5px dashed var(--line)}
+
+/* ============ education ============ */
+.edu-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:18px}
+.edu{padding:24px 26px}
+.edu time{font:600 12px/1 var(--disp);color:var(--ink2);letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.edu h3{margin:10px 0 4px;font-size:20px;font-weight:700}
+.edu .major{color:var(--l1-deep);font-weight:600;font-size:14.5px}
+.course{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.club{padding:24px 26px;display:flex;flex-direction:column;gap:10px;color:#fff;border:none;background:var(--l2-deep)}
+.club .big{font:800 clamp(34px,4vw,46px)/1 var(--disp)}
+.club h4{margin:0;font-size:15px;font-weight:600}
+.club p{margin:0;font-size:13px;opacity:.9}
+.club .w-ico{width:40px;height:40px;display:flex;align-items:center;justify-content:center;font-size:19px;border-radius:50%;border:4px solid rgba(255,255,255,.85);background:transparent;color:#fff}
+
+/* ============ contact：车票 ============ */
+.cta{padding:8px;border:1.5px solid var(--ink);border-radius:16px;background:var(--paper)}
+.cta-grid{display:grid;grid-template-columns:.8fr 1.2fr}
+.cta-id{display:flex;flex-direction:column;align-items:center;gap:13px;text-align:center;padding:30px 22px;position:relative;background:var(--ground);border-radius:10px 0 0 10px}
+.cta-main{position:relative}
+.cta-main::before{content:"";position:absolute;top:10px;bottom:10px;left:0;width:0;border-left:1.5px dashed var(--line)}
+.cta-id::before,.cta-id::after{content:"";position:absolute;right:-9px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:1.5px solid var(--ink)}
+.cta-id::before{top:-9px}
+.cta-id::after{bottom:-9px}
+.cta-avatar{width:150px;height:150px;border-radius:50%;padding:8px;background:var(--paper);border:5px solid var(--l1);flex:none;transition:transform .4s var(--ease)}
+.cta-avatar .inner{width:100%;height:100%;border-radius:50%;background:var(--l1-t);overflow:hidden}
+.cta-avatar svg{width:100%;height:100%;display:block}
+.cta-id h3{margin:0;font-size:22px;font-weight:700;letter-spacing:-.01em}
+.cta-role{margin:2px 0 0;font-size:13px;color:var(--ink2)}
+.cta-main{padding:30px 30px 28px}
+.cta-main h2{margin-bottom:10px}
+.cta-main>p{color:var(--ink2);max-width:52ch;margin:0 0 20px;font-size:15px}
+.contact-list{display:grid;gap:12px}
+.cc{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);transition:transform .25s var(--ease),box-shadow .25s,border-color .25s;min-width:0}
+.cc-tile{position:relative;width:76px;height:76px;flex:none;border-radius:14px;overflow:hidden}
+.cc-tile.t-blue{background:var(--l1-t)}
+.cc-tile.t-violet{background:var(--l2-t)}
+.cc-tile.t-pink{background:var(--l3-t)}
+.cc-ic{position:absolute;top:9px;left:9px;width:17px;height:17px;z-index:2}
+.t-blue .cc-ic{color:var(--l1-deep)}
+.t-violet .cc-ic{color:var(--l2-deep)}
+.t-pink .cc-ic{color:var(--l3-deep)}
+.cc-peep{position:absolute;left:50%;bottom:-7px;transform:translateX(-50%);width:88%;transition:transform .35s var(--ease)}
+.cc-peep svg{width:100%;height:100%;display:block}
+.cc-txt{min-width:0;flex:1}
+.cc span{display:block;font:600 11px/1.4 var(--disp);letter-spacing:.12em;color:var(--ink3)}
+.cc b{font-size:14.5px;font-weight:600;word-break:break-all}
+.copy-btn{flex:none;width:40px;height:40px;border-radius:10px;border:1.5px solid var(--line);background:var(--ground);color:var(--ink2);display:flex;align-items:center;justify-content:center;font-size:16px;cursor:pointer;transition:.25s var(--ease)}
+.copy-btn.done{background:var(--l1-t);border-color:transparent;color:var(--l1-deep)}
+.cta .hero-actions{margin-top:20px}
+#toast{position:fixed;left:50%;bottom:calc(28px + var(--sab));transform:translate(-50%,16px);z-index:95;background:var(--ink);color:#fff;font-size:13.5px;font-weight:600;padding:11px 22px;border-radius:10px;box-shadow:0 16px 36px -14px rgba(16,20,24,.6);opacity:0;pointer-events:none;transition:.35s var(--ease)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ============ footer：图例 ============ */
+footer{padding:30px 0 calc(28px + var(--sab));border-top:1.5px solid var(--ink);background:var(--paper)}
+.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
+.foot .f-name{font-weight:700;font-size:15px}
+.foot .f-ct{font-size:12.5px;color:var(--ink2)}
+#top{position:fixed;right:22px;bottom:calc(22px + var(--sab));width:48px;height:48px;border-radius:12px;z-index:80;background:var(--ink);color:#fff;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 26px -12px rgba(16,20,24,.6);opacity:0;pointer-events:none;transform:translateY(10px) scale(.9);transition:.35s var(--ease)}
+#top.show{opacity:1;pointer-events:auto;transform:none}
+.dock{display:none}
+
+/* ============ hover ============ */
+@media (hover:hover) and (pointer:fine){
+  .btn-primary:hover{transform:translateY(-2px);background:#1046b4;box-shadow:0 16px 30px -12px rgba(16,20,24,.5)}
+  .btn-ghost:hover{transform:translateY(-2px);background:var(--ink);color:#fff}
+  .plate:hover{transform:translateY(-3px);box-shadow:0 18px 38px -20px rgba(16,20,24,.35);border-color:var(--ink)}
+  .cc:hover{transform:translateY(-2px);border-color:var(--ink);box-shadow:0 14px 28px -18px rgba(16,20,24,.4)}
+  .cc:hover .cc-peep{transform:translateX(-50%) translateY(-4px)}
+  .cta-avatar:hover{transform:rotate(-4deg) scale(1.04)}
+  .nav-links a:hover{color:var(--ink);background:var(--ground)}
+  #top:hover{transform:translateY(-3px);background:var(--l1-deep)}
+  .w-link:hover{text-decoration:underline;text-underline-offset:3px}
+  .copy-btn:hover{border-color:var(--l1);color:var(--l1-deep);transform:translateY(-2px)}
+}
+
+/* ============ responsive ============ */
+@media (max-width:980px){
+  .nav{padding:0 14px}
+  .nav-links{position:fixed;top:calc(var(--nav-h) + var(--sat) + 10px);right:12px;width:min(320px,86vw);max-height:calc(100vh - var(--nav-h) - var(--sat) - 22px);
+    background:var(--paper);border:1.5px solid var(--ink);border-radius:14px;flex-direction:column;align-items:stretch;padding:12px;gap:4px;z-index:88;
+    box-shadow:0 24px 60px -24px rgba(16,20,24,.45);transform:translateX(110%);transition:transform .35s var(--ease);overflow-y:auto}
+  .nav-links.open{transform:none}
+  .nav-links a{padding:13px 14px;font-size:15px;border-radius:9px}
+  .burger{display:block}
+  .nav-cta .btn{display:none}
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .hero{padding-top:108px;min-height:auto}
+  .work-grid{grid-template-columns:1fr 1fr}
+  .work.feat{grid-column:span 2}
+  .proof-band{grid-template-columns:1fr;padding:28px 24px}
+  .eval-grid{grid-template-columns:1fr}
+  .edu-grid{grid-template-columns:1fr}
+  .cta-grid{grid-template-columns:1fr}
+  .cta-id{border-radius:10px 10px 0 0}
+  .cta-main::before{top:0;bottom:auto;left:10px;right:10px;width:auto;height:0;border-left:0;border-top:1.5px dashed var(--line)}
+  .cta-id::before,.cta-id::after{display:none}
+  .stop .code{display:none}
+  section{padding:68px 0}
+}
+@media (max-width:640px){
+  .wrap{padding:0 18px}
+  .work-grid{grid-template-columns:1fr}
+  .work.feat{grid-column:span 1}
+  .board{flex-direction:column}
+  .board .cell{border-right:0;border-bottom:1.5px solid var(--line)}
+  .board .cell:last-child{border-bottom:0}
+  .cta-main{padding:24px 20px}
+  .exp{padding:20px 18px}
+  .eval-body{padding:22px 20px}
+  .metro{padding-left:44px}
+  .metro::before,.metro-fill{left:12px}
+  .stop::before{left:-39px}
+  .dock{display:flex;position:fixed;left:12px;right:12px;bottom:calc(10px + var(--sab));z-index:82;background:var(--paper);border:1.5px solid var(--ink);border-radius:14px;padding:7px;gap:7px;box-shadow:0 16px 40px -18px rgba(16,20,24,.5)}
+  .dock a,.dock button{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;border:none;background:transparent;border-radius:9px;font-size:13.5px;font-weight:600;color:var(--ink);cursor:pointer}
+  .dock .primary{background:var(--l1-deep);color:#fff}
+  body{padding-bottom:76px}
+  #top{bottom:calc(86px + var(--sab))}
+}
+
+/* ============ reduced motion / print ============ */
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+}
+@media print{
+  #prog,header,#top,.strip,.hero-actions,.dock,#mask,.copy-btn,#toast,.map-pause{display:none!important}
+  body{background:#fff;color:#111;padding-bottom:0}
+  .plate,.work,.exp,.skill,.eval-body,.id-card,.edu,.cta,.cc,.tag,.proof-band,.sc,.kpi,.board,.map{background:#fff!important;border-color:#bbb!important;box-shadow:none!important;color:#111!important}
+  .work-head,.id-top,.club{background:#fff!important;color:#111!important;border-bottom:1px solid #bbb}
+  .proof-band h2,.proof-band p,.proof-band p b,.sc b,.sc span,.work-head,.w-status{color:#111!important}
+  .sec-sub,.exp li,.skill p,.eval-body p,.hl,.exp .co,.edu .major,.lvl,.work p,.w-note,.kpi span{color:#333!important}
+  section{padding:14px 0;break-inside:avoid}
+  .rv{animation:none!important}
+  .hero{min-height:auto;padding:0 0 12px;background:#fff}
+  a[href^="tel"],a[href^="mailto"]{color:#111!important}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#works">跳到作品案例</a>
+<div id="prog"></div>
+<div id="mask"></div>
+
+<header id="hd">
+  <div class="nav">
+    <a href="#home" class="logo"><span class="roundel" aria-hidden="true"></span><span>张伟哲<small>LOOP LINE</small></span></a>
+    <nav class="nav-links" id="menu" aria-label="页面导航">
+      <a href="#works">作品案例</a>
+      <a href="#exp">经历</a>
+      <a href="#skills">技能</a>
+      <a href="#eval">关于我</a>
+      <a href="#edu">教育</a>
+      <a href="#contact">联系</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-primary">联系我</a>
+      <button class="burger" id="burger" aria-label="打开菜单" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="line-badge rv"><i></i>求职中 · 随时可到岗</span>
+      <h1 class="rv"><span class="who">Zhang Weizhe / Portfolio</span>把多方参与的事，<br />推进到<span class="term">闭环</span>。</h1>
+      <p class="lead rv">候选人、面试官、门店三方统筹 200+ 场面试；把流程沉淀成台账与模板；再用一套 40 条评测集验证 AI 助手是否真的可靠。协调、提效、验证，三条线汇成一站。</p>
+      <div class="hero-actions rv">
+        <a href="#works" class="btn btn-primary">查看作品案例 <span class="ic" data-icon="ArrowRight"></span></a>
+        <button class="btn btn-ghost" type="button" onclick="window.print()"><span class="ic" data-icon="Printer"></span> 打印 / 导出 PDF</button>
+      </div>
+      <div class="board rv" role="list" aria-label="关键数据">
+        <div class="cell" role="listitem"><b data-num="200" data-suffix="+">200+</b><span>场面试 / 活动统筹</span></div>
+        <div class="cell" role="listitem"><b data-num="320" data-suffix="+">320+</b><span>份文档标准化归档</span></div>
+        <div class="cell" role="listitem"><b>TOP 8</b><span>30 人招聘团队排名</span></div>
+      </div>
+    </div>
+
+    <div class="rv">
+      <div class="plate map">
+        <div class="map-head">
+          <b>闭环线 · 实时运行图</b>
+          <button class="map-pause" id="mapPause" type="button" aria-label="暂停运行图" aria-pressed="false"><span class="ic" data-icon="PauseOne"></span></button>
+        </div>
+        <div class="map-stage">
+          <svg viewBox="0 0 420 340" fill="none" aria-hidden="true">
+            <path d="M60 62 C140 62,150 170,210 170" stroke="#1f6bff" stroke-width="7" stroke-linecap="round"/>
+            <path d="M60 282 C140 282,150 170,210 170" stroke="#00a870" stroke-width="7" stroke-linecap="round"/>
+            <path d="M360 62 C280 62,270 170,210 170" stroke="#ff7a1a" stroke-width="7" stroke-linecap="round"/>
+            <path d="M210 170 C262 170,300 282,360 282" stroke="#101418" stroke-width="7" stroke-linecap="round"/>
+            <path id="trainPath" d="M60 62 C140 62,150 170,210 170 C262 170,300 282,360 282" stroke="none"/>
+            <circle cx="60" cy="62" r="11" fill="#fff" stroke="#1f6bff" stroke-width="5"/>
+            <circle cx="60" cy="282" r="11" fill="#fff" stroke="#00a870" stroke-width="5"/>
+            <circle cx="360" cy="62" r="11" fill="#fff" stroke="#ff7a1a" stroke-width="5"/>
+            <circle cx="210" cy="170" r="15" fill="#fff" stroke="#101418" stroke-width="5"/>
+            <circle cx="210" cy="170" r="6" fill="#101418"/>
+            <circle cx="360" cy="282" r="11" fill="#101418" stroke="#fff" stroke-width="4"/>
+            <circle id="train" cx="60" cy="62" r="7" fill="#1f6bff" stroke="#fff" stroke-width="3"/>
+            <text x="60" y="34" text-anchor="middle" font-size="13" font-weight="600" fill="#101418" font-family="MiSans,sans-serif">候选人</text>
+            <text x="60" y="316" text-anchor="middle" font-size="13" font-weight="600" fill="#101418" font-family="MiSans,sans-serif">门店</text>
+            <text x="360" y="34" text-anchor="middle" font-size="13" font-weight="600" fill="#101418" font-family="MiSans,sans-serif">面试官</text>
+            <text x="210" y="205" text-anchor="middle" font-size="13" font-weight="700" fill="#101418" font-family="MiSans,sans-serif">闭环 · 台账归档</text>
+            <text x="360" y="316" text-anchor="middle" font-size="13" font-weight="700" fill="#101418" font-family="MiSans,sans-serif">3 天内到岗</text>
+          </svg>
+        </div>
+        <div class="map-log" id="mapLog" aria-live="polite"><b>协调线</b> · 收集候选人意向，分类入库</div>
+        <div class="map-legend">
+          <span class="lg"><i style="background:#1f6bff"></i>协调线</span>
+          <span class="lg"><i style="background:#00a870"></i>台账线</span>
+          <span class="lg"><i style="background:#ff7a1a"></i>验证线</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="strip-in">
+    <span>项目统筹</span><span>跨部门协调</span><span>进度台账</span><span>流程优化</span><span>AI 提效</span><span>智能体评测</span><span>提示词工程</span><span>Excel 数据透视</span><span>内容运营 0→1</span><span>招聘执行</span><span>文档标准化</span>
+  </div>
+</div>
+
+<section id="works">
+  <div class="wrap">
+    <h2 class="rv">做出来的东西，直接看</h2>
+    <p class="sec-sub rv">不只说做过什么。标注「整理中」的案例正在补充截图与脱敏模板，面试时可先行展示原始数据。</p>
+    <div class="work-grid">
+
+      <div class="plate work feat rv">
+        <div class="work-head"><span class="w-ico"><span class="ic" data-icon="Flask"></span></span><span class="w-status">已完成 · 证据可复现</span></div>
+        <div class="work-body">
+          <h3>前置仓缺货智能替代助手 · Coze 智能体评测</h3>
+          <p>独立设计评测方案：搭建<b>40条黄金评测集</b>，Code硬规则+LLM三维打分双评估器逐条验证；识别<b>3处</b>评测体系不自洽并修复<b>2处</b>（评测集价差预期冲突、跨规格价差口径缺口）。V2回归<b>40/40</b>机器校验通过，幻觉率<b>0%</b>、红线拦截率<b>100%</b>、临期合规率<b>100%</b>，LLM综合评分<b>4.93/5</b>。</p>
+          <div class="w-tags"><span class="tag">Coze 智能体</span><span class="tag">黄金评测集</span><span class="tag">Code+LLM 双评估器</span><span class="tag">规则治理</span></div>
+          <div class="w-links">
+            <a class="w-link" href="https://www.coze.cn/s/yW_6dgHfU0o/" target="_blank" rel="noopener">在线体验 Demo <span class="ic" data-icon="ArrowRightUp"></span></a>
+            <a class="w-link" href="./coze-report.pdf" target="_blank" rel="noopener">评测报告 PDF <span class="ic" data-icon="Download"></span></a>
+          </div>
+          <div class="w-note">评测数据为自主构造模拟数据，与任何企业真实业务无关。</div>
+        </div>
+      </div>
+
+      <div class="plate work rv">
+        <div class="work-head"><span class="w-ico"><span class="ic" data-icon="CodeLaptop"></span></span><span class="w-status">已上线</span></div>
+        <div class="work-body">
+          <h3>个人简历网站（本页面）</h3>
+          <p>独立设计并搭建的<b>单文件 HTML 简历站</b>：响应式适配、滚动交互、打印导出 PDF，部署于 GitHub Pages。你正在浏览的页面本身就是作品。</p>
+          <div class="w-tags"><span class="tag">HTML / CSS / JS</span><span class="tag">响应式</span><span class="tag">GitHub Pages</span></div>
+          <a class="w-link" href="https://zhangweizhe-05.github.io/zwzjl/zwz.html" target="_blank" rel="noopener">查看线上地址 <span class="ic" data-icon="ArrowRightUp"></span></a>
+        </div>
+      </div>
+
+      <div class="plate work rv">
+        <div class="work-head"><span class="w-ico"><span class="ic" data-icon="Speaker"></span></span><span class="w-status wip">复盘整理中</span></div>
+        <div class="work-body">
+          <h3>招聘账号 0→1 运营</h3>
+          <p><b>30+ 篇帖子、200+ 获赞、转化 100+ 精准候选人</b>，个人业绩位列 30 人团队 TOP 8。复盘方向：岗位卖点提炼、发帖节奏与评论区转化路径。</p>
+          <div class="w-tags"><span class="tag">内容运营</span><span class="tag">BOSS直聘</span><span class="tag">转化漏斗</span></div>
+          <div class="w-note">数据截图与发帖清单整理中，面试可展示原始后台数据。</div>
+        </div>
+      </div>
+
+      <div class="plate work rv">
+        <div class="work-head"><span class="w-ico"><span class="ic" data-icon="Branch"></span></span><span class="w-status wip">模板整理中</span></div>
+        <div class="work-body">
+          <h3>招聘流程优化 SOP</h3>
+          <p>单份简历筛选从 <b>2 分钟压缩到 1.2 分钟</b>：分类人才库 + 招聘进度台账 + 岗位补编进度报告，支撑一线门店<b>3 天内到岗</b>。正在整理为可复用的脱敏 SOP 与 Excel 模板。</p>
+          <div class="w-tags"><span class="tag">流程优化</span><span class="tag">Excel 模板</span><span class="tag">进度台账</span></div>
+          <div class="w-note">脱敏模板与流程图整理中。</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="exp">
+  <div class="wrap">
+    <h2 class="rv">三段经历，一条闭环线</h2>
+    <p class="sec-sub rv">从招聘执行到文档治理再到项目台账——每一段都在做同一件事：多方协调、进度跟踪、把流程沉淀成可复用的模板。</p>
+    <div class="metro" id="metro">
+      <div class="metro-fill" id="metroFill"></div>
+
+      <div class="stop s1 rv">
+        <span class="code">S01</span>
+        <div class="plate exp">
+          <div class="exp-top">
+            <div><h3>人力实习生 · 招聘项目执行</h3><div class="co">厦门朴朴电子商务有限公司</div></div>
+            <time>2025.08 — 2026.01</time>
+          </div>
+          <p class="brief">招聘项目的一线执行与协调者：统筹候选人、面试官与门店三方，保障补员项目按进度交付。</p>
+          <ul>
+            <li><b>多方统筹：</b>协调线下面试 <span class="hl">200 余场</span>，处理临时改期等突发情况，同步收集双向反馈。</li>
+            <li><b>进度台账：</b>建立分类人才库，定期更新招聘进度台账，输出岗位补编进度报告，支撑一线门店 <span class="hl">3 天内</span>快速补员。</li>
+            <li><b>流程优化：</b>单份简历筛选从 <span class="hl">2 分钟</span>提升至 <span class="hl">1.2 分钟</span>，助力到岗效率提升 <span class="hl">40%</span>。</li>
+            <li><b>内容运营 0→1：</b>发布 <span class="hl">30+ 篇</span>帖子、获赞 <span class="hl">200+</span>，转化 <span class="hl">100+ 名</span>精准候选人；电话沟通 <span class="hl">500 余人次</span>，业绩位列 30 人团队 <span class="hl">TOP 8</span>。</li>
+          </ul>
+          <div class="kpis">
+            <div class="kpi"><b>200+ 场</b><span>线下面试统筹</span></div>
+            <div class="kpi"><b>500+</b><span>候选人沟通（人次）</span></div>
+            <div class="kpi v"><b>TOP 8</b><span>30 人团队排名</span></div>
+            <div class="kpi"><b>3 天内</b><span>一线门店到岗周期</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stop s2 rv">
+        <span class="code">S02</span>
+        <div class="plate exp">
+          <div class="exp-top">
+            <div><h3>技术员实习生 · 技术文档管理</h3><div class="co">福建华能电气有限公司</div></div>
+            <time>2026.01 — 2026.06</time>
+          </div>
+          <ul>
+            <li><b>文档标准化：</b>按项目维度与文档类型归档技术文档 <span class="hl">320 余份</span>，形成标准化管理目录，检索效率提升 <span class="hl">45%</span>。</li>
+            <li><b>跨部门推进：</b>制定完整性核查清单，对接技术部门与历史项目负责人，补全缺失文件 <span class="hl">70 份</span>，建立「登记-追溯-补全」闭环台账。</li>
+            <li><b>交付质量：</b>文档缺失率从 <span class="hl">21.9%</span> 降至 <span class="hl">3.1%</span>；另用 CAD 独立完成工程图纸 <span class="hl">15 张</span>、优化 <span class="hl">2 张</span>。</li>
+          </ul>
+          <div class="kpis">
+            <div class="kpi"><b>320+</b><span>文档标准化归档（份）</span></div>
+            <div class="kpi"><b>70 份</b><span>缺失文件跨部门补全</span></div>
+            <div class="kpi v"><b>+45%</b><span>文档检索效率</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stop s3 rv">
+        <span class="code">S03</span>
+        <div class="plate exp">
+          <div class="exp-top">
+            <div><h3>资料员 · 项目资料与台账</h3><div class="co">湖南华邦建设有限公司</div></div>
+            <time>2026.07 — 2026.11</time>
+          </div>
+          <ul>
+            <li><b>台账管理：</b>负责 <span class="hl">50 人</span>考勤与工资核算支持，建立工作天数与工资记录台账，优化核对查询流程，减少遗漏返工。</li>
+            <li><b>流程闭环：</b>按行业规范开具作业审批票据，月均 <span class="hl">75 张以上</span>、累计 <span class="hl">300 余份</span>，全程跟踪审批与闭环归档。</li>
+            <li><b>文档对接：</b>对接公司文档编制、传递与归档 <span class="hl">20 余份</span>，统一命名与台账登记。</li>
+          </ul>
+          <div class="kpis">
+            <div class="kpi"><b>50 人</b><span>考勤与工资台账</span></div>
+            <div class="kpi"><b>75+ / 月</b><span>审批票据开具与跟踪</span></div>
+            <div class="kpi v"><b>300+</b><span>票据闭环归档（份）</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="proof">
+  <div class="wrap">
+    <div class="proof-band rv">
+      <div>
+        <h2>AI 助手可靠吗？用评测回答</h2>
+        <p class="sec-sub">独立完成 Coze 智能体评测：不靠感觉，靠 40 条黄金评测集与双评估器逐条机器校验。</p>
+        <p>识别 <b>3 处</b>评测体系不自洽并修复 <b>2 处</b>；V2 回归全部通过。这套「构造数据 → 硬规则校验 → LLM 打分 → 修复回归」的方法，同样适用于任何需要验证的 AI 流程。</p>
+        <div class="proof-links">
+          <a class="w-link" href="https://www.coze.cn/s/yW_6dgHfU0o/" target="_blank" rel="noopener">在线体验 Demo <span class="ic" data-icon="ArrowRightUp"></span></a>
+          <a class="w-link" href="./coze-report.pdf" target="_blank" rel="noopener">评测报告 PDF <span class="ic" data-icon="Download"></span></a>
+        </div>
+        <p class="proof-note">评测数据为自主构造模拟数据，与任何企业真实业务无关。</p>
+      </div>
+      <div class="score">
+        <div class="sc hot"><b>40/40</b><span>V2 回归机器校验</span></div>
+        <div class="sc hot"><b>0%</b><span>幻觉率</span></div>
+        <div class="sc"><b>100%</b><span>红线拦截率</span></div>
+        <div class="sc"><b>100%</b><span>临期合规率</span></div>
+        <div class="sc"><b>4.93/5</b><span>LLM 综合评分</span></div>
+        <div class="sc"><b>40 条</b><span>黄金评测集</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2 class="rv">专业技能</h2>
+    <p class="sec-sub rv">每一项都有对应的项目证据，可在上方经历与作品中核验。</p>
+    <div class="skill-grid">
+      <div class="plate skill rv">
+        <div class="w-ico"><span class="ic" data-icon="Brain"></span></div>
+        <div class="skill-head"><h3>AI 工具 / 提示词工程</h3><span class="lvl">熟练 · 擅长</span></div>
+        <p>熟练运用 Gemini、GPT 等主流大模型，擅长提示词工程，应用于内容写作、信息整理与数据核对等提效场景。</p>
+      </div>
+      <div class="plate skill rv">
+        <div class="w-ico"><span class="ic" data-icon="CooperativeHandshake"></span></div>
+        <div class="skill-head"><h3>项目协调 / 流程管理</h3><span class="lvl">实战验证</span></div>
+        <p>200+ 场线下面试统筹与突发处理；实训任组长，用分工表 + 每日同步会推进团队提前交付；习惯以台账、清单和模板沉淀流程。</p>
+      </div>
+      <div class="plate skill rv">
+        <div class="w-ico"><span class="ic" data-icon="Excel"></span></div>
+        <div class="skill-head"><h3>Excel 数据处理</h3><span class="lvl">熟练</span></div>
+        <p>数据透视表、函数公式、自动校验模板，支撑考勤台账、招聘进度与报表输出，减少人工核对与返工。</p>
+      </div>
+      <div class="plate skill rv">
+        <div class="w-ico"><span class="ic" data-icon="Comment"></span></div>
+        <div class="skill-head"><h3>招聘平台 / 内容运营</h3><span class="lvl">精通</span></div>
+        <p>深度使用 BOSS直聘等招聘平台，独立完成账号内容运营 0→1，具备候选人沟通与转化实战经验。</p>
+      </div>
+      <div class="plate skill rv">
+        <div class="w-ico"><span class="ic" data-icon="Ruler"></span></div>
+        <div class="skill-head"><h3>CAD 绘图</h3><span class="lvl">熟练</span></div>
+        <p>工程背景技能：独立完成 15 张工程图纸并配合优化 2 张，具备图纸规范与细节把控能力。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="eval">
+  <div class="wrap">
+    <h2 class="rv">关于我</h2>
+    <div class="eval-grid">
+      <div class="plate id-card rv">
+        <div class="id-top"><b>工作证 · STAFF PASS</b><span>ZWZ</span></div>
+        <div class="id-in">
+          <div class="avatar" role="img" aria-label="张伟哲的手绘头像"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 704" fill="none" shape-rendering="auto"><mask id="viewboxMask"><rect width="704" height="704" rx="0" ry="0" x="0" y="0" fill="#fff" /></mask><g mask="url(#viewboxMask)"><g fill-rule="evenodd" clip-rule="evenodd"><path d="M705.3 1074a2351.1 2351.1 0 0 1-15.6-101c-1-7.7-2.5-16.4 2.7-22 7.3-8 14-14.8 14.8-26.2.8-10.7-2.8-22.4-5-32.8a809.4 809.4 0 0 0-17.3-64.7c-6.6-21.7-13.9-43.2-21.3-64.6-6.9-20-13.5-40.3-22.5-59.5-17-36.5-46-63.5-81.6-81.6-9-4.5-27-20.5-36.3-24-8.5-3.4-8.5 6.3-16.9 2.6-6.7-2.9-13-6.7-16.7-13.2-4-7-14.3-16.9-15.9-25-3.3-17.4.3-32.2-12-45.3a90 90 0 0 0-41.1-23.8c-33.7-9.3-78.5-2.8-98.8 28.5-9.7 14.9-13 33-26.2 45.1-11.4 10.7-8.8 18-23.6 23.4-.9.3-23.6-4.5-24.4-4.2-16.2-3.5-31.7 6.2-46.5 11.8a325.4 325.4 0 0 0-63 32.3 399.2 399.2 0 0 0-102.3 98.5 482.5 482.5 0 0 0-76.4 161c-1.7 6.4-3.5 13-1.5 19.4 1.7 5.3 5.4 9.2 9.8 12.4 6 4.3 18 7 17.7 15.7-.1 6.6-2.4 13.5-3.5 20-1.3 7.7-2.3 15.5-3.4 23.2-4.8 35.4-8.6 71-10.3 106.6a920 920 0 0 0-.5 106c.1 2.3.8 4.5 2 6.2-1 .4-1.2 2.4.1 2.7l2.7.5a12 12 0 0 0 7 2.4l5.5.2c19.3 4 38.6 7.9 58.1 10.8 23.8 3.5 47.6 6.3 71.5 8.7 49.2 4.8 98 3.2 147.1.6a1877 1877 0 0 1 147.4-2c49.2 1.4 98.4 3.5 147.6 4.4 55 1 110-.5 164.8-5 7.5-.5 12.2-6.5 10.7-14-8.9-44.7-19-89.1-27-134Z" fill="#edb98a"/><path d="m201 597.5 1.2-.4c14.5-5.7 29.6-14.8 45.4-11.4.5-.2 10.8 1.9 17.9 3.2l-6.7 7L247 598c40.7 67.1 88.8 100.7 144.3 100.7 55.5 0 97.7-33.6 126.4-100.7l4-1c.4 0 1 .2 1.5.4 9.3 3.6 27.4 19.6 36.3 24.1 35.6 18 64.5 45 81.6 81.6 8.7 18.6 15.2 38 21.8 57.5l.7 2c7.4 21.4 14.7 43 21.3 64.6 6.3 20.4 12 41 16.6 61.8l.7 2.9c2.2 10.4 5.8 22 5 32.8a29 29 0 0 1-3 10.7l-80.4 29 38.4 261.3c-35.1 1.5-70.3 2-105.5 1.3-49.2-.9-98.4-3-147.6-4.3-47.7-1.2-95.3-.7-143 1.7l-12 .6a946.3 946.3 0 0 1-139.5-1l-3.1-.3v-38.3l16.3-212.9-83-15.6-81.3-39.5a21.7 21.7 0 0 1-5.6-8.8c-1.9-6-.5-12 1-18l.5-1.3a492.8 492.8 0 0 1 76.4-161A399.3 399.3 0 0 1 138 629.7c19.8-13 40.9-23.9 63-32.3Z" fill="#ffffff"/><path d="M232.2 584.6c5.1-.3 10.3.6 15.4 1 .4.1.6.8 0 .9-9 1.9-18 4.5-26.9 7.1l-3.8 1.2c-10 3-19.8 6-29.6 10-19.4 7.9-37.8 18.5-54.8 30.8C67.2 682.8 20 754.3-9.9 828.3a526 526 0 0 0-24.3 77c-.4 1.6-2 5.4-1 7 .7 1.3 3.6 2.1 5 2.9l4.5 2.3 25.2 12.9 2.3 1.1c38 18.6 78.4 34.4 121 35.5l.4-3.7a342 342 0 0 1 9.9-60c.3-1 1.6-.6 1.7.3 3 23.1 2 46.4 1 69.7-1.8 41-4.3 82.2-6.5 123.3-1.2 20.6-2.6 41-3.9 61.7-1.3 20.5-1.7 41.6-4.7 62-.6 4.6-6 7-10 6.6-4.4-.5-7.9-4.5-8-9 0-11.9 1.5-24 2.4-35.8l2.5-33.8c3.1-41.1 6.8-82.2 10.2-123.3a4771 4771 0 0 1 3.8-43.7C76.4 979.8 34.2 963-6.1 943.5c-.6 13.2-2 26.5-3.4 39.6-3.8 36.8-7.1 73.6-9.6 110.5a2254.2 2254.2 0 0 0-4.2 92.7l-.2 7c0 4.4-.5 8.5-4.3 11.7-3.7 3.3-8.9 3.5-12.6 0-5-4.6-4.2-10.9-4-17.1a1675.6 1675.6 0 0 1 1.8-47.2 1321 1321 0 0 1 10.5-109.5l2-14c3.5-26 7.5-52.7 15.5-77.9-3.1-1.5-6.2-3-9.3-4.7-5.5-2.7-11.2-5.4-16.6-8.4-4.2-2.5-7.9-5.8-9-10.8-1.4-5.5.6-11.5 2-16.9v-.4a502 502 0 0 1 26.6-80 523.2 523.2 0 0 1 67.8-117 353.8 353.8 0 0 1 88.7-83.3 239 239 0 0 1 53.8-25.7 142.6 142.6 0 0 1 42.8-7.5Zm90.1-66c6-6.5 18.1.2 15.2 8.8a108.2 108.2 0 0 1-34.7 52A79.4 79.4 0 0 1 247 598l1.7 2.4a321.1 321.1 0 0 0 46.1 52.6c36 31.2 84.8 48 132 36 37.1-9.4 69.8-38.8 79.4-76.2-1.3.6-3 .9-4.8.5-7.7-1.7-15.3-9.8-20.3-15.6-5.3-6.3-9.5-13-12.6-20.7-5.6-14-7.4-32.1.3-45.7 1-1.7 3-.7 3.3 1l.3 2.5c1.5 12.7 3.3 25 9.3 36.6a76 76 0 0 0 18.2 23.1c2.6 2 5.8 3.6 8.1 6l.5.4c.6-5 4.1-7.3 7.6-7.2 3.3.2 7.3 1.6 8.8 2.3l.1.1a341 341 0 0 1 65.1 42 259 259 0 0 1 88.4 129c7.5 25.3 11.8 51.4 16.3 77.4l2.8 16c4.2 23.9 8.9 48.4 18.4 70.7 2.5 5.7.6 11.1-5.5 13.4A1493 1493 0 0 1 688 953c3.7 16 6 32.5 8.7 48.5 6 34.1 13.2 68 19.4 102 3.2 17.5 6.1 35 9.3 52.3l4.7 25.2 2.4 13.6.1.7c.5 2.4 1 4.9.4 7.3-.8 2.7-2.9 4.6-4.8 6.6-1.6 1.6-3.8 1.6-5.7.7l-.7-.3c-3.4-1.6-6-3.2-7.3-7-.7-2.5-1-5.2-1.5-7.7a3535.6 3535.6 0 0 1-7.8-43.6l-1.6-9.1c-5.2-31.4-10.2-62.9-12.8-94.5-1-14-2.3-28.1-3.5-42.2l-.9-10.5c-1.1-13.3-2.5-27-2.7-40.5l-4.5 1.6L657 964c-5.5 2-12.5 6-18.4 5.2-2.9-.3-5-1.2-6.8-2.9 2 28.8 4.8 57.4 8.5 86a1965.7 1965.7 0 0 0 22 135c.6 3.2 1.4 6.4 1.9 9.6.5 3.7-.5 5.9-2.5 9-1.7 2.4-5 3.7-7.8 2-3.6-2.3-5.5-4.3-6.5-8.4-1-3.7-1.6-7.6-2.3-11.4a1654.2 1654.2 0 0 1-11.4-65.2c-7.8-52-12.7-104.4-15.2-156.8a1388 1388 0 0 1-1.4-77.8c0-13.3.5-26.6 1.4-39.9 1-13.4 3-26.5 4.8-39.8 0-.5.7-.5.7 0 .8 14.9 2.1 29.8 2.8 44.7.6 14.3.9 28.5 1.4 42.8.6 18.7 1.5 37.5 2.7 56.2a9.6 9.6 0 0 1 8.5-3.1c4.7-1 9.7-3.4 14.1-5l16.8-5.5 26.4-8.7a679 679 0 0 1-18-80.8l-2-12.3c-4-24.2-8.5-48.5-15.8-72a229.8 229.8 0 0 0-34.8-68.2 370.2 370.2 0 0 0-52.7-55.3C557 627 539.7 614 523 600c.1.9.2 2 0 3-3.5 25.9-17 50-35.8 67.9-37.7 36-93.6 43.4-142 26.5-46.7-16.3-88-55-102.6-102.8-.3-.8.8-1 1.3-.5l2.4 3.3c0-.4.2-.9.7-1a129 129 0 0 0 46.6-29.2 100.2 100.2 0 0 0 21.3-33.3l.4-1c1.7-5 3.2-10.2 7-14.2Z" fill="#000"/></g><g transform="matrix(.99789 0 0 1 156 62)"><g fill-rule="evenodd" clip-rule="evenodd"><path d="M405.3 225.3c11.3-8.2-5.6-35-11.4-43l-15-31.4c.6-8.5-7.8-16.1-16-13.5-7.2-5.2-19.3-2.7-23 5.4-79.4-34.6-216.8-20.2-224 86.5-15.3 30.4-30.5 61-44.2 92.3-18.9 1-28 24-16.8 38.9 1.5 24 16.8 26 37.2 25 8.2 2 16.7 3.2 22.9 9.6a68.5 68.5 0 0 1 10.9 16.7 204.4 204.4 0 0 0 56.4 69.3c38 28.3 89.2 48.7 136.4 34.9 101.6-39.9 121.6-199.3 86.6-290.7Z" fill="#edb98a"/><path d="M193.3 70c66.4-15.4 141 5.3 187 56.2a8 8 0 0 1 0 11.3l4 3.3c1.3 1.1 1.1 3.5 0 4.7-1.2 1.2-3.7 1.4-4.8 0l-1.6-2-2.4-3.2-2.8 1c14 9.4 25.8 21.8 33.8 36.8a183.9 183.9 0 0 1 17.9 51.4c6.4 32 7.3 64.9 6.5 97.4v1.8c-1.2 39.3-5 79.2-21.6 115.3-13.2 29-36.8 55.5-66.4 68.2-17 7.3-35.4 10.4-54 9.1-9.7-.7-19.4-2.2-28.9-4.6l-2.3-.5a79 79 0 0 1-25-9.7c-7.6-5-2.5-15.2 5.9-14 10 1.6 19.7 5.8 29.6 8 9.8 2 19.7 3.2 29.7 3 17.7-.6 33.9-6 48.5-16 56-37.7 62.8-113.7 64.2-175 .7-30-.4-60.5-7.3-89.8-6.6-28.2-18-56-34.2-80a42.2 42.2 0 0 1-10.9 2.8c-6.7 4-14.8 4.2-22.6 4.2h-1a275 275 0 0 1-24.4-1.2c-28.6-2.6-58-9-86.9-5l-1.1.3c-11.9 1.7-26.6 5.5-35.3 14-9.4 9.2-3 26.6 4.4 32.1 4.8 3.6 6.3 11.7 0 15-12.5 6.4-42.7 2.8-46 6.4-4.1 4.2-3.8 10.7-4 16.2v.4c-.4 15.7 0 31.4 1.3 47 1.3 15.2 4.2 30.4 4.9 45.6.2 5-5.9 6.5-9.2 3.8-.6-.6-1.3-1-2-1.5-6-4.3-12.8-6-20.1-7.2-.4 0-.7-.3-1-.5v-.1l-.8.6c1.5 1.9 2.8 4 3.9 6.4.2.5-.3 1.1-.8.8a44.9 44.9 0 0 0-32.9-6.2c-10.5 2.2-20 8.9-23 19.6a33.3 33.3 0 0 0 5.6 29.1c9.3 12 24.6 11 38.3 11.5 2.7 0 5.6 1.4 6.9 4 1.5 3 1.4 5 0 8a5 5 0 0 1-.7 1.2l3.3 3 3.6 3.7a277.3 277.3 0 0 1 26.6 31.1l.6.8c7.1 9.7 14.5 23.8 26.9 27 4.2 1 8.2 3 9.4 7.6 1.3 4.6-1.7 9-5.7 11-7 3.3-15.7-.6-21.4-4.8-12.3-9-20.3-23.9-28-37l-2-3.5c-3.9-6.7-7.7-13.5-11-20.6-1.8-4-3.8-8-5.5-12a42 42 0 0 1-1.4-3.7l-1.6.2c-16.5 1-35.5-1.5-47.5-14-16.4-17.3-18.4-48.2.3-64.7a36 36 0 0 1 6.6-4.6 73.3 73.3 0 0 1-7.2-18.3c-2.3-9-3.7-18.2-4.3-27.4a183 183 0 0 1 5.4-56.5c16.5-66.5 67-121.6 134.5-137.3ZM73.7 346c-3.2-19 34.7-5 43-3.6h.2c9.5 1.3 4.2 18-5.1 13l-.3-.2c-5-2.9-10.6-5-16-7.4l-1-.5c-4.3-2-18.2-11-19.7-1.3 0 .5-1 .5-1 0Z" fill="#000"/></g></g><g transform="translate(315 248)"><path fill-rule="evenodd" clip-rule="evenodd" d="M146.6 241a40.7 40.7 0 0 1-17.1-13.2c-1.5-2-2-4.2-1.6-6.2a8.9 8.9 0 0 1 9.6-7.2c1.9.3 3.7 1.3 5.2 3.5l.3.4a27 27 0 0 0 10 8.3c3.6 1.8 7.8 2.6 12.1 2.1 8.3-1 14-5.4 20-11.4l2.2-2.3c.5-.8 1.1-1.2 1.9-1.5a4 4 0 0 1 4.6 1.6c.4.7.7 1.5.6 2.5a25.7 25.7 0 0 1-8.5 16.2c-5.1 4.9-12 8.2-18.4 9.4-7.1 1.3-14.4.4-21-2.3Zm24.2-96.6c7.6 4.6 19 15.3 11 26.6-9.6 10-23.4-1.4-30.2-6.6-6.3-4-13.3 6.3-7.5 11 49 36.3 69-29.8 30.5-36.4-4.2-.8-5.8 4-3.8 5.4ZM83 102c.8-10.3 16.6-12.7 18.1-2.4a42 42 0 0 1-4.3 25.9c-4 7.9-14 4.2-14.7-3-1-9.7.3-14 .9-20.5Zm120-4.5c2.2-3 5.4-4.9 9.2-3.8 11.9 3.5 8.4 20.4 4.2 28.6-2.3 4.4-9.6 5.6-12.9 1.6-5.4-6.4-8-19.1-1.1-25.5l.6-1ZM96.6 56.8l1.9-.3c5.8-1 13-2 17.1 2.7 2.2 2.5 3 7 0 9.4-5.1 4.2-10.8 2.6-17 3-5.1.2-10 1-14.9 2.5C73 77 64.2 82.8 55 88.9c-1.2.8-2.4-.7-1.9-1.8a59.3 59.3 0 0 1 26-24.1 64 64 0 0 1 17.5-6.2Zm95.6-4.6 1.4.3c15.7 3.2 36 9.8 43.4 25.1.3 2.2 0 2.7-.3 3-.2.3-.4.7-1.4 1A36 36 0 0 1 226 78l-2.8-1.4a77.7 77.7 0 0 0-10.1-4.3c-7.5-2.4-15.1-4.1-23-5a9.4 9.4 0 0 1-4.5-1.8 7 7 0 0 1-2.6-4 7 7 0 0 1 .8-5.8 7.4 7.4 0 0 1 3.6-3.1c1.5-.6 3.2-.8 4.9-.4Z" fill="#000"/></g><g transform="translate(279 400)"></g><g transform="translate(179 343)"></g><g transform="translate(203 303)"></g></g></svg></div>
+          <div class="id-row"><span>NAME</span><b>张伟哲</b></div>
+          <div class="id-row"><span>FOCUS</span><b>协调 · 提效 · 评测</b></div>
+          <div class="id-row"><span>PHONE</span><b class="ct" data-ct="phone"></b></div>
+          <div class="id-row"><span>EMAIL</span><b class="ct" data-ct="email" style="font-size:12.5px"></b></div>
+          <div class="id-row"><span>WECHAT</span><b class="ct" data-ct="wechat"></b></div>
+        </div>
+      </div>
+      <div class="plate eval-body rv">
+        <p><b>一条主线：把多方参与的事情推进到闭环。</b>招聘项目里统筹候选人、面试官与门店三方；文档管理里对接技术部门与历史项目负责人；团队实训里任组长拆解任务、盯进度交付。</p>
+        <p><b>用数据说话：</b>200+ 场面试统筹、320+ 份文档标准化归档、简历筛选提效 40%、30 人团队 TOP 8。习惯把做过的事沉淀成台账、清单和模板，让流程可复用、结果可追溯。</p>
+        <p><b>AI 是提效杠杆：</b>熟练运用大模型与提示词工程辅助内容产出和信息整理，独立完成 Coze 智能体评测项目（40 条黄金评测集、Code+LLM 双评估器、V2 回归 40/40）与本简历网站。学习适应快，能快速融入新团队并用流程优化解决实际问题。</p>
+        <div class="eval-tags">
+          <span class="tag">项目统筹</span><span class="tag">流程优化</span><span class="tag">结果闭环</span>
+          <span class="tag">AI 提效</span><span class="tag">跨部门沟通</span><span class="tag">数据台账</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="campus">
+  <div class="wrap">
+    <h2 class="rv">校园项目</h2>
+    <div class="metro">
+      <div class="stop s1 rv">
+        <div class="plate exp">
+          <div class="exp-top">
+            <div><h3>施工组织设计实训 · 团队项目管理</h3><div class="co">实训组长</div></div>
+            <time>2025.05 — 2025.06</time>
+          </div>
+          <ul>
+            <li><b>任务统筹：</b>拆解为「数据核验 → 公式标准化 → 分工表制定」三步骤，用 Excel 建立进度计算模板（自动求和 + 数据校验），简化组员操作。</li>
+            <li><b>节奏管理：</b>每日 <span class="hl">10 分钟</span>同步会，用思维导图梳理问题，针对性指导 <span class="hl">3 名</span>组员完成横道图绘制。</li>
+            <li><b>成果：</b>团队提前 <span class="hl">1 天</span>交付实训报告，数据准确率 <span class="hl">100%</span>，获评「优秀实训小组」，个人总结入选班级案例。</li>
+          </ul>
+          <div class="kpis">
+            <div class="kpi"><b>提前 1 天</b><span>团队交付</span></div>
+            <div class="kpi v"><b>100%</b><span>数据准确率</span></div>
+            <div class="kpi"><b>优秀小组</b><span>个人总结入选班级案例</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="stop s2 rv">
+        <div class="plate exp">
+          <div class="exp-top">
+            <div><h3>市政工程测量实训</h3><div class="co">实训成员</div></div>
+            <time>2024.12 — 2025.01</time>
+          </div>
+          <ul>
+            <li><b>数据与工具：</b>负责全站仪操作与数据记录，用 Excel 设计自动计算误差、标红异常的记录表；录制 3 分钟操作教程帮助组员快速上手。</li>
+            <li><b>成果：</b>团队测量误差控制在 <span class="hl">±3cm</span> 内，数据汇总效率提升 <span class="hl">50%</span>。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="edu">
+  <div class="wrap">
+    <h2 class="rv">教育经历</h2>
+    <div class="edu-grid">
+      <div class="plate edu rv">
+        <time>2023.09 — 2026.06</time>
+        <h3>泉州工程职业技术学院</h3>
+        <div class="major">市政工程技术</div>
+        <p class="sec-sub" style="margin:16px 0 0;font-size:14px">主修课程</p>
+        <div class="course">
+          <span class="tag">市政工程招投标与合同管理</span>
+          <span class="tag">市政工程施工组织设计</span>
+          <span class="tag">市政道路设计</span>
+          <span class="tag">市政道路施工技术</span>
+        </div>
+      </div>
+      <div class="plate club rv">
+        <div class="w-ico"><span class="ic" data-icon="Tabletennis"></span></div>
+        <div class="big">+30%</div>
+        <h4>在校职务：乒乓球社副社长</h4>
+        <p>负责活动执行、部门协作与活动效果优化，提升活动参与率 30%，增强社团成员凝聚力。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="plate cta rv">
+      <div class="cta-grid">
+        <div class="cta-id">
+          <div class="cta-avatar"><div class="inner"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 704" fill="none" shape-rendering="auto"><mask id="viewboxMask"><rect width="704" height="704" rx="0" ry="0" x="0" y="0" fill="#fff" /></mask><g mask="url(#viewboxMask)"><g fill-rule="evenodd" clip-rule="evenodd"><path d="M705.3 1074a2351.1 2351.1 0 0 1-15.6-101c-1-7.7-2.5-16.4 2.7-22 7.3-8 14-14.8 14.8-26.2.8-10.7-2.8-22.4-5-32.8a809.4 809.4 0 0 0-17.3-64.7c-6.6-21.7-13.9-43.2-21.3-64.6-6.9-20-13.5-40.3-22.5-59.5-17-36.5-46-63.5-81.6-81.6-9-4.5-27-20.5-36.3-24-8.5-3.4-8.5 6.3-16.9 2.6-6.7-2.9-13-6.7-16.7-13.2-4-7-14.3-16.9-15.9-25-3.3-17.4.3-32.2-12-45.3a90 90 0 0 0-41.1-23.8c-33.7-9.3-78.5-2.8-98.8 28.5-9.7 14.9-13 33-26.2 45.1-11.4 10.7-8.8 18-23.6 23.4-.9.3-23.6-4.5-24.4-4.2-16.2-3.5-31.7 6.2-46.5 11.8a325.4 325.4 0 0 0-63 32.3 399.2 399.2 0 0 0-102.3 98.5 482.5 482.5 0 0 0-76.4 161c-1.7 6.4-3.5 13-1.5 19.4 1.7 5.3 5.4 9.2 9.8 12.4 6 4.3 18 7 17.7 15.7-.1 6.6-2.4 13.5-3.5 20-1.3 7.7-2.3 15.5-3.4 23.2-4.8 35.4-8.6 71-10.3 106.6a920 920 0 0 0-.5 106c.1 2.3.8 4.5 2 6.2-1 .4-1.2 2.4.1 2.7l2.7.5a12 12 0 0 0 7 2.4l5.5.2c19.3 4 38.6 7.9 58.1 10.8 23.8 3.5 47.6 6.3 71.5 8.7 49.2 4.8 98 3.2 147.1.6a1877 1877 0 0 1 147.4-2c49.2 1.4 98.4 3.5 147.6 4.4 55 1 110-.5 164.8-5 7.5-.5 12.2-6.5 10.7-14-8.9-44.7-19-89.1-27-134Z" fill="#edb98a"/><path d="m201 597.5 1.2-.4c14.5-5.7 29.6-14.8 45.4-11.4.5-.2 10.8 1.9 17.9 3.2l-6.7 7L247 598c40.7 67.1 88.8 100.7 144.3 100.7 55.5 0 97.7-33.6 126.4-100.7l4-1c.4 0 1 .2 1.5.4 9.3 3.6 27.4 19.6 36.3 24.1 35.6 18 64.5 45 81.6 81.6 8.7 18.6 15.2 38 21.8 57.5l.7 2c7.4 21.4 14.7 43 21.3 64.6 6.3 20.4 12 41 16.6 61.8l.7 2.9c2.2 10.4 5.8 22 5 32.8a29 29 0 0 1-3 10.7l-80.4 29 38.4 261.3c-35.1 1.5-70.3 2-105.5 1.3-49.2-.9-98.4-3-147.6-4.3-47.7-1.2-95.3-.7-143 1.7l-12 .6a946.3 946.3 0 0 1-139.5-1l-3.1-.3v-38.3l16.3-212.9-83-15.6-81.3-39.5a21.7 21.7 0 0 1-5.6-8.8c-1.9-6-.5-12 1-18l.5-1.3a492.8 492.8 0 0 1 76.4-161A399.3 399.3 0 0 1 138 629.7c19.8-13 40.9-23.9 63-32.3Z" fill="#ffffff"/><path d="M232.2 584.6c5.1-.3 10.3.6 15.4 1 .4.1.6.8 0 .9-9 1.9-18 4.5-26.9 7.1l-3.8 1.2c-10 3-19.8 6-29.6 10-19.4 7.9-37.8 18.5-54.8 30.8C67.2 682.8 20 754.3-9.9 828.3a526 526 0 0 0-24.3 77c-.4 1.6-2 5.4-1 7 .7 1.3 3.6 2.1 5 2.9l4.5 2.3 25.2 12.9 2.3 1.1c38 18.6 78.4 34.4 121 35.5l.4-3.7a342 342 0 0 1 9.9-60c.3-1 1.6-.6 1.7.3 3 23.1 2 46.4 1 69.7-1.8 41-4.3 82.2-6.5 123.3-1.2 20.6-2.6 41-3.9 61.7-1.3 20.5-1.7 41.6-4.7 62-.6 4.6-6 7-10 6.6-4.4-.5-7.9-4.5-8-9 0-11.9 1.5-24 2.4-35.8l2.5-33.8c3.1-41.1 6.8-82.2 10.2-123.3a4771 4771 0 0 1 3.8-43.7C76.4 979.8 34.2 963-6.1 943.5c-.6 13.2-2 26.5-3.4 39.6-3.8 36.8-7.1 73.6-9.6 110.5a2254.2 2254.2 0 0 0-4.2 92.7l-.2 7c0 4.4-.5 8.5-4.3 11.7-3.7 3.3-8.9 3.5-12.6 0-5-4.6-4.2-10.9-4-17.1a1675.6 1675.6 0 0 1 1.8-47.2 1321 1321 0 0 1 10.5-109.5l2-14c3.5-26 7.5-52.7 15.5-77.9-3.1-1.5-6.2-3-9.3-4.7-5.5-2.7-11.2-5.4-16.6-8.4-4.2-2.5-7.9-5.8-9-10.8-1.4-5.5.6-11.5 2-16.9v-.4a502 502 0 0 1 26.6-80 523.2 523.2 0 0 1 67.8-117 353.8 353.8 0 0 1 88.7-83.3 239 239 0 0 1 53.8-25.7 142.6 142.6 0 0 1 42.8-7.5Zm90.1-66c6-6.5 18.1.2 15.2 8.8a108.2 108.2 0 0 1-34.7 52A79.4 79.4 0 0 1 247 598l1.7 2.4a321.1 321.1 0 0 0 46.1 52.6c36 31.2 84.8 48 132 36 37.1-9.4 69.8-38.8 79.4-76.2-1.3.6-3 .9-4.8.5-7.7-1.7-15.3-9.8-20.3-15.6-5.3-6.3-9.5-13-12.6-20.7-5.6-14-7.4-32.1.3-45.7 1-1.7 3-.7 3.3 1l.3 2.5c1.5 12.7 3.3 25 9.3 36.6a76 76 0 0 0 18.2 23.1c2.6 2 5.8 3.6 8.1 6l.5.4c.6-5 4.1-7.3 7.6-7.2 3.3.2 7.3 1.6 8.8 2.3l.1.1a341 341 0 0 1 65.1 42 259 259 0 0 1 88.4 129c7.5 25.3 11.8 51.4 16.3 77.4l2.8 16c4.2 23.9 8.9 48.4 18.4 70.7 2.5 5.7.6 11.1-5.5 13.4A1493 1493 0 0 1 688 953c3.7 16 6 32.5 8.7 48.5 6 34.1 13.2 68 19.4 102 3.2 17.5 6.1 35 9.3 52.3l4.7 25.2 2.4 13.6.1.7c.5 2.4 1 4.9.4 7.3-.8 2.7-2.9 4.6-4.8 6.6-1.6 1.6-3.8 1.6-5.7.7l-.7-.3c-3.4-1.6-6-3.2-7.3-7-.7-2.5-1-5.2-1.5-7.7a3535.6 3535.6 0 0 1-7.8-43.6l-1.6-9.1c-5.2-31.4-10.2-62.9-12.8-94.5-1-14-2.3-28.1-3.5-42.2l-.9-10.5c-1.1-13.3-2.5-27-2.7-40.5l-4.5 1.6L657 964c-5.5 2-12.5 6-18.4 5.2-2.9-.3-5-1.2-6.8-2.9 2 28.8 4.8 57.4 8.5 86a1965.7 1965.7 0 0 0 22 135c.6 3.2 1.4 6.4 1.9 9.6.5 3.7-.5 5.9-2.5 9-1.7 2.4-5 3.7-7.8 2-3.6-2.3-5.5-4.3-6.5-8.4-1-3.7-1.6-7.6-2.3-11.4a1654.2 1654.2 0 0 1-11.4-65.2c-7.8-52-12.7-104.4-15.2-156.8a1388 1388 0 0 1-1.4-77.8c0-13.3.5-26.6 1.4-39.9 1-13.4 3-26.5 4.8-39.8 0-.5.7-.5.7 0 .8 14.9 2.1 29.8 2.8 44.7.6 14.3.9 28.5 1.4 42.8.6 18.7 1.5 37.5 2.7 56.2a9.6 9.6 0 0 1 8.5-3.1c4.7-1 9.7-3.4 14.1-5l16.8-5.5 26.4-8.7a679 679 0 0 1-18-80.8l-2-12.3c-4-24.2-8.5-48.5-15.8-72a229.8 229.8 0 0 0-34.8-68.2 370.2 370.2 0 0 0-52.7-55.3C557 627 539.7 614 523 600c.1.9.2 2 0 3-3.5 25.9-17 50-35.8 67.9-37.7 36-93.6 43.4-142 26.5-46.7-16.3-88-55-102.6-102.8-.3-.8.8-1 1.3-.5l2.4 3.3c0-.4.2-.9.7-1a129 129 0 0 0 46.6-29.2 100.2 100.2 0 0 0 21.3-33.3l.4-1c1.7-5 3.2-10.2 7-14.2Z" fill="#000"/></g><g transform="matrix(.99789 0 0 1 156 62)"><g fill-rule="evenodd" clip-rule="evenodd"><path d="M405.3 225.3c11.3-8.2-5.6-35-11.4-43l-15-31.4c.6-8.5-7.8-16.1-16-13.5-7.2-5.2-19.3-2.7-23 5.4-79.4-34.6-216.8-20.2-224 86.5-15.3 30.4-30.5 61-44.2 92.3-18.9 1-28 24-16.8 38.9 1.5 24 16.8 26 37.2 25 8.2 2 16.7 3.2 22.9 9.6a68.5 68.5 0 0 1 10.9 16.7 204.4 204.4 0 0 0 56.4 69.3c38 28.3 89.2 48.7 136.4 34.9 101.6-39.9 121.6-199.3 86.6-290.7Z" fill="#edb98a"/><path d="M193.3 70c66.4-15.4 141 5.3 187 56.2a8 8 0 0 1 0 11.3l4 3.3c1.3 1.1 1.1 3.5 0 4.7-1.2 1.2-3.7 1.4-4.8 0l-1.6-2-2.4-3.2-2.8 1c14 9.4 25.8 21.8 33.8 36.8a183.9 183.9 0 0 1 17.9 51.4c6.4 32 7.3 64.9 6.5 97.4v1.8c-1.2 39.3-5 79.2-21.6 115.3-13.2 29-36.8 55.5-66.4 68.2-17 7.3-35.4 10.4-54 9.1-9.7-.7-19.4-2.2-28.9-4.6l-2.3-.5a79 79 0 0 1-25-9.7c-7.6-5-2.5-15.2 5.9-14 10 1.6 19.7 5.8 29.6 8 9.8 2 19.7 3.2 29.7 3 17.7-.6 33.9-6 48.5-16 56-37.7 62.8-113.7 64.2-175 .7-30-.4-60.5-7.3-89.8-6.6-28.2-18-56-34.2-80a42.2 42.2 0 0 1-10.9 2.8c-6.7 4-14.8 4.2-22.6 4.2h-1a275 275 0 0 1-24.4-1.2c-28.6-2.6-58-9-86.9-5l-1.1.3c-11.9 1.7-26.6 5.5-35.3 14-9.4 9.2-3 26.6 4.4 32.1 4.8 3.6 6.3 11.7 0 15-12.5 6.4-42.7 2.8-46 6.4-4.1 4.2-3.8 10.7-4 16.2v.4c-.4 15.7 0 31.4 1.3 47 1.3 15.2 4.2 30.4 4.9 45.6.2 5-5.9 6.5-9.2 3.8-.6-.6-1.3-1-2-1.5-6-4.3-12.8-6-20.1-7.2-.4 0-.7-.3-1-.5v-.1l-.8.6c1.5 1.9 2.8 4 3.9 6.4.2.5-.3 1.1-.8.8a44.9 44.9 0 0 0-32.9-6.2c-10.5 2.2-20 8.9-23 19.6a33.3 33.3 0 0 0 5.6 29.1c9.3 12 24.6 11 38.3 11.5 2.7 0 5.6 1.4 6.9 4 1.5 3 1.4 5 0 8a5 5 0 0 1-.7 1.2l3.3 3 3.6 3.7a277.3 277.3 0 0 1 26.6 31.1l.6.8c7.1 9.7 14.5 23.8 26.9 27 4.2 1 8.2 3 9.4 7.6 1.3 4.6-1.7 9-5.7 11-7 3.3-15.7-.6-21.4-4.8-12.3-9-20.3-23.9-28-37l-2-3.5c-3.9-6.7-7.7-13.5-11-20.6-1.8-4-3.8-8-5.5-12a42 42 0 0 1-1.4-3.7l-1.6.2c-16.5 1-35.5-1.5-47.5-14-16.4-17.3-18.4-48.2.3-64.7a36 36 0 0 1 6.6-4.6 73.3 73.3 0 0 1-7.2-18.3c-2.3-9-3.7-18.2-4.3-27.4a183 183 0 0 1 5.4-56.5c16.5-66.5 67-121.6 134.5-137.3ZM73.7 346c-3.2-19 34.7-5 43-3.6h.2c9.5 1.3 4.2 18-5.1 13l-.3-.2c-5-2.9-10.6-5-16-7.4l-1-.5c-4.3-2-18.2-11-19.7-1.3 0 .5-1 .5-1 0Z" fill="#000"/></g></g><g transform="translate(315 248)"><path fill-rule="evenodd" clip-rule="evenodd" d="M146.6 241a40.7 40.7 0 0 1-17.1-13.2c-1.5-2-2-4.2-1.6-6.2a8.9 8.9 0 0 1 9.6-7.2c1.9.3 3.7 1.3 5.2 3.5l.3.4a27 27 0 0 0 10 8.3c3.6 1.8 7.8 2.6 12.1 2.1 8.3-1 14-5.4 20-11.4l2.2-2.3c.5-.8 1.1-1.2 1.9-1.5a4 4 0 0 1 4.6 1.6c.4.7.7 1.5.6 2.5a25.7 25.7 0 0 1-8.5 16.2c-5.1 4.9-12 8.2-18.4 9.4-7.1 1.3-14.4.4-21-2.3Zm24.2-96.6c7.6 4.6 19 15.3 11 26.6-9.6 10-23.4-1.4-30.2-6.6-6.3-4-13.3 6.3-7.5 11 49 36.3 69-29.8 30.5-36.4-4.2-.8-5.8 4-3.8 5.4ZM83 102c.8-10.3 16.6-12.7 18.1-2.4a42 42 0 0 1-4.3 25.9c-4 7.9-14 4.2-14.7-3-1-9.7.3-14 .9-20.5Zm120-4.5c2.2-3 5.4-4.9 9.2-3.8 11.9 3.5 8.4 20.4 4.2 28.6-2.3 4.4-9.6 5.6-12.9 1.6-5.4-6.4-8-19.1-1.1-25.5l.6-1ZM96.6 56.8l1.9-.3c5.8-1 13-2 17.1 2.7 2.2 2.5 3 7 0 9.4-5.1 4.2-10.8 2.6-17 3-5.1.2-10 1-14.9 2.5C73 77 64.2 82.8 55 88.9c-1.2.8-2.4-.7-1.9-1.8a59.3 59.3 0 0 1 26-24.1 64 64 0 0 1 17.5-6.2Zm95.6-4.6 1.4.3c15.7 3.2 36 9.8 43.4 25.1.3 2.2 0 2.7-.3 3-.2.3-.4.7-1.4 1A36 36 0 0 1 226 78l-2.8-1.4a77.7 77.7 0 0 0-10.1-4.3c-7.5-2.4-15.1-4.1-23-5a9.4 9.4 0 0 1-4.5-1.8 7 7 0 0 1-2.6-4 7 7 0 0 1 .8-5.8 7.4 7.4 0 0 1 3.6-3.1c1.5-.6 3.2-.8 4.9-.4Z" fill="#000"/></g><g transform="translate(279 400)"></g><g transform="translate(179 343)"></g><g transform="translate(203 303)"></g></g></svg></div></div>
+          <h3>张伟哲</h3>
+          <p class="cta-role">项目协调 · 流程优化 · AI 提效</p>
+          <span class="line-badge"><i></i>求职中 · 随时可到岗</span>
+        </div>
+        <div class="cta-main">
+          <h2>期待与你共事</h2>
+          <p>如果你的团队需要一个能把多方协调、进度台账和流程提效落到实处的执行者，欢迎联系。点击卡片直接拨打 / 发邮件，或一键复制。</p>
+          <div class="contact-list">
+            <div class="cc"><span class="cc-tile t-blue"><span class="ic cc-ic" data-icon="PhoneTelephone"></span><span class="cc-peep"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 704" fill="none" shape-rendering="auto"><mask id="viewboxMask"><rect width="704" height="704" rx="0" ry="0" x="0" y="0" fill="#fff" /></mask><g mask="url(#viewboxMask)"><g fill-rule="evenodd" clip-rule="evenodd"><path d="M705.3 1074a2351.1 2351.1 0 0 1-15.6-101c-1-7.7-2.5-16.4 2.7-22 7.3-8 14-14.8 14.8-26.2.8-10.7-2.8-22.4-5-32.8a809.4 809.4 0 0 0-17.3-64.7c-6.6-21.7-13.9-43.2-21.3-64.6-6.9-20-13.5-40.3-22.5-59.5-17-36.5-46-63.5-81.6-81.6-9-4.5-27-20.5-36.3-24-8.5-3.4-8.5 6.3-16.9 2.6-6.7-2.9-13-6.7-16.7-13.2-4-7-14.3-16.9-15.9-25-3.3-17.4.3-32.2-12-45.3a90 90 0 0 0-41.1-23.8c-33.7-9.3-78.5-2.8-98.8 28.5-9.7 14.9-13 33-26.2 45.1-11.4 10.7-8.8 18-23.6 23.4-.9.3-23.6-4.5-24.4-4.2-16.2-3.5-31.7 6.2-46.5 11.8a325.4 325.4 0 0 0-63 32.3 399.2 399.2 0 0 0-102.3 98.5 482.5 482.5 0 0 0-76.4 161c-1.7 6.4-3.5 13-1.5 19.4 1.7 5.3 5.4 9.2 9.8 12.4 6 4.3 18 7 17.7 15.7-.1 6.6-2.4 13.5-3.5 20-1.3 7.7-2.3 15.5-3.4 23.2-4.8 35.4-8.6 71-10.3 106.6a920 920 0 0 0-.5 106c.1 2.3.8 4.5 2 6.2-1 .4-1.2 2.4.1 2.7l2.7.5a12 12 0 0 0 7 2.4l5.5.2c19.3 4 38.6 7.9 58.1 10.8 23.8 3.5 47.6 6.3 71.5 8.7 49.2 4.8 98 3.2 147.1.6a1877 1877 0 0 1 147.4-2c49.2 1.4 98.4 3.5 147.6 4.4 55 1 110-.5 164.8-5 7.5-.5 12.2-6.5 10.7-14-8.9-44.7-19-89.1-27-134Z" fill="#edb98a"/><path d="m201 597.5 1.2-.4c14.5-5.7 29.6-14.8 45.4-11.4.5-.2 10.8 1.9 17.9 3.2l-6.7 7L247 598c40.7 67.1 88.8 100.7 144.3 100.7 55.5 0 97.7-33.6 126.4-100.7l4-1c.4 0 1 .2 1.5.4 9.3 3.6 27.4 19.6 36.3 24.1 35.6 18 64.5 45 81.6 81.6 8.7 18.6 15.2 38 21.8 57.5l.7 2c7.4 21.4 14.7 43 21.3 64.6 6.3 20.4 12 41 16.6 61.8l.7 2.9c2.2 10.4 5.8 22 5 32.8a29 29 0 0 1-3 10.7l-80.4 29 38.4 261.3c-35.1 1.5-70.3 2-105.5 1.3-49.2-.9-98.4-3-147.6-4.3-47.7-1.2-95.3-.7-143 1.7l-12 .6a946.3 946.3 0 0 1-139.5-1l-3.1-.3v-38.3l16.3-212.9-83-15.6-81.3-39.5a21.7 21.7 0 0 1-5.6-8.8c-1.9-6-.5-12 1-18l.5-1.3a492.8 492.8 0 0 1 76.4-161A399.3 399.3 0 0 1 138 629.7c19.8-13 40.9-23.9 63-32.3Z" fill="#ffffff"/><path d="M232.2 584.6c5.1-.3 10.3.6 15.4 1 .4.1.6.8 0 .9-9 1.9-18 4.5-26.9 7.1l-3.8 1.2c-10 3-19.8 6-29.6 10-19.4 7.9-37.8 18.5-54.8 30.8C67.2 682.8 20 754.3-9.9 828.3a526 526 0 0 0-24.3 77c-.4 1.6-2 5.4-1 7 .7 1.3 3.6 2.1 5 2.9l4.5 2.3 25.2 12.9 2.3 1.1c38 18.6 78.4 34.4 121 35.5l.4-3.7a342 342 0 0 1 9.9-60c.3-1 1.6-.6 1.7.3 3 23.1 2 46.4 1 69.7-1.8 41-4.3 82.2-6.5 123.3-1.2 20.6-2.6 41-3.9 61.7-1.3 20.5-1.7 41.6-4.7 62-.6 4.6-6 7-10 6.6-4.4-.5-7.9-4.5-8-9 0-11.9 1.5-24 2.4-35.8l2.5-33.8c3.1-41.1 6.8-82.2 10.2-123.3a4771 4771 0 0 1 3.8-43.7C76.4 979.8 34.2 963-6.1 943.5c-.6 13.2-2 26.5-3.4 39.6-3.8 36.8-7.1 73.6-9.6 110.5a2254.2 2254.2 0 0 0-4.2 92.7l-.2 7c0 4.4-.5 8.5-4.3 11.7-3.7 3.3-8.9 3.5-12.6 0-5-4.6-4.2-10.9-4-17.1a1675.6 1675.6 0 0 1 1.8-47.2 1321 1321 0 0 1 10.5-109.5l2-14c3.5-26 7.5-52.7 15.5-77.9-3.1-1.5-6.2-3-9.3-4.7-5.5-2.7-11.2-5.4-16.6-8.4-4.2-2.5-7.9-5.8-9-10.8-1.4-5.5.6-11.5 2-16.9v-.4a502 502 0 0 1 26.6-80 523.2 523.2 0 0 1 67.8-117 353.8 353.8 0 0 1 88.7-83.3 239 239 0 0 1 53.8-25.7 142.6 142.6 0 0 1 42.8-7.5Zm90.1-66c6-6.5 18.1.2 15.2 8.8a108.2 108.2 0 0 1-34.7 52A79.4 79.4 0 0 1 247 598l1.7 2.4a321.1 321.1 0 0 0 46.1 52.6c36 31.2 84.8 48 132 36 37.1-9.4 69.8-38.8 79.4-76.2-1.3.6-3 .9-4.8.5-7.7-1.7-15.3-9.8-20.3-15.6-5.3-6.3-9.5-13-12.6-20.7-5.6-14-7.4-32.1.3-45.7 1-1.7 3-.7 3.3 1l.3 2.5c1.5 12.7 3.3 25 9.3 36.6a76 76 0 0 0 18.2 23.1c2.6 2 5.8 3.6 8.1 6l.5.4c.6-5 4.1-7.3 7.6-7.2 3.3.2 7.3 1.6 8.8 2.3l.1.1a341 341 0 0 1 65.1 42 259 259 0 0 1 88.4 129c7.5 25.3 11.8 51.4 16.3 77.4l2.8 16c4.2 23.9 8.9 48.4 18.4 70.7 2.5 5.7.6 11.1-5.5 13.4A1493 1493 0 0 1 688 953c3.7 16 6 32.5 8.7 48.5 6 34.1 13.2 68 19.4 102 3.2 17.5 6.1 35 9.3 52.3l4.7 25.2 2.4 13.6.1.7c.5 2.4 1 4.9.4 7.3-.8 2.7-2.9 4.6-4.8 6.6-1.6 1.6-3.8 1.6-5.7.7l-.7-.3c-3.4-1.6-6-3.2-7.3-7-.7-2.5-1-5.2-1.5-7.7a3535.6 3535.6 0 0 1-7.8-43.6l-1.6-9.1c-5.2-31.4-10.2-62.9-12.8-94.5-1-14-2.3-28.1-3.5-42.2l-.9-10.5c-1.1-13.3-2.5-27-2.7-40.5l-4.5 1.6L657 964c-5.5 2-12.5 6-18.4 5.2-2.9-.3-5-1.2-6.8-2.9 2 28.8 4.8 57.4 8.5 86a1965.7 1965.7 0 0 0 22 135c.6 3.2 1.4 6.4 1.9 9.6.5 3.7-.5 5.9-2.5 9-1.7 2.4-5 3.7-7.8 2-3.6-2.3-5.5-4.3-6.5-8.4-1-3.7-1.6-7.6-2.3-11.4a1654.2 1654.2 0 0 1-11.4-65.2c-7.8-52-12.7-104.4-15.2-156.8a1388 1388 0 0 1-1.4-77.8c0-13.3.5-26.6 1.4-39.9 1-13.4 3-26.5 4.8-39.8 0-.5.7-.5.7 0 .8 14.9 2.1 29.8 2.8 44.7.6 14.3.9 28.5 1.4 42.8.6 18.7 1.5 37.5 2.7 56.2a9.6 9.6 0 0 1 8.5-3.1c4.7-1 9.7-3.4 14.1-5l16.8-5.5 26.4-8.7a679 679 0 0 1-18-80.8l-2-12.3c-4-24.2-8.5-48.5-15.8-72a229.8 229.8 0 0 0-34.8-68.2 370.2 370.2 0 0 0-52.7-55.3C557 627 539.7 614 523 600c.1.9.2 2 0 3-3.5 25.9-17 50-35.8 67.9-37.7 36-93.6 43.4-142 26.5-46.7-16.3-88-55-102.6-102.8-.3-.8.8-1 1.3-.5l2.4 3.3c0-.4.2-.9.7-1a129 129 0 0 0 46.6-29.2 100.2 100.2 0 0 0 21.3-33.3l.4-1c1.7-5 3.2-10.2 7-14.2Z" fill="#000"/></g><g transform="matrix(.99789 0 0 1 156 62)"><g fill-rule="evenodd" clip-rule="evenodd"><path d="M405.3 225.3c11.3-8.2-5.6-35-11.4-43l-15-31.4c.6-8.5-7.8-16.1-16-13.5-7.2-5.2-19.3-2.7-23 5.4-79.4-34.6-216.8-20.2-224 86.5-15.3 30.4-30.5 61-44.2 92.3-18.9 1-28 24-16.8 38.9 1.5 24 16.8 26 37.2 25 8.2 2 16.7 3.2 22.9 9.6a68.5 68.5 0 0 1 10.9 16.7 204.4 204.4 0 0 0 56.4 69.3c38 28.3 89.2 48.7 136.4 34.9 101.6-39.9 121.6-199.3 86.6-290.7Z" fill="#edb98a"/><path d="M193.3 70c66.4-15.4 141 5.3 187 56.2a8 8 0 0 1 0 11.3l4 3.3c1.3 1.1 1.1 3.5 0 4.7-1.2 1.2-3.7 1.4-4.8 0l-1.6-2-2.4-3.2-2.8 1c14 9.4 25.8 21.8 33.8 36.8a183.9 183.9 0 0 1 17.9 51.4c6.4 32 7.3 64.9 6.5 97.4v1.8c-1.2 39.3-5 79.2-21.6 115.3-13.2 29-36.8 55.5-66.4 68.2-17 7.3-35.4 10.4-54 9.1-9.7-.7-19.4-2.2-28.9-4.6l-2.3-.5a79 79 0 0 1-25-9.7c-7.6-5-2.5-15.2 5.9-14 10 1.6 19.7 5.8 29.6 8 9.8 2 19.7 3.2 29.7 3 17.7-.6 33.9-6 48.5-16 56-37.7 62.8-113.7 64.2-175 .7-30-.4-60.5-7.3-89.8-6.6-28.2-18-56-34.2-80a42.2 42.2 0 0 1-10.9 2.8c-6.7 4-14.8 4.2-22.6 4.2h-1a275 275 0 0 1-24.4-1.2c-28.6-2.6-58-9-86.9-5l-1.1.3c-11.9 1.7-26.6 5.5-35.3 14-9.4 9.2-3 26.6 4.4 32.1 4.8 3.6 6.3 11.7 0 15-12.5 6.4-42.7 2.8-46 6.4-4.1 4.2-3.8 10.7-4 16.2v.4c-.4 15.7 0 31.4 1.3 47 1.3 15.2 4.2 30.4 4.9 45.6.2 5-5.9 6.5-9.2 3.8-.6-.6-1.3-1-2-1.5-6-4.3-12.8-6-20.1-7.2-.4 0-.7-.3-1-.5v-.1l-.8.6c1.5 1.9 2.8 4 3.9 6.4.2.5-.3 1.1-.8.8a44.9 44.9 0 0 0-32.9-6.2c-10.5 2.2-20 8.9-23 19.6a33.3 33.3 0 0 0 5.6 29.1c9.3 12 24.6 11 38.3 11.5 2.7 0 5.6 1.4 6.9 4 1.5 3 1.4 5 0 8a5 5 0 0 1-.7 1.2l3.3 3 3.6 3.7a277.3 277.3 0 0 1 26.6 31.1l.6.8c7.1 9.7 14.5 23.8 26.9 27 4.2 1 8.2 3 9.4 7.6 1.3 4.6-1.7 9-5.7 11-7 3.3-15.7-.6-21.4-4.8-12.3-9-20.3-23.9-28-37l-2-3.5c-3.9-6.7-7.7-13.5-11-20.6-1.8-4-3.8-8-5.5-12a42 42 0 0 1-1.4-3.7l-1.6.2c-16.5 1-35.5-1.5-47.5-14-16.4-17.3-18.4-48.2.3-64.7a36 36 0 0 1 6.6-4.6 73.3 73.3 0 0 1-7.2-18.3c-2.3-9-3.7-18.2-4.3-27.4a183 183 0 0 1 5.4-56.5c16.5-66.5 67-121.6 134.5-137.3ZM73.7 346c-3.2-19 34.7-5 43-3.6h.2c9.5 1.3 4.2 18-5.1 13l-.3-.2c-5-2.9-10.6-5-16-7.4l-1-.5c-4.3-2-18.2-11-19.7-1.3 0 .5-1 .5-1 0Z" fill="#000"/></g></g><g transform="translate(315 248)"><g fill-rule="evenodd" clip-rule="evenodd"><path d="M93.8 224.8c8-16 81.4-8.9 81.4-8.9l6.2 51s-35.4 11.3-56.5 9c-21-2.5-39-35.1-31-51.1Z" fill="#fff"/><path d="M99 251.5c-2.5-5.5 50-20.2 66.2-10.1 16.2 10 11.1 23.9 11.1 23.9S108 280.8 99 251.5Z" fill="#FF8181"/><path d="M89.3 215.3c12.2-14.2 32.9-15.2 50-11.7 11 2.3 21.6 6.1 32.7 7.5 5.2.7 10.5.9 15.7.8 5.2-.1 10.3-1.1 15.4-1 .8 0 1.1 1.1.4 1.5-7 4.4-16.5 5.7-24.8 6.6a93 93 0 0 1 .7 5.8l1.3 9.2c.8 6 1 12.3 2.5 18.2l.3 1a9 9 0 0 1 .3 3.4l.3-.1 1.1-.5.7-.4c2.6-1.2 5-2 8-1.7 2.3.2 4.2 1.7 4.2 4.2 0 11-14.7 14.5-23.1 16.6l-2.5.6c-10.8 2.6-21.7 4.9-32.8 5.4-17.7 1-37.7-4-49.3-18.4-10.8-13.4-12.8-33.4-1.1-47Zm80.6 46c-2-16.5-22.2-17.4-28-7-2.6-14.5-40.9-1.2-37.9 1.7 11.4 11 28.6 12 43.4 10 7.5-1 15-2.8 22.5-4.7Zm-22.5-43.2-5.1-.7-2-.3c-12.7-1.7-26.9-2.6-37.3 5.5a18 18 0 0 0-6.7 11A552 552 0 0 1 126 230l2.7-.3 18.6-1.7 4.3-.5 4.4-.4c1.6-.2 12-.7 14-.4.2-1.7.4-5.5.9-7.3-7.4.3-14.8-.3-22.1-1.2l-1.3-.2Zm23.4-73.7c7.6 4.6 19 15.3 11 26.6-9.6 10-23.4-1.4-30.2-6.6-6.3-4-13.3 6.3-7.5 11 49 36.3 69-29.8 30.5-36.4-4.2-.8-5.8 4-3.8 5.4Zm13.5 19.3.4-.2h.1c.2-.2 0-.2-.4 0l-.4.1v.3l.3-.2ZM87.6 123v-.2c0-6.4 3.7-21 13-21 5.7 0 9.1 10 9.7 20.2v.4c.3 6.4-1.4 20.2-9.8 20.2S87.7 129.4 87.6 123Zm135.2-2v-.2c0-6.4-3.8-21-13-21-5.5 0-9 9.5-9.7 19.4v.8c-.4 6.1 1.2 20.6 9.8 20.6 8.4 0 12.8-13.1 12.9-19.6Zm-130-62.6c7.5-1.2 17.5 1 21 8.6 1.5 3.4-.3 7.2-4.2 7.4-9.5.4-18-1.7-26.4 4.5a42 42 0 0 0-9 10l-1 1.4-.8 1.1c-1.7 2.5-3.4 5.3-3.1 8.3 0 1-.9 1.8-1.7 1.7-5.5-.2-6-7-5.4-11.1 1.4-7.7 5-14.8 10.2-20.6 5.4-6 12.4-10 20.5-11.3ZM196 67.5a29.3 29.3 0 0 1 17.9-4c12 .9 32 11 29.3 25.6-.8 4.5-7 6.9-10.8 4.4-4-2.7-4.9-6.9-7.8-10.4a28.5 28.5 0 0 0-8.6-6.5 28.3 28.3 0 0 0-10.3-3.1h-.6c-2.2-.3-13-.2-11.4 3.8.3.8-.9 1.5-1.4.9-3.4-3.7.4-8.5 3.7-10.7Z" fill="#000"/></g></g><g transform="translate(279 400)"></g><g transform="translate(179 343)"></g><g transform="translate(203 303)"></g></g></svg></span></span><a class="cc-txt js-tel" href="#"><span>PHONE · 点击拨打</span><b class="ct" data-ct="phone"></b></a><button class="copy-btn" type="button" data-copy="phone" aria-label="复制手机号"><span class="ic" data-icon="Copy"></span></button></div>
+            <div class="cc"><span class="cc-tile t-violet"><span class="ic cc-ic" data-icon="Mail"></span><span class="cc-peep"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 704" fill="none" shape-rendering="auto"><mask id="viewboxMask"><rect width="704" height="704" rx="0" ry="0" x="0" y="0" fill="#fff" /></mask><g mask="url(#viewboxMask)"><g fill-rule="evenodd" clip-rule="evenodd"><path d="M705.3 1074a2351.1 2351.1 0 0 1-15.6-101c-1-7.7-2.5-16.4 2.7-22 7.3-8 14-14.8 14.8-26.2.8-10.7-2.8-22.4-5-32.8a809.4 809.4 0 0 0-17.3-64.7c-6.6-21.7-13.9-43.2-21.3-64.6-6.9-20-13.5-40.3-22.5-59.5-17-36.5-46-63.5-81.6-81.6-9-4.5-27-20.5-36.3-24-8.5-3.4-8.5 6.3-16.9 2.6-6.7-2.9-13-6.7-16.7-13.2-4-7-14.3-16.9-15.9-25-3.3-17.4.3-32.2-12-45.3a90 90 0 0 0-41.1-23.8c-33.7-9.3-78.5-2.8-98.8 28.5-9.7 14.9-13 33-26.2 45.1-11.4 10.7-8.8 18-23.6 23.4-.9.3-23.6-4.5-24.4-4.2-16.2-3.5-31.7 6.2-46.5 11.8a325.4 325.4 0 0 0-63 32.3 399.2 399.2 0 0 0-102.3 98.5 482.5 482.5 0 0 0-76.4 161c-1.7 6.4-3.5 13-1.5 19.4 1.7 5.3 5.4 9.2 9.8 12.4 6 4.3 18 7 17.7 15.7-.1 6.6-2.4 13.5-3.5 20-1.3 7.7-2.3 15.5-3.4 23.2-4.8 35.4-8.6 71-10.3 106.6a920 920 0 0 0-.5 106c.1 2.3.8 4.5 2 6.2-1 .4-1.2 2.4.1 2.7l2.7.5a12 12 0 0 0 7 2.4l5.5.2c19.3 4 38.6 7.9 58.1 10.8 23.8 3.5 47.6 6.3 71.5 8.7 49.2 4.8 98 3.2 147.1.6a1877 1877 0 0 1 147.4-2c49.2 1.4 98.4 3.5 147.6 4.4 55 1 110-.5 164.8-5 7.5-.5 12.2-6.5 10.7-14-8.9-44.7-19-89.1-27-134Z" fill="#edb98a"/><path d="m201 597.5 1.2-.4c14.5-5.7 29.6-14.8 45.4-11.4.5-.2 10.8 1.9 17.9 3.2l-6.7 7L247 598c40.7 67.1 88.8 100.7 144.3 100.7 55.5 0 97.7-33.6 126.4-100.7l4-1c.4 0 1 .2 1.5.4 9.3 3.6 27.4 19.6 36.3 24.1 35.6 18 64.5 45 81.6 81.6 8.7 18.6 15.2 38 21.8 57.5l.7 2c7.4 21.4 14.7 43 21.3 64.6 6.3 20.4 12 41 16.6 61.8l.7 2.9c2.2 10.4 5.8 22 5 32.8a29 29 0 0 1-3 10.7l-80.4 29 38.4 261.3c-35.1 1.5-70.3 2-105.5 1.3-49.2-.9-98.4-3-147.6-4.3-47.7-1.2-95.3-.7-143 1.7l-12 .6a946.3 946.3 0 0 1-139.5-1l-3.1-.3v-38.3l16.3-212.9-83-15.6-81.3-39.5a21.7 21.7 0 0 1-5.6-8.8c-1.9-6-.5-12 1-18l.5-1.3a492.8 492.8 0 0 1 76.4-161A399.3 399.3 0 0 1 138 629.7c19.8-13 40.9-23.9 63-32.3Z" fill="#ffffff"/><path d="M232.2 584.6c5.1-.3 10.3.6 15.4 1 .4.1.6.8 0 .9-9 1.9-18 4.5-26.9 7.1l-3.8 1.2c-10 3-19.8 6-29.6 10-19.4 7.9-37.8 18.5-54.8 30.8C67.2 682.8 20 754.3-9.9 828.3a526 526 0 0 0-24.3 77c-.4 1.6-2 5.4-1 7 .7 1.3 3.6 2.1 5 2.9l4.5 2.3 25.2 12.9 2.3 1.1c38 18.6 78.4 34.4 121 35.5l.4-3.7a342 342 0 0 1 9.9-60c.3-1 1.6-.6 1.7.3 3 23.1 2 46.4 1 69.7-1.8 41-4.3 82.2-6.5 123.3-1.2 20.6-2.6 41-3.9 61.7-1.3 20.5-1.7 41.6-4.7 62-.6 4.6-6 7-10 6.6-4.4-.5-7.9-4.5-8-9 0-11.9 1.5-24 2.4-35.8l2.5-33.8c3.1-41.1 6.8-82.2 10.2-123.3a4771 4771 0 0 1 3.8-43.7C76.4 979.8 34.2 963-6.1 943.5c-.6 13.2-2 26.5-3.4 39.6-3.8 36.8-7.1 73.6-9.6 110.5a2254.2 2254.2 0 0 0-4.2 92.7l-.2 7c0 4.4-.5 8.5-4.3 11.7-3.7 3.3-8.9 3.5-12.6 0-5-4.6-4.2-10.9-4-17.1a1675.6 1675.6 0 0 1 1.8-47.2 1321 1321 0 0 1 10.5-109.5l2-14c3.5-26 7.5-52.7 15.5-77.9-3.1-1.5-6.2-3-9.3-4.7-5.5-2.7-11.2-5.4-16.6-8.4-4.2-2.5-7.9-5.8-9-10.8-1.4-5.5.6-11.5 2-16.9v-.4a502 502 0 0 1 26.6-80 523.2 523.2 0 0 1 67.8-117 353.8 353.8 0 0 1 88.7-83.3 239 239 0 0 1 53.8-25.7 142.6 142.6 0 0 1 42.8-7.5Zm90.1-66c6-6.5 18.1.2 15.2 8.8a108.2 108.2 0 0 1-34.7 52A79.4 79.4 0 0 1 247 598l1.7 2.4a321.1 321.1 0 0 0 46.1 52.6c36 31.2 84.8 48 132 36 37.1-9.4 69.8-38.8 79.4-76.2-1.3.6-3 .9-4.8.5-7.7-1.7-15.3-9.8-20.3-15.6-5.3-6.3-9.5-13-12.6-20.7-5.6-14-7.4-32.1.3-45.7 1-1.7 3-.7 3.3 1l.3 2.5c1.5 12.7 3.3 25 9.3 36.6a76 76 0 0 0 18.2 23.1c2.6 2 5.8 3.6 8.1 6l.5.4c.6-5 4.1-7.3 7.6-7.2 3.3.2 7.3 1.6 8.8 2.3l.1.1a341 341 0 0 1 65.1 42 259 259 0 0 1 88.4 129c7.5 25.3 11.8 51.4 16.3 77.4l2.8 16c4.2 23.9 8.9 48.4 18.4 70.7 2.5 5.7.6 11.1-5.5 13.4A1493 1493 0 0 1 688 953c3.7 16 6 32.5 8.7 48.5 6 34.1 13.2 68 19.4 102 3.2 17.5 6.1 35 9.3 52.3l4.7 25.2 2.4 13.6.1.7c.5 2.4 1 4.9.4 7.3-.8 2.7-2.9 4.6-4.8 6.6-1.6 1.6-3.8 1.6-5.7.7l-.7-.3c-3.4-1.6-6-3.2-7.3-7-.7-2.5-1-5.2-1.5-7.7a3535.6 3535.6 0 0 1-7.8-43.6l-1.6-9.1c-5.2-31.4-10.2-62.9-12.8-94.5-1-14-2.3-28.1-3.5-42.2l-.9-10.5c-1.1-13.3-2.5-27-2.7-40.5l-4.5 1.6L657 964c-5.5 2-12.5 6-18.4 5.2-2.9-.3-5-1.2-6.8-2.9 2 28.8 4.8 57.4 8.5 86a1965.7 1965.7 0 0 0 22 135c.6 3.2 1.4 6.4 1.9 9.6.5 3.7-.5 5.9-2.5 9-1.7 2.4-5 3.7-7.8 2-3.6-2.3-5.5-4.3-6.5-8.4-1-3.7-1.6-7.6-2.3-11.4a1654.2 1654.2 0 0 1-11.4-65.2c-7.8-52-12.7-104.4-15.2-156.8a1388 1388 0 0 1-1.4-77.8c0-13.3.5-26.6 1.4-39.9 1-13.4 3-26.5 4.8-39.8 0-.5.7-.5.7 0 .8 14.9 2.1 29.8 2.8 44.7.6 14.3.9 28.5 1.4 42.8.6 18.7 1.5 37.5 2.7 56.2a9.6 9.6 0 0 1 8.5-3.1c4.7-1 9.7-3.4 14.1-5l16.8-5.5 26.4-8.7a679 679 0 0 1-18-80.8l-2-12.3c-4-24.2-8.5-48.5-15.8-72a229.8 229.8 0 0 0-34.8-68.2 370.2 370.2 0 0 0-52.7-55.3C557 627 539.7 614 523 600c.1.9.2 2 0 3-3.5 25.9-17 50-35.8 67.9-37.7 36-93.6 43.4-142 26.5-46.7-16.3-88-55-102.6-102.8-.3-.8.8-1 1.3-.5l2.4 3.3c0-.4.2-.9.7-1a129 129 0 0 0 46.6-29.2 100.2 100.2 0 0 0 21.3-33.3l.4-1c1.7-5 3.2-10.2 7-14.2Z" fill="#000"/></g><g transform="matrix(.99789 0 0 1 156 62)"><g fill-rule="evenodd" clip-rule="evenodd"><path d="M405.3 225.3c11.3-8.2-5.6-35-11.4-43l-15-31.4c.6-8.5-7.8-16.1-16-13.5-7.2-5.2-19.3-2.7-23 5.4-79.4-34.6-216.8-20.2-224 86.5-15.3 30.4-30.5 61-44.2 92.3-18.9 1-28 24-16.8 38.9 1.5 24 16.8 26 37.2 25 8.2 2 16.7 3.2 22.9 9.6a68.5 68.5 0 0 1 10.9 16.7 204.4 204.4 0 0 0 56.4 69.3c38 28.3 89.2 48.7 136.4 34.9 101.6-39.9 121.6-199.3 86.6-290.7Z" fill="#edb98a"/><path d="M193.3 70c66.4-15.4 141 5.3 187 56.2a8 8 0 0 1 0 11.3l4 3.3c1.3 1.1 1.1 3.5 0 4.7-1.2 1.2-3.7 1.4-4.8 0l-1.6-2-2.4-3.2-2.8 1c14 9.4 25.8 21.8 33.8 36.8a183.9 183.9 0 0 1 17.9 51.4c6.4 32 7.3 64.9 6.5 97.4v1.8c-1.2 39.3-5 79.2-21.6 115.3-13.2 29-36.8 55.5-66.4 68.2-17 7.3-35.4 10.4-54 9.1-9.7-.7-19.4-2.2-28.9-4.6l-2.3-.5a79 79 0 0 1-25-9.7c-7.6-5-2.5-15.2 5.9-14 10 1.6 19.7 5.8 29.6 8 9.8 2 19.7 3.2 29.7 3 17.7-.6 33.9-6 48.5-16 56-37.7 62.8-113.7 64.2-175 .7-30-.4-60.5-7.3-89.8-6.6-28.2-18-56-34.2-80a42.2 42.2 0 0 1-10.9 2.8c-6.7 4-14.8 4.2-22.6 4.2h-1a275 275 0 0 1-24.4-1.2c-28.6-2.6-58-9-86.9-5l-1.1.3c-11.9 1.7-26.6 5.5-35.3 14-9.4 9.2-3 26.6 4.4 32.1 4.8 3.6 6.3 11.7 0 15-12.5 6.4-42.7 2.8-46 6.4-4.1 4.2-3.8 10.7-4 16.2v.4c-.4 15.7 0 31.4 1.3 47 1.3 15.2 4.2 30.4 4.9 45.6.2 5-5.9 6.5-9.2 3.8-.6-.6-1.3-1-2-1.5-6-4.3-12.8-6-20.1-7.2-.4 0-.7-.3-1-.5v-.1l-.8.6c1.5 1.9 2.8 4 3.9 6.4.2.5-.3 1.1-.8.8a44.9 44.9 0 0 0-32.9-6.2c-10.5 2.2-20 8.9-23 19.6a33.3 33.3 0 0 0 5.6 29.1c9.3 12 24.6 11 38.3 11.5 2.7 0 5.6 1.4 6.9 4 1.5 3 1.4 5 0 8a5 5 0 0 1-.7 1.2l3.3 3 3.6 3.7a277.3 277.3 0 0 1 26.6 31.1l.6.8c7.1 9.7 14.5 23.8 26.9 27 4.2 1 8.2 3 9.4 7.6 1.3 4.6-1.7 9-5.7 11-7 3.3-15.7-.6-21.4-4.8-12.3-9-20.3-23.9-28-37l-2-3.5c-3.9-6.7-7.7-13.5-11-20.6-1.8-4-3.8-8-5.5-12a42 42 0 0 1-1.4-3.7l-1.6.2c-16.5 1-35.5-1.5-47.5-14-16.4-17.3-18.4-48.2.3-64.7a36 36 0 0 1 6.6-4.6 73.3 73.3 0 0 1-7.2-18.3c-2.3-9-3.7-18.2-4.3-27.4a183 183 0 0 1 5.4-56.5c16.5-66.5 67-121.6 134.5-137.3ZM73.7 346c-3.2-19 34.7-5 43-3.6h.2c9.5 1.3 4.2 18-5.1 13l-.3-.2c-5-2.9-10.6-5-16-7.4l-1-.5c-4.3-2-18.2-11-19.7-1.3 0 .5-1 .5-1 0Z" fill="#000"/></g></g><g transform="translate(315 248)"><g fill-rule="evenodd" clip-rule="evenodd"><path d="M79.2 197.8c11-6.6 51.7-1.8 83.8 0 25.5 1.4 43.7-1.4 49.5 2.5 13.1 8.9 6.8 51.7-16 57.6-22.6 5.8-106.6 14-121 0-14.6-14-15.9-48.3 3.7-60.1Z" fill="#fff"/><path d="M93.3 186.5c17.2-2.1 33.8 3.1 50.6 5.8a236.6 236.6 0 0 0 32 3c.2-1.6 1-3 3-4 4-1.7 7.1-2.5 11.4-2.4 4 .2 8 .6 11.9 1.3a37 37 0 0 1 19.4 9.4c12 11.8 10.1 30.9.9 43.8-19.2 26.7-54.1 28-84 27.6h-2.8c-27.3-.5-66.3 3.6-78.7-27.4a43.6 43.6 0 0 1 1.7-35.6c6.6-13 20.6-19.8 34.6-21.5Zm85.2 44.4h-.2c-12.6.5-25.2.8-37.8 1a500.6 500.6 0 0 0 2.3 17.3c.2 1.1.8 2.8.6 3.8v.4a3.8 3.8 0 0 1 2 2.2c9.8 0 20.3-.1 30.2-1.9v-.2c.2-1.3.8-2.1 1.5-2.7.7-4 .6-8.4.9-12.4l.5-7.5Zm-47.6 1.2c-9 .2-18 .3-27.1.2h-4.2c1 4.6 1.9 9.2 2.6 14 .9 4.8-3.4 8-7.2 7.8l1.3.2c11.6 1.6 23.7 1.2 35.5 1.2-.6-3.7-.4-8-.5-11v-.5l-.4-11.9Zm-61.5-.8c.3 2.4 1 4.8 1.8 7 4 9.3 12.8 13.6 22.2 15.5-1.7-.6-3-2-3.3-4.2A128 128 0 0 1 89 232c-6.6 0-13.1-.2-19.6-.8Zm143.2-2c-4.7 1-10 .6-14.6.8l-12.9.5.6 8.8c.3 3.7.3 7.7 1 11.5 8.7-3 16.4-7.7 22.2-15.2 1.4-1.9 2.7-4 3.7-6.4ZM91.4 201.8c-7.8 1.8-15 5.7-19 12.8a27 27 0 0 0-3.2 14c6.5-.7 13.2-1 19.8-1.2l.1-3.6.1-3c.2-5.9.3-13.2 2.2-19Zm40 .7-3.3-.4c-9.5-1-19-2.2-28.4-1.6l-4.2.5c1.7 6 1.5 13.1 2.2 19.1l1 6.9h1.7c10.1-.6 20.3-1 30.5-1.4V218c.2-4.8-.1-10.3.6-15.4Zm47.6-.8a190.6 190.6 0 0 1-41.5 1.4l.5 6.2 1.3 12.4.5 3.6 37.5-1.9h1.7l.5-7c.4-4.6.7-9.2 1.3-13.8l-.4-.1-1.4-.8Zm4.4 1.7 1.2 19.6 8.2-.4 4.2-.2c5.3-.3 12.2-2 17.5-.4.4-4.8-1-9.5-5.3-12.7-7.7-5.7-17.3-3.7-25.8-5.9Zm-28.2-58.3c12.3-7 43-14.2 45 7.9 1 10.1-6.6 18.6-15.5 22.3l-.3.1c-8.3 3.4-23 7.3-30.1 0-6-6.2 2-17.2 9.3-12.2 3.9 2.6 11.9.7 16.1-.6h.3c4.6-1.4 10.7-5.7 8.8-11.3-1.7-5-8.8-6-13.3-6-6.7-.3-13.2 1.2-19.8 1.7-1 0-1.3-1.4-.5-2Zm50.8-35.5c16.7-.8 27 17.4 23.2 32.3-.6 2.6-3.5 5-6.3 4.8h-.7l-1-.2c-2.7-.8-5-3.5-4.8-6.4v-.8c.4-7-.4-15.1-8.7-16.8-7.1-1.5-11 5.3-11.2 11.6 0 1.1-1.2 2-2.2 1.3-5.2-3-6-9.3-4-14.6a17.2 17.2 0 0 1 15.7-11.2Zm-123.6 3.9c12.2-4 25.2 2.4 31.1 13.1 2 .6 4.1 2.2 3.8 4.6-.4 3.5-1 5.7-3.4 8.4-3.8 4.1-11 2-12.5-3.1v-.2c-1.9-6.6-9.1-11-15.7-8.7-7.8 2.7-7.5 10.9-13 15.6-.6.6-1.4.7-2.1.3-5.8-2.8-4.8-11.1-2.7-16 2.7-6.2 8-11.8 14.5-14ZM66 76.7c9.8-10 35.5-19.7 42.2-1.2 1.3 3.5-1.5 8.2-5.1 9-6 1.2-11.4-1.4-17.3-1a26 26 0 0 0-13.8 5c-10.7 8.3-13 22.3-20.5 32.9-.4.5-1 .3-1.1-.3a58.4 58.4 0 0 1 15.6-44.4ZM194 66.8a33 33 0 0 1 20.5 0 39.7 39.7 0 0 1 23 18.6c.8 1.5 1.7 4.4 2.6 6.2 5.1 3 7.3 9.7 2.7 14.5l-.2.3-.6.6a9.9 9.9 0 0 1-9.6 2.5c-7.5-2.2-8.4-8.1-11-14.4a25.8 25.8 0 0 0-8.3-10.6 39.8 39.8 0 0 0-32.6-5.4c-.5.1-1.1-.6-.8-1 2-2.6 3-4.6 5.7-6.6 2.6-2 5.5-3.6 8.6-4.7Z" fill="#000"/></g></g><g transform="translate(279 400)"></g><g transform="translate(179 343)"></g><g transform="translate(203 303)"></g></g></svg></span></span><a class="cc-txt js-mail" href="#"><span>EMAIL · 点击发送</span><b class="ct" data-ct="email"></b></a><button class="copy-btn" type="button" data-copy="email" aria-label="复制邮箱"><span class="ic" data-icon="Copy"></span></button></div>
+            <div class="cc"><span class="cc-tile t-pink"><span class="ic cc-ic" data-icon="Wechat"></span><span class="cc-peep"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 704" fill="none" shape-rendering="auto"><mask id="viewboxMask"><rect width="704" height="704" rx="0" ry="0" x="0" y="0" fill="#fff" /></mask><g mask="url(#viewboxMask)"><g fill-rule="evenodd" clip-rule="evenodd"><path d="M705.3 1074a2351.1 2351.1 0 0 1-15.6-101c-1-7.7-2.5-16.4 2.7-22 7.3-8 14-14.8 14.8-26.2.8-10.7-2.8-22.4-5-32.8a809.4 809.4 0 0 0-17.3-64.7c-6.6-21.7-13.9-43.2-21.3-64.6-6.9-20-13.5-40.3-22.5-59.5-17-36.5-46-63.5-81.6-81.6-9-4.5-27-20.5-36.3-24-8.5-3.4-8.5 6.3-16.9 2.6-6.7-2.9-13-6.7-16.7-13.2-4-7-14.3-16.9-15.9-25-3.3-17.4.3-32.2-12-45.3a90 90 0 0 0-41.1-23.8c-33.7-9.3-78.5-2.8-98.8 28.5-9.7 14.9-13 33-26.2 45.1-11.4 10.7-8.8 18-23.6 23.4-.9.3-23.6-4.5-24.4-4.2-16.2-3.5-31.7 6.2-46.5 11.8a325.4 325.4 0 0 0-63 32.3 399.2 399.2 0 0 0-102.3 98.5 482.5 482.5 0 0 0-76.4 161c-1.7 6.4-3.5 13-1.5 19.4 1.7 5.3 5.4 9.2 9.8 12.4 6 4.3 18 7 17.7 15.7-.1 6.6-2.4 13.5-3.5 20-1.3 7.7-2.3 15.5-3.4 23.2-4.8 35.4-8.6 71-10.3 106.6a920 920 0 0 0-.5 106c.1 2.3.8 4.5 2 6.2-1 .4-1.2 2.4.1 2.7l2.7.5a12 12 0 0 0 7 2.4l5.5.2c19.3 4 38.6 7.9 58.1 10.8 23.8 3.5 47.6 6.3 71.5 8.7 49.2 4.8 98 3.2 147.1.6a1877 1877 0 0 1 147.4-2c49.2 1.4 98.4 3.5 147.6 4.4 55 1 110-.5 164.8-5 7.5-.5 12.2-6.5 10.7-14-8.9-44.7-19-89.1-27-134Z" fill="#edb98a"/><path d="m201 597.5 1.2-.4c14.5-5.7 29.6-14.8 45.4-11.4.5-.2 10.8 1.9 17.9 3.2l-6.7 7L247 598c40.7 67.1 88.8 100.7 144.3 100.7 55.5 0 97.7-33.6 126.4-100.7l4-1c.4 0 1 .2 1.5.4 9.3 3.6 27.4 19.6 36.3 24.1 35.6 18 64.5 45 81.6 81.6 8.7 18.6 15.2 38 21.8 57.5l.7 2c7.4 21.4 14.7 43 21.3 64.6 6.3 20.4 12 41 16.6 61.8l.7 2.9c2.2 10.4 5.8 22 5 32.8a29 29 0 0 1-3 10.7l-80.4 29 38.4 261.3c-35.1 1.5-70.3 2-105.5 1.3-49.2-.9-98.4-3-147.6-4.3-47.7-1.2-95.3-.7-143 1.7l-12 .6a946.3 946.3 0 0 1-139.5-1l-3.1-.3v-38.3l16.3-212.9-83-15.6-81.3-39.5a21.7 21.7 0 0 1-5.6-8.8c-1.9-6-.5-12 1-18l.5-1.3a492.8 492.8 0 0 1 76.4-161A399.3 399.3 0 0 1 138 629.7c19.8-13 40.9-23.9 63-32.3Z" fill="#ffffff"/><path d="M232.2 584.6c5.1-.3 10.3.6 15.4 1 .4.1.6.8 0 .9-9 1.9-18 4.5-26.9 7.1l-3.8 1.2c-10 3-19.8 6-29.6 10-19.4 7.9-37.8 18.5-54.8 30.8C67.2 682.8 20 754.3-9.9 828.3a526 526 0 0 0-24.3 77c-.4 1.6-2 5.4-1 7 .7 1.3 3.6 2.1 5 2.9l4.5 2.3 25.2 12.9 2.3 1.1c38 18.6 78.4 34.4 121 35.5l.4-3.7a342 342 0 0 1 9.9-60c.3-1 1.6-.6 1.7.3 3 23.1 2 46.4 1 69.7-1.8 41-4.3 82.2-6.5 123.3-1.2 20.6-2.6 41-3.9 61.7-1.3 20.5-1.7 41.6-4.7 62-.6 4.6-6 7-10 6.6-4.4-.5-7.9-4.5-8-9 0-11.9 1.5-24 2.4-35.8l2.5-33.8c3.1-41.1 6.8-82.2 10.2-123.3a4771 4771 0 0 1 3.8-43.7C76.4 979.8 34.2 963-6.1 943.5c-.6 13.2-2 26.5-3.4 39.6-3.8 36.8-7.1 73.6-9.6 110.5a2254.2 2254.2 0 0 0-4.2 92.7l-.2 7c0 4.4-.5 8.5-4.3 11.7-3.7 3.3-8.9 3.5-12.6 0-5-4.6-4.2-10.9-4-17.1a1675.6 1675.6 0 0 1 1.8-47.2 1321 1321 0 0 1 10.5-109.5l2-14c3.5-26 7.5-52.7 15.5-77.9-3.1-1.5-6.2-3-9.3-4.7-5.5-2.7-11.2-5.4-16.6-8.4-4.2-2.5-7.9-5.8-9-10.8-1.4-5.5.6-11.5 2-16.9v-.4a502 502 0 0 1 26.6-80 523.2 523.2 0 0 1 67.8-117 353.8 353.8 0 0 1 88.7-83.3 239 239 0 0 1 53.8-25.7 142.6 142.6 0 0 1 42.8-7.5Zm90.1-66c6-6.5 18.1.2 15.2 8.8a108.2 108.2 0 0 1-34.7 52A79.4 79.4 0 0 1 247 598l1.7 2.4a321.1 321.1 0 0 0 46.1 52.6c36 31.2 84.8 48 132 36 37.1-9.4 69.8-38.8 79.4-76.2-1.3.6-3 .9-4.8.5-7.7-1.7-15.3-9.8-20.3-15.6-5.3-6.3-9.5-13-12.6-20.7-5.6-14-7.4-32.1.3-45.7 1-1.7 3-.7 3.3 1l.3 2.5c1.5 12.7 3.3 25 9.3 36.6a76 76 0 0 0 18.2 23.1c2.6 2 5.8 3.6 8.1 6l.5.4c.6-5 4.1-7.3 7.6-7.2 3.3.2 7.3 1.6 8.8 2.3l.1.1a341 341 0 0 1 65.1 42 259 259 0 0 1 88.4 129c7.5 25.3 11.8 51.4 16.3 77.4l2.8 16c4.2 23.9 8.9 48.4 18.4 70.7 2.5 5.7.6 11.1-5.5 13.4A1493 1493 0 0 1 688 953c3.7 16 6 32.5 8.7 48.5 6 34.1 13.2 68 19.4 102 3.2 17.5 6.1 35 9.3 52.3l4.7 25.2 2.4 13.6.1.7c.5 2.4 1 4.9.4 7.3-.8 2.7-2.9 4.6-4.8 6.6-1.6 1.6-3.8 1.6-5.7.7l-.7-.3c-3.4-1.6-6-3.2-7.3-7-.7-2.5-1-5.2-1.5-7.7a3535.6 3535.6 0 0 1-7.8-43.6l-1.6-9.1c-5.2-31.4-10.2-62.9-12.8-94.5-1-14-2.3-28.1-3.5-42.2l-.9-10.5c-1.1-13.3-2.5-27-2.7-40.5l-4.5 1.6L657 964c-5.5 2-12.5 6-18.4 5.2-2.9-.3-5-1.2-6.8-2.9 2 28.8 4.8 57.4 8.5 86a1965.7 1965.7 0 0 0 22 135c.6 3.2 1.4 6.4 1.9 9.6.5 3.7-.5 5.9-2.5 9-1.7 2.4-5 3.7-7.8 2-3.6-2.3-5.5-4.3-6.5-8.4-1-3.7-1.6-7.6-2.3-11.4a1654.2 1654.2 0 0 1-11.4-65.2c-7.8-52-12.7-104.4-15.2-156.8a1388 1388 0 0 1-1.4-77.8c0-13.3.5-26.6 1.4-39.9 1-13.4 3-26.5 4.8-39.8 0-.5.7-.5.7 0 .8 14.9 2.1 29.8 2.8 44.7.6 14.3.9 28.5 1.4 42.8.6 18.7 1.5 37.5 2.7 56.2a9.6 9.6 0 0 1 8.5-3.1c4.7-1 9.7-3.4 14.1-5l16.8-5.5 26.4-8.7a679 679 0 0 1-18-80.8l-2-12.3c-4-24.2-8.5-48.5-15.8-72a229.8 229.8 0 0 0-34.8-68.2 370.2 370.2 0 0 0-52.7-55.3C557 627 539.7 614 523 600c.1.9.2 2 0 3-3.5 25.9-17 50-35.8 67.9-37.7 36-93.6 43.4-142 26.5-46.7-16.3-88-55-102.6-102.8-.3-.8.8-1 1.3-.5l2.4 3.3c0-.4.2-.9.7-1a129 129 0 0 0 46.6-29.2 100.2 100.2 0 0 0 21.3-33.3l.4-1c1.7-5 3.2-10.2 7-14.2Z" fill="#000"/></g><g transform="matrix(.99789 0 0 1 156 62)"><g fill-rule="evenodd" clip-rule="evenodd"><path d="M405.3 225.3c11.3-8.2-5.6-35-11.4-43l-15-31.4c.6-8.5-7.8-16.1-16-13.5-7.2-5.2-19.3-2.7-23 5.4-79.4-34.6-216.8-20.2-224 86.5-15.3 30.4-30.5 61-44.2 92.3-18.9 1-28 24-16.8 38.9 1.5 24 16.8 26 37.2 25 8.2 2 16.7 3.2 22.9 9.6a68.5 68.5 0 0 1 10.9 16.7 204.4 204.4 0 0 0 56.4 69.3c38 28.3 89.2 48.7 136.4 34.9 101.6-39.9 121.6-199.3 86.6-290.7Z" fill="#edb98a"/><path d="M193.3 70c66.4-15.4 141 5.3 187 56.2a8 8 0 0 1 0 11.3l4 3.3c1.3 1.1 1.1 3.5 0 4.7-1.2 1.2-3.7 1.4-4.8 0l-1.6-2-2.4-3.2-2.8 1c14 9.4 25.8 21.8 33.8 36.8a183.9 183.9 0 0 1 17.9 51.4c6.4 32 7.3 64.9 6.5 97.4v1.8c-1.2 39.3-5 79.2-21.6 115.3-13.2 29-36.8 55.5-66.4 68.2-17 7.3-35.4 10.4-54 9.1-9.7-.7-19.4-2.2-28.9-4.6l-2.3-.5a79 79 0 0 1-25-9.7c-7.6-5-2.5-15.2 5.9-14 10 1.6 19.7 5.8 29.6 8 9.8 2 19.7 3.2 29.7 3 17.7-.6 33.9-6 48.5-16 56-37.7 62.8-113.7 64.2-175 .7-30-.4-60.5-7.3-89.8-6.6-28.2-18-56-34.2-80a42.2 42.2 0 0 1-10.9 2.8c-6.7 4-14.8 4.2-22.6 4.2h-1a275 275 0 0 1-24.4-1.2c-28.6-2.6-58-9-86.9-5l-1.1.3c-11.9 1.7-26.6 5.5-35.3 14-9.4 9.2-3 26.6 4.4 32.1 4.8 3.6 6.3 11.7 0 15-12.5 6.4-42.7 2.8-46 6.4-4.1 4.2-3.8 10.7-4 16.2v.4c-.4 15.7 0 31.4 1.3 47 1.3 15.2 4.2 30.4 4.9 45.6.2 5-5.9 6.5-9.2 3.8-.6-.6-1.3-1-2-1.5-6-4.3-12.8-6-20.1-7.2-.4 0-.7-.3-1-.5v-.1l-.8.6c1.5 1.9 2.8 4 3.9 6.4.2.5-.3 1.1-.8.8a44.9 44.9 0 0 0-32.9-6.2c-10.5 2.2-20 8.9-23 19.6a33.3 33.3 0 0 0 5.6 29.1c9.3 12 24.6 11 38.3 11.5 2.7 0 5.6 1.4 6.9 4 1.5 3 1.4 5 0 8a5 5 0 0 1-.7 1.2l3.3 3 3.6 3.7a277.3 277.3 0 0 1 26.6 31.1l.6.8c7.1 9.7 14.5 23.8 26.9 27 4.2 1 8.2 3 9.4 7.6 1.3 4.6-1.7 9-5.7 11-7 3.3-15.7-.6-21.4-4.8-12.3-9-20.3-23.9-28-37l-2-3.5c-3.9-6.7-7.7-13.5-11-20.6-1.8-4-3.8-8-5.5-12a42 42 0 0 1-1.4-3.7l-1.6.2c-16.5 1-35.5-1.5-47.5-14-16.4-17.3-18.4-48.2.3-64.7a36 36 0 0 1 6.6-4.6 73.3 73.3 0 0 1-7.2-18.3c-2.3-9-3.7-18.2-4.3-27.4a183 183 0 0 1 5.4-56.5c16.5-66.5 67-121.6 134.5-137.3ZM73.7 346c-3.2-19 34.7-5 43-3.6h.2c9.5 1.3 4.2 18-5.1 13l-.3-.2c-5-2.9-10.6-5-16-7.4l-1-.5c-4.3-2-18.2-11-19.7-1.3 0 .5-1 .5-1 0Z" fill="#000"/></g></g><g transform="translate(315 248)"><path fill-rule="evenodd" clip-rule="evenodd" d="M167 221.4c1.5-2.7 5-5.2 8.2-4.8 14.5 1.7 14.5 19.2 9 29.5a27 27 0 0 1-25.6 13.6c-10.8-.8-20-7.1-24-17.2-2.7-6.7-4-19 3.2-23.5h.5c3.4 4 3.5 10 6.5 14.4 2.8 4.1 7 7.5 12.1 8 3.8.4 7.6-1 9.1-4.3.8-1.9.7-2.9.4-4.1l-.3-1.1c-.9-3.9-1.3-6.8.8-10.5Zm3.8-77c7.6 4.6 19 15.3 11 26.6-9.6 10-23.4-1.4-30.2-6.6-6.3-4-13.3 6.3-7.5 11 49 36.3 69-29.8 30.5-36.4-4.2-.8-5.8 4-3.8 5.4Zm-79.7-31.5c4.6-7 15.2-6 17.7 2.3 1.4 4.5-.5 8.5-.4 13 0 3.7-.2 8-1.3 11.6a19.5 19.5 0 0 1-19 14A23.5 23.5 0 0 1 67.8 140c-3.7-8-3-16.1-.2-24.2.1-.4.6-.5 1-.2 3.1 3.4 5.5 7 7.9 10.8l2.5 4c1.9 2.8 4.6 6.6 8.2 6.4h.5c1-.2.9 0 1.6-1.3.4-.6.3-1.8.5-2.5v-.4l-.2-2.2v-.3c-.3-5.4-1.8-12.4 1.5-17.3Zm117.5 4.6c-.9-8.9 11.6-10.8 15.8-4.3 2.2 3.5 2.8 7.8 3.3 11.9l.2 1.9c.5 4.2.7 8.6-1.1 12.5a15.7 15.7 0 0 1-15.9 8.9 19.3 19.3 0 0 1-15.3-9.9c-2.8-5-5.5-14.9-2.2-20.2.2-.3.6-.3.9 0 3.1 2.7 3.7 7.9 5.5 11.5 2 3.8 5 7.5 9.4 8 4.2.6 5.9-1.7 4.8-5.8-1.4-5.3-5-8.8-5.4-14.5ZM94.4 60l2-.8c7-2.6 16.7-5.7 22.4 0 3.5 3.5 4.2 8.7 1.7 13-3 5.2-8.5 5.3-13.8 6-6 1-12 2.6-17.6 5-6.3 2.6-12.1 6-17.8 9.6-5.5 3.5-10.9 9.3-17.4 10.4-.2 0-.5 0-.6-.4-1.5-6.3 2.6-12.6 6.3-17.5A72.8 72.8 0 0 1 94.4 60Zm127.3 22.6.6-.1c4.3-.7 8.1-.6 11.3 2.8a9 9 0 0 1 2.3 9.3c-1.1 3.1-3.5 6.3-7 7a115.8 115.8 0 0 1-36.7.1c-5.4-.7-10.9-1.7-16.1-3.2l-2.5-.7c-4.4-1.2-9.4-2.5-12.6-5.8-1.1-1.1-.5-2.8.9-3.3 5.6-2.2 13.2-1 19.2-1.2 6.9-.2 13.8-.8 20.7-1.5 6.8-.7 13.3-2.2 20-3.4Z" fill="#000"/></g><g transform="translate(279 400)"></g><g transform="translate(179 343)"></g><g transform="translate(203 303)"></g></g></svg></span></span><div class="cc-txt"><span>WECHAT · 添加请备注来意</span><b class="ct" data-ct="wechat"></b></div><button class="copy-btn" type="button" data-copy="wechat" aria-label="复制微信号"><span class="ic" data-icon="Copy"></span></button></div>
+          </div>
+          <noscript><p style="color:#4a5568;font-size:13px;margin:14px 0 0">联系方式需启用 JavaScript 后显示。</p></noscript>
+          <div class="hero-actions">
+            <a href="#" class="btn btn-primary js-tel"><span class="ic" data-icon="PhoneTelephone"></span> 电话联系</a>
+            <button class="btn btn-ghost" type="button" onclick="window.print()"><span class="ic" data-icon="Printer"></span> 打印 / 导出 PDF</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span class="f-name">© 张伟哲 · 个人作品集</span>
+    <span class="f-ct"><span class="ct" data-ct="phone"></span> · <span class="ct" data-ct="email"></span></span>
+  </div>
+</footer>
+<!-- 素材署名（依许可要求保留于源码，不在页面显示）：字体 MiSans（小米《MiSans 字体知识产权许可协议》）与 Archivo（Google Fonts，OFL）；图标 IconPark（字节跳动，开源）；头像 DiceBear「Open Peeps」风格（CC0），本地生成。 -->
+
+<button id="top" type="button" aria-label="回到顶部"><span class="ic" data-icon="ArrowUp"></span></button>
+
+<div class="dock">
+  <a class="primary js-tel" href="#"><span class="ic" data-icon="PhoneTelephone"></span> 电话</a>
+  <a class="js-mail" href="#"><span class="ic" data-icon="Mail"></span> 邮箱</a>
+  <button type="button" onclick="window.print()"><span class="ic" data-icon="Printer"></span> PDF</button>
+</div>
+
+<script>
+(function(){
+'use strict';
+var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* ---------- icons ---------- */
+var ICONS = {"Flask":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M37.845 35.0219L44 41.3158V44H4V41.3158L10.1184 35.0594L37.845 35.0219Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/><path d=\"M10.104 35.0743L18.0002 27V6H30.0002V27L37.8727 35.0502\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M11 35H37\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M30 14H24\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M30 20H24\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>","CodeLaptop":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M22 9H11C9.34315 9 8 10.3431 8 12V33H40V22\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M4 33H44V35C44 38.3137 41.3137 41 38 41H10C6.68629 41 4 38.3137 4 35V33Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/><path d=\"M33 7L29 11L33 15\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M39 7L43 11L39 15\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>","Speaker":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M38 2H10C8.89543 2 8 2.89543 8 4V44C8 45.1046 8.89543 46 10 46H38C39.1046 46 40 45.1046 40 44V4C40 2.89543 39.1046 2 38 2Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/><path d=\"M24 38C27.3137 38 30 35.3137 30 32C30 28.6863 27.3137 26 24 26C20.6863 26 18 28.6863 18 32C18 35.3137 20.6863 38 24 38Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/><path d=\"M24 18C26.2091 18 28 16.2091 28 14C28 11.7909 26.2091 10 24 10C21.7909 10 20 11.7909 20 14C20 16.2091 21.7909 18 24 18Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/></svg>","Branch":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M40 28C42.2091 28 44 26.2091 44 24C44 21.7909 42.2091 20 40 20C37.7909 20 36 21.7909 36 24C36 26.2091 37.7909 28 40 28Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/><path d=\"M9 12C11.2091 12 13 10.2091 13 8C13 5.79086 11.2091 4 9 4C6.79086 4 5 5.79086 5 8C5 10.2091 6.79086 12 9 12Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/><path d=\"M9 44C11.2091 44 13 42.2091 13 40C13 37.7909 11.2091 36 9 36C6.79086 36 5 37.7909 5 40C5 42.2091 6.79086 44 9 44Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/><path d=\"M9 12V36V24.0083H36\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>","Brain":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.036 44.0002C18.0561 40.8046 16.5778 38.4223 14.6011 36.8533C11.636 34.4998 6.92483 35.9625 5.18458 33.535C3.44433 31.1074 6.40382 26.6432 7.44234 24.0091C8.48086 21.3751 3.46179 20.4437 4.04776 19.6959C4.43842 19.1974 6.97471 17.7588 11.6567 15.3802C12.987 7.79356 17.9008 4.00024 26.3982 4.00024C39.1441 4.00024 44 14.8062 44 21.6791C44 28.5521 38.1201 35.9564 29.7441 37.5529C28.9951 38.6437 30.0754 40.7928 32.9848 44.0002\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M19.4997 14.5001C18.8464 17.0344 19.0408 18.8139 20.0829 19.8386C21.125 20.8634 22.9011 21.5335 25.4112 21.849C24.8417 25.1177 25.5361 26.6512 27.4942 26.4494C29.4524 26.2476 30.6289 25.434 31.0239 24.0084C34.0842 24.8685 35.7428 24.1487 35.9997 21.849C36.3852 18.3994 34.525 15.6476 33.7624 15.6476C32.9997 15.6476 31.0239 15.5548 31.0239 14.5001C31.0239 13.4453 28.7159 12.8494 26.6329 12.8494C24.5499 12.8494 25.8035 11.4453 22.9432 12.0001C21.0363 12.3699 19.8885 13.2032 19.4997 14.5001Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/><path d=\"M30.5002 25.5002C29.4833 26.1313 28.0878 27.1805 27.5002 28.0002C26.0313 30.0497 24.8398 31.2976 24.5791 32.6083\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\"/></svg>","CooperativeHandshake":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M24 40L36 28L32 32L28 36L24 40ZM24 40L4 20L16 8L24 16\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M17 23L32 8L44 20L36 28L28 20L22 26L17 23ZM17 23L24 16\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M28 36L25 33\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M32 32L29 29\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>","Excel":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 15V6C8 4.89543 8.89543 4 10 4H38C39.1046 4 40 4.89543 40 6V42C40 43.1046 39.1046 44 38 44H10C8.89543 44 8 43.1046 8 42V33\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M31 15H34\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\"/><path d=\"M28 23H34\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\"/><path d=\"M28 31H34\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\"/><rect x=\"4\" y=\"15\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M10 21L16 27\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M16 21L10 27\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>","Comment":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M44 6H4V36H13V41L23 36H44V6Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M14 19.5V22.5\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M24 19.5V22.5\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M34 19.5V22.5\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>","Ruler":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M44 14L34 4L30.25 7.75L26.5 11.5L19 19L11.5 26.5L7.75 30.25L4 34L14 44L44 14Z\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M30.25 7.75L7.75 30.25\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M9 29L13 33\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M14 24L20 30\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M19 19L23 23\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M24 14L30 20\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M29 9L33 13\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>","PhoneTelephone":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16.9961 7.68583C17.7227 7.68583 18.3921 8.07985 18.7448 8.71509L21.1912 13.1219C21.5115 13.6989 21.5266 14.3968 21.2314 14.9871L18.8746 19.7008C18.8746 19.7008 19.5576 23.2122 22.416 26.0706C25.2744 28.929 28.7741 29.6002 28.7741 29.6002L33.487 27.2438C34.0777 26.9484 34.7761 26.9637 35.3533 27.2846L39.7726 29.7416C40.4072 30.0945 40.8008 30.7635 40.8008 31.4896L40.8008 36.5631C40.8008 39.1468 38.4009 41.0129 35.9528 40.1868C30.9249 38.4903 23.1202 35.2601 18.1734 30.3132C13.2265 25.3664 9.99631 17.5617 8.29977 12.5338C7.47375 10.0857 9.33984 7.68583 11.9235 7.68583L16.9961 7.68583Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/></svg>","Mail":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 39H44V24V9H24H4V24V39Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/><path d=\"M4 9L24 24L44 9\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M24 9H4V24\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M44 24V9H24\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>","Wechat":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M36.9974 21.7112C36.8434 13.0079 29.7401 6 21 6C12.1634 6 5 13.1634 5 22C5 26.1701 6.59531 29.9676 9.20892 32.8154L8.01043 40.0257L15.125 36.9699C18.2597 38.0122 21.218 38.2728 24 37.7516\" fill=\"none\"/><path d=\"M36.9974 21.7112C36.8434 13.0079 29.7401 6 21 6C12.1634 6 5 13.1634 5 22C5 26.1701 6.59531 29.9676 9.20892 32.8154L8.01043 40.0257L15.125 36.9699C18.2597 38.0122 21.218 38.2728 24 37.7516\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M15.125 20.4667C16.3676 20.4667 17.375 19.4519 17.375 18.2C17.375 16.9482 16.3676 15.9333 15.125 15.9333C13.8824 15.9333 12.875 16.9482 12.875 18.2C12.875 19.4519 13.8824 20.4667 15.125 20.4667Z\" fill=\"currentColor\"/><path d=\"M24.125 20.4667C25.3676 20.4667 26.375 19.4519 26.375 18.2C26.375 16.9482 25.3676 15.9333 24.125 15.9333C22.8824 15.9333 21.875 16.9482 21.875 18.2C21.875 19.4519 22.8824 20.4667 24.125 20.4667Z\" fill=\"currentColor\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M38.7618 39.9293C37.0135 41.2302 34.8467 42 32.5 42C26.701 42 22 37.299 22 31.5C22 25.701 26.701 21 32.5 21C38.299 21 43 25.701 43 31.5C43 33.0997 42.6423 34.6159 42.0024 35.9728\" fill=\"none\"/><path d=\"M38.7618 39.9293C37.0135 41.2302 34.8467 42 32.5 42C26.701 42 22 37.299 22 31.5C22 25.701 26.701 21 32.5 21C38.299 21 43 25.701 43 31.5C43 33.0997 42.6423 34.6159 42.0024 35.9728\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.0024 35.9728L43 42L38.7618 39.9293\" fill=\"none\"/><path d=\"M42.0024 35.9728L43 42L38.7618 39.9293\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M35.6875 30.7999C34.7555 30.7999 34 30.0388 34 29.0999C34 28.161 34.7555 27.3999 35.6875 27.3999C36.6195 27.3999 37.375 28.161 37.375 29.0999C37.375 30.0388 36.6195 30.7999 35.6875 30.7999Z\" fill=\"currentColor\"/><path d=\"M28.9375 30.7999C28.0055 30.7999 27.25 30.0388 27.25 29.0999C27.25 28.161 28.0055 27.3999 28.9375 27.3999C29.8695 27.3999 30.625 28.161 30.625 29.0999C30.625 30.0388 29.8695 30.7999 28.9375 30.7999Z\" fill=\"currentColor\"/></svg>","Printer":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M37 32H11V44H37V32Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M4 20H44V38H37.0173V32H10.9805V38H4V20Z\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M38 4H10V20H38V4Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/></svg>","ArrowRight":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M41.9999 24H5.99994\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M30 12L42 24L30 36\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>","ArrowRightUp":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19 11H37V29\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M11.5439 36.4559L36.9997 11\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>","ArrowUp":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M24 6V42\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M12 18L24 6L36 18\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>","Download":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 24.0083V42H42V24\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M33 23L24 32L15 23\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M23.9917 6V32\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>","CheckOne":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M24 44C29.5228 44 34.5228 41.7614 38.1421 38.1421C41.7614 34.5228 44 29.5228 44 24C44 18.4772 41.7614 13.4772 38.1421 9.85786C34.5228 6.23858 29.5228 4 24 4C18.4772 4 13.4772 6.23858 9.85786 9.85786C6.23858 13.4772 4 18.4772 4 24C4 29.5228 6.23858 34.5228 9.85786 38.1421C13.4772 41.7614 18.4772 44 24 44Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/><path d=\"M16 24L22 30L34 18\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>","Tabletennis":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M31.4502 16.96C34.2116 16.96 36.4502 14.7214 36.4502 11.96C36.4502 9.19854 34.2116 6.95996 31.4502 6.95996C28.6888 6.95996 26.4502 9.19854 26.4502 11.96C26.4502 14.7214 28.6888 16.96 31.4502 16.96Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-miterlimit=\"2\"/><path d=\"M36 34L34 23L23 28L10 25\" stroke=\"currentColor\" stroke-width=\"3\" stroke-miterlimit=\"2\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M4 41.0298H44\" stroke=\"currentColor\" stroke-width=\"3\" stroke-miterlimit=\"2\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><circle cx=\"9\" cy=\"25\" r=\"5\" fill=\"currentColor\"/><circle cx=\"6\" cy=\"17\" r=\"2\" fill=\"currentColor\"/><path d=\"M34 23L44 29L29 34\" stroke=\"currentColor\" stroke-width=\"3\" stroke-miterlimit=\"2\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>","People":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M24 20C27.866 20 31 16.866 31 13C31 9.13401 27.866 6 24 6C20.134 6 17 9.13401 17 13C17 16.866 20.134 20 24 20Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M6 40.8V42H42V40.8C42 36.3196 42 34.0794 41.1281 32.3681C40.3611 30.8628 39.1372 29.6389 37.6319 28.8719C35.9206 28 33.6804 28 29.2 28H18.8C14.3196 28 12.0794 28 10.3681 28.8719C8.86278 29.6389 7.63893 30.8628 6.87195 32.3681C6 34.0794 6 36.3196 6 40.8Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>","Copy":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M13 12.4316V7.8125C13 6.2592 14.2592 5 15.8125 5H40.1875C41.7408 5 43 6.2592 43 7.8125V32.1875C43 33.7408 41.7408 35 40.1875 35H35.5163\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M32.1875 13H7.8125C6.2592 13 5 14.2592 5 15.8125V40.1875C5 41.7408 6.2592 43 7.8125 43H32.1875C33.7408 43 35 41.7408 35 40.1875V15.8125C35 14.2592 33.7408 13 32.1875 13Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/></svg>","PauseOne":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M24 44C35.0457 44 44 35.0457 44 24C44 12.9543 35.0457 4 24 4C12.9543 4 4 12.9543 4 24C4 35.0457 12.9543 44 24 44Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/><path d=\"M19 18V30\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M29 18V30\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>","PlayOne":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15 24V11.8756L25.5 17.9378L36 24L25.5 30.0622L15 36.1244V24Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"miter\"/></svg>","Shop":"<?xml version=\"1.0\" encoding=\"UTF-8\"?><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 12H44V20L42.6015 20.8391C40.3847 22.1692 37.6153 22.1692 35.3985 20.8391L34 20L32.6015 20.8391C30.3847 22.1692 27.6153 22.1692 25.3985 20.8391L24 20L22.6015 20.8391C20.3847 22.1692 17.6153 22.1692 15.3985 20.8391L14 20L12.6015 20.8391C10.3847 22.1692 7.61531 22.1692 5.39853 20.8391L4 20V12Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M8 22.4889V44H40V22\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><path d=\"M8 11.8222V4H40V12\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/><rect x=\"19\" y=\"32\" width=\"10\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"/></svg>"};
+function injectIcons(root){
+  [].slice.call((root||document).querySelectorAll('[data-icon]')).forEach(function(el){
+    var s = ICONS[el.getAttribute('data-icon')];
+    if(s){ el.innerHTML = s.replace(/<\?xml[^>]*\?>/,''); el.setAttribute('aria-hidden','true'); }
+  });
+}
+injectIcons();
+
+/* ---------- scroll-nav + metro fill ---------- */
+var hd=document.getElementById('hd'),prog=document.getElementById('prog'),topBtn=document.getElementById('top');
+var links=[].slice.call(document.querySelectorAll('.nav-links a'));
+var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+var metro=document.getElementById('metro'),metroFill=document.getElementById('metroFill');
+var stops=[].slice.call(document.querySelectorAll('#metro .stop'));
+var ticking=false;
+function update(){
+  var s=window.pageYOffset||document.documentElement.scrollTop;
+  var max=document.body.scrollHeight-window.innerHeight;
+  prog.style.width=(max>0?(s/max*100):0)+'%';
+  if(s>30)hd.classList.add('stuck');else hd.classList.remove('stuck');
+  if(s>600)topBtn.classList.add('show');else topBtn.classList.remove('show');
+  var idx=-1;
+  for(var i=0;i<secs.length;i++){ if(secs[i]&&secs[i].offsetTop-140<=s) idx=i; }
+  for(var k=0;k<links.length;k++){ links[k].classList.toggle('active',k===idx); }
+  if(metro&&metroFill){
+    var r=metro.getBoundingClientRect(),vh=window.innerHeight;
+    var p=Math.max(0,Math.min(1,(vh*0.62-r.top)/(r.height)));
+    metroFill.style.height=(p*(r.height-24))+'px';
+    stops.forEach(function(st){ st.classList.toggle('lit',st.getBoundingClientRect().top<vh*0.62); });
+  }
+  ticking=false;
+}
+window.addEventListener('scroll',function(){ if(!ticking){ticking=true;requestAnimationFrame(update);} },{passive:true});
+window.addEventListener('resize',update);
+update();
+topBtn.onclick=function(){ window.scrollTo({top:0,behavior:reduce?'auto':'smooth'}); };
+
+/* ---------- drawer ---------- */
+var menu=document.getElementById('menu'),burger=document.getElementById('burger'),mask=document.getElementById('mask');
+function setMenu(open){
+  menu.classList.toggle('open',open);
+  burger.classList.toggle('on',open);
+  mask.classList.toggle('on',open);
+  burger.setAttribute('aria-expanded',open?'true':'false');
+  document.body.classList.toggle('lock',open);
+}
+burger.onclick=function(){ setMenu(!menu.classList.contains('open')); };
+mask.onclick=function(){ setMenu(false); };
+menu.addEventListener('click',function(e){ if(e.target.tagName==='A') setMenu(false); });
+document.addEventListener('keydown',function(e){ if(e.key==='Escape') setMenu(false); });
+window.addEventListener('resize',function(){ if(window.innerWidth>980) setMenu(false); });
+
+/* ---------- reveal ---------- */
+var rvs=[].slice.call(document.querySelectorAll('.rv'));
+if('IntersectionObserver' in window && !reduce){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  rvs.forEach(function(el,i){ el.style.animationDelay=(i%4*60)+'ms'; io.observe(el); });
+}else{ rvs.forEach(function(el){el.classList.add('in');}); }
+
+/* ---------- counters ---------- */
+var nums=[].slice.call(document.querySelectorAll('[data-num]'));
+function runNum(el){
+  var end=+el.getAttribute('data-num'), suf=el.getAttribute('data-suffix')||'', t0=null;
+  if(reduce){ el.textContent=end+suf; return; }
+  function step(t){ t0=t0||t; var p=Math.min((t-t0)/1200,1);
+    el.textContent=Math.round(end*(1-Math.pow(1-p,3)))+suf;
+    if(p<1)requestAnimationFrame(step); }
+  requestAnimationFrame(step);
+}
+if('IntersectionObserver' in window){
+  var io2=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ runNum(e.target); io2.unobserve(e.target); } });
+  },{threshold:.5});
+  nums.forEach(function(n){io2.observe(n);});
+}else{ nums.forEach(runNum); }
+
+/* ---------- 运行图：列车沿线路循环 ---------- */
+(function(){
+  var path=document.getElementById('trainPath'),train=document.getElementById('train');
+  var log=document.getElementById('mapLog'),pauseBtn=document.getElementById('mapPause');
+  if(!path||!train||!path.getTotalLength)return;
+  var L=path.getTotalLength(),DUR=6000,paused=false,raf=null,start=null,offset=0;
+  var legs=[
+    [0,.42,'<b>协调线</b> · 收集候选人意向，分类入库'],
+    [.42,.58,'<b>换乘 · 闭环站</b> · 台账登记，双向反馈归档'],
+    [.58,1,'<b>到站</b> · 门店确认，3 天内到岗']
+  ];
+  var curLeg=-1;
+  function place(p){
+    var pt=path.getPointAtLength(p*L);
+    train.setAttribute('cx',pt.x);train.setAttribute('cy',pt.y);
+    train.setAttribute('fill',p<.42?'#1f6bff':(p<.58?'#101418':'#00a870'));
+    for(var i=0;i<legs.length;i++){
+      if(p>=legs[i][0]&&p<legs[i][1]&&curLeg!==i){curLeg=i;log.innerHTML=legs[i][2];}
+    }
+  }
+  function frame(t){
+    if(start===null)start=t-offset;
+    var p=((t-start)%DUR)/DUR;
+    place(p);
+    raf=requestAnimationFrame(frame);
+  }
+  function play(){ if(!raf&&!reduce&&!paused){ start=null; raf=requestAnimationFrame(frame); } }
+  function halt(){ if(raf)cancelAnimationFrame(raf); raf=null; }
+  if(reduce){
+    place(.999);log.innerHTML='<b>闭环完成</b> · 3 天内到岗，台账归档';
+    pauseBtn.style.display='none';
+  }else{
+    place(0);play();
+    pauseBtn.addEventListener('click',function(){
+      paused=!paused;
+      pauseBtn.setAttribute('aria-pressed',paused?'true':'false');
+      pauseBtn.setAttribute('aria-label',paused?'继续运行图':'暂停运行图');
+      var ic=pauseBtn.querySelector('.ic');
+      if(ic){ ic.setAttribute('data-icon',paused?'PlayOne':'PauseOne'); injectIcons(pauseBtn); }
+      if(paused){halt();}else{offset=0;play();}
+    });
+    document.addEventListener('visibilitychange',function(){ document.hidden?halt():play(); });
+  }
+})();
+
+/* ---------- contact-guard ---------- */
+(function(){
+  var K={
+    phone:[56,58,60,60,64,64,62,63,62,61,56],
+    wechat:[126,122,126,113,55,63,61,61,55,62],
+    email:[56,58,60,60,64,64,62,63,62,61,56,71,56,61,58,53,106,118,116]
+  };
+  function dec(k){var s='';for(var i=0;i<K[k].length;i++){s+=String.fromCharCode(K[k][i]-7);}return s;}
+  [].slice.call(document.querySelectorAll('.ct')).forEach(function(el){
+    var k=el.getAttribute('data-ct'); if(K[k]) el.textContent=dec(k);
+  });
+  [].slice.call(document.querySelectorAll('.js-tel')).forEach(function(a){ a.href='tel:'+dec('phone'); });
+  [].slice.call(document.querySelectorAll('.js-mail')).forEach(function(a){ a.href='mailto:'+dec('email'); });
+
+  var toast=document.createElement('div');toast.id='toast';toast.setAttribute('role','status');document.body.appendChild(toast);
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+  function fallbackCopy(text,done){
+    var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动选择复制');}
+    document.body.removeChild(ta);
+  }
+  [].slice.call(document.querySelectorAll('.copy-btn')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var text=dec(btn.getAttribute('data-copy'));
+      var done=function(){
+        btn.classList.add('done');
+        var ic=btn.querySelector('.ic');if(ic&&ICONS.CheckOne){ic.innerHTML=ICONS.CheckOne.replace(/<\?xml[^>]*\?>/,'');}
+        showToast('已复制：'+text);
+        setTimeout(function(){btn.classList.remove('done');if(ic&&ICONS.Copy){ic.innerHTML=ICONS.Copy.replace(/<\?xml[^>]*\?>/,'');}},1600);
+      };
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done,function(){fallbackCopy(text,done);});
+      }else{fallbackCopy(text,done);}
+    });
+  });
+})();
+
+/* ---------- anchor ---------- */
+document.addEventListener('click',function(e){
+  var a=e.target.closest?e.target.closest('a[href^="#"]'):null;
+  if(!a)return;
+  var id=a.getAttribute('href'); if(id==='#'||id.length<2)return;
+  var t=document.querySelector(id); if(!t)return;
+  e.preventDefault(); setMenu(false);
+  var y=t.getBoundingClientRect().top+(window.pageYOffset||0)-(window.innerWidth>980?84:76);
+  try{ window.scrollTo({top:y,behavior:reduce?'auto':'smooth'}); }catch(err){ window.scrollTo(0,y); }
+  if(history.replaceState) history.replaceState(null,'',id);
+});
+
+/* ---------- 带锚点打开时从首屏开始 ---------- */
+if(location.hash && location.hash.length>1 && document.querySelector(location.hash)){
+  setTimeout(function(){
+    window.scrollTo(0,0);
+    if(history.replaceState) history.replaceState(null,'',location.pathname+location.search);
+  },80);
+}
+})();
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="format-detection" content="telephone=no" />
 <meta name="theme-color" content="#f4f6fd" />
 <title>张伟哲 · 个人作品集</title>
 <meta name="description" content="张伟哲个人作品集：项目协调、流程优化、AI 提效与智能体评测证据。200+ 场面试统筹、320+ 份文档标准化归档、Coze 智能体评测 V2 回归 40/40。" />
